@@ -6,7 +6,7 @@ PGX Framework uses a **Source-Available Proprietary** license model. The full so
 
 ## License Model
 
-PGX is **NOT** open source. It is commercial software with a generous community tier designed to keep the framework free for independent developers while sustaining long-term development.
+PGX is **NOT** open source. It is commercial software with a community tier designed to keep the framework free for independent developers while sustaining long-term development.
 
 | Tier | Revenue Threshold | Annual Fee | What You Get |
 |------|-------------------|------------|-------------|
