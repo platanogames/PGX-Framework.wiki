@@ -1,12 +1,14 @@
 # Licensing & Distribution
 
-PGX Framework uses a **Source-Available Proprietary** license model. The full source code is provided to licensees -- this is not obfuscated middleware. You receive the same code the framework authors work with.
+PGX Framework uses an **Open Core** model with a **Source-Available Proprietary** license. The full source code is provided to licensees -- this is not obfuscated middleware. You receive the same code the framework authors work with.
+
+Access is granted **by invitation** to the private GitHub repository. You request access, we verify your identity, and you receive full source code with commit history. This ensures a controlled, professional environment for all licensees.
 
 ---
 
 ## License Model
 
-PGX is **NOT** open source. It is commercial software with a community tier designed to keep the framework free for independent developers while sustaining long-term development.
+PGX is **Open Core** -- not open source. The Core framework is free for independent developers under the Community tier, with revenue-based licensing for professional studios. Open Core means full source access for everyone, with premium support and services for those who need it.
 
 | Tier | Revenue Threshold | Annual Fee | What You Get |
 |------|-------------------|------------|-------------|
@@ -22,10 +24,10 @@ Revenue means **gross revenue from products using PGX** -- not total company rev
 
 ### What You Receive
 
+- **Invitation to the private GitHub repository** -- full commit history, issue tracker, and releases
 - Complete C++ source code for all plugins (not compiled libraries, not bytecode)
 - Full editor tooling source (Slate panels, Content Browser extensions, toolbar integration)
 - All documentation (architecture, usage, testing, extension guides)
-- Access to the private GitHub repository with full commit history
 - All engine version updates as they are released
 
 ### What You May Do
@@ -182,7 +184,7 @@ Students who graduate and wish to continue using PGX in their professional work 
 
 ### Sustainability
 
-Open source frameworks for Unreal Engine face a fundamental challenge: UE5 development requires significant expertise and continuous maintenance as the engine evolves. The source-available model ensures PGX can sustain professional-quality development indefinitely.
+Fully open source frameworks for Unreal Engine face a fundamental challenge: UE5 development requires significant expertise and continuous maintenance as the engine evolves. The Open Core model solves this -- the foundation is free and source-accessible, while revenue from professional tiers funds sustained development indefinitely.
 
 ### Transparency
 
@@ -219,8 +221,8 @@ No. The source code, plugins, editor tools, and documentation are identical acro
 **Q: What happens if my revenue crosses EUR 50,000 mid-year?**
 Contact us to upgrade to the Growth tier. We prorate based on the remaining calendar year.
 
-**Q: Can I evaluate PGX before committing?**
-The public repository contains comprehensive documentation, architecture descriptions, and statistics. For source code evaluation, contact us to arrange a time-limited review.
+**Q: How do I get access to PGX?**
+Request an invitation through our website. We verify your identity and grant access to the private GitHub repository. The public repository contains comprehensive documentation, architecture descriptions, and statistics to help you evaluate before requesting access.
 
 **Q: Do I need a license for each UE project?**
 No. One license covers all projects within your studio, regardless of how many games you ship.
@@ -245,7 +247,7 @@ For licensing inquiries, educational applications, or professional services:
 
 ## Resumen en Espanol
 
-PGX Framework utiliza un modelo de licencia **Source-Available Propietario**. El codigo fuente completo se entrega a los licenciatarios -- no es middleware ofuscado.
+PGX Framework utiliza un modelo **Open Core** con licencia **Source-Available Propietaria**. El acceso se concede por invitacion al repositorio privado de GitHub. El codigo fuente completo se entrega a los licenciatarios -- no es middleware ofuscado.
 
 **Tres niveles de licencia:**
 
