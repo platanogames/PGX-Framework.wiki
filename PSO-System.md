@@ -22,6 +22,8 @@ None of these are satisfactory. The problem is systemic: you need to know which 
 
 ## How PGX Solves It
 
+> **UE 5.6 Note:** Unreal Engine 5.6 automatically precaches PSOs via `PostLoad` on every `UPrimitiveComponent`. This means assets that are present in the level at load time will have their PSOs compiled automatically. **The primary value of PGX PSO is its integration with the Loading screen system** -- the Loading widget tracks `NumPrecompilesRemaining` and waits until all PSO compilations are complete before closing, ensuring the player never sees shader hitches. The catalog-based warm-up described below is most valuable for **dynamic spawn scenarios** (assets that appear mid-gameplay and are not present at level load, such as in battle royale, RTS, or sandbox games).
+
 PGX approaches PSO warm-up as a data-driven pipeline with five key properties:
 
 **1. Auto-Discovery from Configuration Assets**
