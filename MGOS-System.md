@@ -314,23 +314,3 @@ The system is production-safe because it defaults to Passive mode in shipping bu
 
 For teams that ship live games, the incident system provides the foundation for automated telemetry. A "Leak Suspected" incident in production telemetry is a specific, trackable signal that can trigger investigation before players report the symptom.
 
----
-
-## Resumen en Espanol
-
-MGOS es un sistema de observabilidad sobre el Garbage Collector de Unreal Engine. No lo modifica, no lo fuerza, no altera el ciclo de vida de objetos. Solo observa, clasifica, y reporta.
-
-El problema: el GC de UE5 es una caja negra. Cuando hay hitches de frame, no puedes probar que es el GC. Cuando la memoria crece, no puedes distinguir entre leak real y cache intencional. No existe herramienta que observe el GC a lo largo del tiempo y clasifique patrones de comportamiento.
-
-La solucion de MGOS:
-- **Regla cardinal**: Solo observa. NUNCA fuerza GC, modifica flags, o altera ciclo de vida
-- **4 modos operacionales**: Off, Passive (Shipping), Snapshot (Development), DeepTrack (Test)
-- **Pipeline por ciclo GC**: SnapshotA(pre) -> GC -> SnapshotB(post) -> Diff -> Clasificar -> Emitir
-- **6 estados de clasificacion**: Stable, Accumulation, LeakSuspected, BurstClean, PendingKillSaturation, RootExpansion
-- **Gestion de baseline**: Warmup -> Valid -> Stale, separada por modo de ejecucion
-- **Heuristicas por clase** (DeepTrack): growth slope, over-baseline ratio, peak deviation, no-return flag
-- **Monitoreo de memoria no-UObject**: captura estadisticas de memoria del proceso
-
-Subsistema de scope Engine (sobrevive todo, incluyendo transiciones de nivel). 15 metodos API, 8 comandos de consola, 8 delegates. Inspector con 4 paneles: overview, historial de snapshots, reporte por clase, log de incidentes.
-
-Limitacion importante: esto es inferencia, no causalidad. "LeakSuspected" significa "el patron es consistente con un leak", no "hay un leak confirmado". El sistema detecta sintomas, no causas. Usalo como senal para investigar con herramientas dirigidas.

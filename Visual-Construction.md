@@ -196,7 +196,7 @@ Built the Visual Showcase panel — an interactive catalog of every token and wi
 
 Migrated all 27 panels to use the token system. Over 450 individual replacements: hardcoded color values became named tokens, inline font definitions became font tokens, magic-number padding became spacing tokens.
 
-Three panels were migrated manually (they required careful attention to system-specific visual logic). The remaining 24 were migrated in parallel by four automation agents, each handling a subset of panels.
+Three panels were migrated manually (they required careful attention to system-specific visual logic). The remaining 24 were migrated systematically, each following the same token replacement process.
 
 ### Phase D — Atomic Widget Adoption
 
@@ -224,8 +224,3 @@ Three sub-phases:
 
 The 72 remaining hardcoded colors are intentional: domain-specific colors (like per-category tints in the Data Registry) and system-specific visualization colors that do not generalize to tokens.
 
----
-
-## Resumen en Espanol
-
-El Visual Construction System es la infraestructura de diseno del framework. Un unico archivo header define todos los tokens visuales: colores (superficies, texto, semanticos, sistema), 10 fuentes tipograficas, escala de espaciado base-4px, bordes, radios y dimensiones. Once widgets atomicos de Slate (barra de acento, header de panel, divisor de seccion, chip KPI, badge de estado, footer, estado vacio, header de tabla, health dot, barra de budget, fila de tabla) se despliegan en 167 instancias a traves de 22 paneles. Diez Dogmas de Diseno UX (D1-D10) gobiernan el ensamblaje como ley permanente. La migracion se ejecuto en cinco fases: infraestructura, showcase, migracion de tokens en 27 paneles (450+ reemplazos), adopcion de widgets atomicos (151 instancias), y cierre de gaps (169 reemplazos adicionales + 16 widgets). Resultado: de 500+ colores hardcodeados y 100+ fuentes hardcodeadas a 0 fuentes hardcodeadas y solo 72 colores intencionales restantes.

@@ -243,28 +243,3 @@ For licensing inquiries, educational applications, or professional services:
 
 **Platano Games** -- Professional game development tools and education.
 
----
-
-## Resumen en Espanol
-
-PGX Framework utiliza un modelo **Open Core** con licencia **Source-Available Propietaria**. El acceso se concede por invitacion al repositorio privado de GitHub. El codigo fuente completo se entrega a los licenciatarios -- no es middleware ofuscado.
-
-**Tres niveles de licencia:**
-
-| Nivel | Umbral de ingresos | Coste anual |
-|-------|-------------------|-------------|
-| **Community** | Menos de 50.000 EUR/ano | **Gratis** |
-| **Growth** | 50.000 -- 100.000 EUR/ano | Contactar |
-| **Studio** | Mas de 100.000 EUR/ano | Contactar |
-
-Los ingresos se refieren a los **ingresos brutos de productos que usan PGX**, no a los ingresos totales de la empresa. La mayoria de proyectos independientes nunca pagaran una tarifa de licencia.
-
-**Que recibes:** Codigo fuente completo de los 26 plugins, 13 sistemas production-ready, 23 paneles de editor, 90+ archivos de documentacion, y todas las actualizaciones futuras.
-
-**Que puedes hacer:** Modificar libremente, enviar productos comerciales, crear extensiones verticales para vender, usar en todos los proyectos de tu estudio.
-
-**Que no puedes hacer:** Redistribuir el framework, crear frameworks competidores, sublicenciar a terceros.
-
-**Uso educativo:** Instituciones academicas pueden solicitar licencias educativas sin coste.
-
-**Contacto:** [www.platanogames.es](https://www.platanogames.es)

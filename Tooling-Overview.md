@@ -152,8 +152,3 @@ The tooling layer continues to evolve alongside the runtime systems. Planned add
 
 The guiding principle remains unchanged: if a system exists in PGX, the developer must be able to inspect it, test it, and debug it — without touching code, without reading documentation, and without leaving the editor.
 
----
-
-## Resumen en Espanol
-
-PGX incluye seis plugins de herramientas que convierten el editor en un centro de operaciones completo. Editor Tools proporciona 23 paneles de inspeccion en tiempo real, un dashboard hub con 12 tarjetas de sistemas, un observador unificado y un tablero de pruebas. El Simulation Harness (PSPH v2.0) permite evaluar el framework completo sin crear un proyecto de juego, inyectando datos realistas en los 13 sistemas. El Agent Bridge conecta asistentes de IA con operaciones de activos dentro del editor mediante una API REST con autenticacion. Project Scaffold automatiza la creacion de estructuras de proyecto con plantillas, validacion y ejecucion transaccional. El Documentation Viewer renderiza Markdown nativamente en Slate sin depender de un navegador web. Version Control integra operaciones Git directamente en el editor. La filosofia fundamental: si no puedes inspeccionarlo desde el editor, no existe.

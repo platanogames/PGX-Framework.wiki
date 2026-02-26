@@ -322,8 +322,3 @@ diagnostic.
    without cascading failures. Three documented exceptions exist for systems that
    require synchronous coordination.
 
----
-
-## Resumen en Espanol
-
-PGX resuelve el problema de orden de inicializacion indefinido en UE5 con una cadena determinista de 10 subsistemas: Profile, GameFlow, Log, Save, PSO, Widget, Audio, Registry, Message, EventHandler. Cada subsistema declara su dependencia usando el mecanismo nativo del engine, sin necesidad de un manager custom. Profile se inicializa primero porque todos los demas consultan sus politicas de plataforma y presupuestos. El framework usa tres scopes de subsistema segun la duracion de los datos: GameInstance para datos de sesion, World para datos por nivel, y Engine para observabilidad de memoria que sobrevive reinicios de PIE. Cada sistema descubre su Config Data Asset automaticamente via AssetRegistry durante Initialize(), sin paths hardcodeados. La regla de pares simetricos para delegates (bind en init, unbind en deinit) elimina la causa numero uno de crashes en proyectos UE5. Tres excepciones documentadas rompen la topologia estrella por necesidad tecnica justificada: Loading depende de GameFlow y PSO, PSO depende de GameFlow.

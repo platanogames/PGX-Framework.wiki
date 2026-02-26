@@ -137,8 +137,3 @@ Key design decisions:
 
 **Total: ~160 API calls, ~90% public surface coverage.**
 
----
-
-## Resumen en Espanol
-
-El Simulation Harness (PSPH v2.0) resuelve el problema de evaluacion del framework sin necesidad de un proyecto de juego. El Modo Demo puebla el Content Browser con 20 Data Assets realistas en 7 categorias, haciendo que todos los paneles de inspeccion muestren datos significativos inmediatamente. El Modo Harness realiza inyeccion profunda en los 13 sistemas con ~160 llamadas API cubriendo ~90% de la superficie publica: slots de guardado, transiciones de game flow, contextos de shaders, entradas de registro, ejecuciones de eventos, sesiones de nivel, mensajes, audio y mas. Un ticker de simulacion en vivo ejercita interacciones entre sistemas de forma continua. Los casos de uso incluyen evaluacion del framework, pruebas de integracion, desarrollo de paneles de editor, demos para stakeholders y onboarding de nuevos miembros del equipo. Todo corre en el editor, usa las mismas APIs publicas que usaria el codigo del juego, y es completamente idempotente y limpiable.

@@ -429,8 +429,3 @@ are in-process, in-memory operations suitable for game-thread use.
    registry statistics -- all three buses expose diagnostics through console commands
    and editor inspector panels.
 
----
-
-## Resumen en Espanol
-
-PGX implementa tres buses de comunicacion complementarios en su capa L1 Core para resolver el problema de comunicacion inter-plugin sin romper la topologia estrella. El Message Bus es pub/sub 1:N con canales basados en GameplayTags, payloads tipados, historial circular, y matching parcial -- es el unico mecanismo permitido para comunicacion L2-a-L2 en runtime. El Event Handler es resolucion de comportamiento 1:1 basada en DataTables: un GameplayTag mapea a una clase handler con tres modos de lifecycle (Singleton, Cached, Ephemeral), condiciones pre-ejecucion, telemetria, y un blackbox recorder. El Data Registry es un almacen central de assets indexado por GameplayTag con lookup O(1), indice secundario por categoria, carga lazy via soft references, y auto-discovery por AssetRegistry. Los handlers built-in usan el patron "Message Bridge" para comunicarse con sistemas L2 sin importarlos directamente: el EventHandler resuelve que hacer, el Message Bus entrega la instruccion a quien lo hace. Los tres buses usan GameplayTags como namespace extensible sin cambios de codigo. El ejemplo de transicion de nivel muestra los tres buses cooperando: Message notifica inicio/fin, EventHandler resuelve el auto-save, y Registry proporciona la configuracion visual de la pantalla de carga.

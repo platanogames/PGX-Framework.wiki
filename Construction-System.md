@@ -325,16 +325,3 @@ The key design decision is what the system does NOT do: it does not manage runti
 
 For teams that swap class configurations weekly during prototyping, iterate on component sets daily, and test across multiple platforms -- the Construction System turns a recompilation cycle into a dropdown change.
 
----
-
-## Resumen en Espanol
-
-El Construction System resuelve el problema de asignacion hardcodeada de clases en UE5. En el motor base, cambiar el PlayerController, el Pawn, o los componentes de un actor requiere modificar constructores C++ y recompilar. PGX reemplaza esto con 8 tipos de Data Asset -- uno por categoria de clase gameplay (Actor, GameMode, PlayerController, GameState, PlayerState, Character, Pawn, HUD).
-
-Cada DA define: componentes a inyectar, configs de sistema, gameplay tags a otorgar, flags de participacion en save, y campos especificos por tipo (velocidades de movimiento para Character, capas de widget para HUD, clases por defecto para GameMode).
-
-La resolucion sigue prioridad de dos niveles: override por-nivel (via World Subsystem) >> Project Settings >> null (comportamiento UE estandar). Los 3 modos de Class Source (Default/C++/Blueprint) proporcionan disclosure progresivo -- el dev solo ve lo que necesita.
-
-La inyeccion de componentes respeta capacidades de plataforma (via Profile) y rol de red (client-only, server-only, universal). La validacion al startup detecta configuraciones inconsistentes antes de hacer play-test.
-
-Los 8 tipos de DA son Blueprint-subclassable -- los estudios pueden extenderlos con campos especificos de su juego sin modificar el framework. El patron es deliberadamente simple: leer configuracion, aplicarla, y salir del camino. Sin estado runtime, sin delegates, sin maquinas de estado. La configuracion es una preocupacion de build-time, y el sistema lo trata asi.

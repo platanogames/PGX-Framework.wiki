@@ -251,16 +251,3 @@ For framework users, the Message System is invisible infrastructure. They broadc
 
 For framework developers, the Message System is the enforcement mechanism for architectural integrity. Every time two plugins need to talk, the answer is always the same: message bus. No exceptions. No special cases. One pattern, universally applied.
 
----
-
-## Resumen en Espanol
-
-El Message System es el bus pub/sub tipado que hace viable la topologia estrella de PGX. En esta arquitectura, ningun plugin L2 puede depender de otro plugin L2 en runtime. Pero los sistemas necesitan comunicarse: Save necesita saber cuando cambia el estado del juego, Audio necesita saber cuando aparece una pantalla de carga, el Event Handler necesita disparar auto-guardado.
-
-El Message System proporciona el unico mecanismo permitido para esta comunicacion. Basado en el patron de mensajeria de Lyra de Epic, extendido con historial de mensajes, estadisticas por canal, matching parcial de tags, y configuracion via Data Asset.
-
-Los publishers broadcast un payload tipado en un canal GameplayTag. Los listeners registrados en ese canal (o tags padre, con matching parcial) reciben el callback con los datos tipados. En C++, el sistema es template-typed para seguridad en compilacion. En Blueprint, hay nodos con pins morficos que se adaptan al tipo de struct.
-
-El inspector muestra canales activos con contadores de listeners, historial de mensajes recientes, y estadisticas agregadas. 4 comandos de consola permiten monitoreo desde terminal. El historial circular (configurable, default 100 por canal) responde la pregunta "se envio ese mensaje?" sin necesidad de print statements.
-
-Para el usuario del framework, el sistema es infraestructura invisible -- broadcast cuando algo pasa, listen cuando importa, sin pensar en el routing. Para el desarrollador del framework, es el mecanismo de enforcement que asegura que la topologia estrella se mantenga sin excepciones.

@@ -124,8 +124,3 @@ Because scaffolding is a one-time operation that has long-term consequences. If 
 
 Total time: under 2 minutes for a full game project scaffold.
 
----
-
-## Resumen en Espanol
-
-Project Scaffold automatiza la creacion de estructuras de proyecto a traves de una UI de tres fases. Fase A: seleccion entre 4 plantillas integradas (Game Project Quickstart, System Data Setup, Blueprint Architecture, Content Pack). Fase B: configuracion de variables con validacion en tiempo real, arbol de jerarquia con propagacion padre-hijo y deteccion de duplicados/dependencias. Fase C: revision del plan de construccion ordenado topologicamente, exportacion JSON, y ejecucion transaccional. Todo se ejecuta dentro de una sola transaccion del editor — Ctrl+Z deshace la operacion completa. El trail de auditoria JSON registra exactamente que se creo, cuando y con que plantilla. La ejecucion es idempotente: ejecutar contra un proyecto existente salta los items que ya existen. Tiempo total: menos de 2 minutos para un scaffold completo de proyecto de juego.

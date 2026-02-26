@@ -350,8 +350,3 @@ lifecycle, and cleanup.
 5. **170+ nodes, but you only see what you need.** The total node count is high, but
    the 4-tier structure means any given task presents 3-10 relevant nodes, not 170.
 
----
-
-## Resumen en Espanol
-
-PGX resuelve el problema de "muro de nodos" en Blueprint con una estructura uniforme de 4 niveles de categoria para cada sistema: Core (3-4 nodos de uso diario), Query (getters de solo lectura), Advanced (operaciones batch y cache), y Debug (telemetria y snapshots). Cada sistema expone una unica Blueprint Library como punto de entrada exclusivo -- el subsistema no tiene funciones Blueprint, eliminando nodos duplicados. Los pins wildcard de structs permiten conectar cualquier tipo de dato inline usando el patron CustomThunk de UE5, y los pins de retorno tipado reflejan la clase seleccionada por el usuario gracias a DeterminesOutputType. Las operaciones largas (save async, listen for messages) usan nodos latentes con pins de completion y failure. Los Data Assets usan progressive disclosure: 2-5 propiedades visibles por defecto y el resto colapsado bajo "Advanced". El Class Override Pattern permite a los desarrolladores usar sus propias clases (BP o C++) sin entender los internals del framework -- solo asignan su clase en el Data Asset y PGX maneja instanciacion y lifecycle. En total, el framework expone mas de 170 nodos Blueprint, pero la estructura de 4 niveles asegura que cualquier tarea presenta solo 3-10 nodos relevantes.

@@ -78,14 +78,9 @@ Key terms used throughout PGX documentation.
 
 ## Quality
 
-- **Definition of Done**: The checklist every PGX system must pass before being marked as complete. Includes compilation with zero warnings, all 15 per-system deliverables, documentation (AI and human), editor wiring (13-item checklist), console commands, and compliance with all engineering rules.
+- **Definition of Done**: The checklist every PGX system must pass before being marked as complete. Includes compilation with zero warnings, all 15 per-system deliverables, full documentation, editor wiring (13-item checklist), console commands, and compliance with all engineering rules.
 
 - **Panel Audit**: A structured review of an editor panel's UX quality, measuring information hierarchy, visual consistency, interactivity, and adherence to UX Dogmas. All 22 auditable panels have been reviewed and scored.
 
 - **Per-System Deliverables**: The 15 items every implemented system must provide: types, subsystem, delegates, configuration, tags, console commands, Blueprint library, test utility, inspector panel, factories, toolbar entry, architecture documentation, usage guide, testing guide, and inspector guide.
 
----
-
-## Resumen en Espanol
-
-Este glosario define los terminos clave utilizados en la documentacion de PGX. Incluye conceptos arquitectonicos (Star Topology, Three-Bus Model, Bridge Wiring), tipos de Data Assets (Config DA, Object DA, Construction DA), patrones de diseno (Class Override, Progressive Disclosure, Visual Token), y terminologia de herramientas (Simulation Harness, Audit Doctrine, Scaffold). Cada termino refleja decisiones de diseno intencionales documentadas a lo largo del framework.

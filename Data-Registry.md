@@ -294,14 +294,3 @@ The Data Registry fills that gap. It turns "scan everything and hope" into "inde
 
 For teams with hundreds or thousands of data entries, this is the difference between a data pipeline that scales and one that does not.
 
----
-
-## Resumen en Espanol
-
-El Data Registry resuelve el problema fundamental de busqueda de assets en proyectos UE5 a escala: sin un indice central, encontrar "el item con tag X" requiere escanear cientos de assets cada vez. PGX Registry proporciona lookup O(1) por GameplayTag, indices secundarios por categoria, y un pipeline de validacion con 18 reglas.
-
-La v2.0 introduce autoria DataTable-first: en lugar de crear Data Assets individuales, los datos se escriben en DataTables (con soporte nativo del motor para edicion por filas, import/export CSV, y diff amigable). Las Registry Definitions agrupan multiples DataTables en bases de datos logicas. El subsistema ingesta todas las tablas al inicializar y construye ambos indices automaticamente.
-
-3 politicas de conflicto (fallar, primero gana, ultimo gana) previenen corrupcion silenciosa de datos. Un commandlet de CI ejecuta las 18 reglas de validacion desde linea de comandos con codigo de salida 0/1 para pipelines de build. Autofix seguro para problemas comunes (referencias nulas, redirectors) con soporte completo de undo.
-
-El editor proporciona un browser de 2 paneles, una tab de validacion de 3 paneles, un dashboard de configuracion, y 7 comandos de consola. Cada subsistema PGX registra su propia base de datos durante inicializacion, permitiendo resolucion O(1) de cualquier Data Asset del framework por tag.

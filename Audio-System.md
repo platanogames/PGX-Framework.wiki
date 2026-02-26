@@ -402,16 +402,3 @@ PGX Audio changes the equation:
 
 The goal is not to replace Wwise or FMOD. It is to provide the _system_ layer that those tools do not: state management, mix orchestration, cross-system integration, and observability. Whether the backend is engine-native or middleware, the management layer above it should not need to be rebuilt per-project.
 
----
-
-## Resumen en Espanol
-
-El Audio System resuelve un problema que todos los proyectos UE5 enfrentan: el motor proporciona dos pipelines de audio incompatibles (Legacy y Audio Modulation) pero ningun sistema de gestion que los unifique. PGX Audio envuelve ambos backends detras de una API unica, intercambiable en caliente durante runtime.
-
-La arquitectura usa dos hosts de subsistema -- uno global que persiste entre niveles (musica, dialogos, pool de sonidos, preferencias) y uno por-nivel que se destruye y recrea con cada mundo (mezcla, ducking, zonas ambiente). El modelo de mezcla de 5 capas establece prioridad explicita: Base < Nivel < Ducking < Pantalla de Carga < Usuario.
-
-7 tipos de Data Asset cubren toda la configuracion: config global, canales, definiciones de sonido con variantes por tag, perfiles de playback, playlists de musica, reglas de ducking, y config de audio por nivel. Todo se auto-descubre -- solo hay que crear el asset y colocarlo en el proyecto.
-
-El sistema integra automaticamente con Save (persistir preferencias), Profile (respetar budgets de plataforma), Loading (atenuar durante cargas), GameFlow (transiciones de musica por estado), y LevelFlow (config de audio por nivel).
-
-20 comandos de consola, 12 secciones de inspector, y 12 delegates proporcionan observabilidad completa. Validado contra la implementacion de audio de Lyra de Epic.

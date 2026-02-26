@@ -245,8 +245,3 @@ The editor tooling was not built once and shipped. It went through a formal mult
 
 The audit process itself became a reusable pattern — documented, reproducible, and applicable to future panels.
 
----
-
-## Resumen en Espanol
-
-Editor Tools es la infraestructura de observabilidad del framework. Proporciona 23 paneles construidos sobre un sistema de tokens de diseno (fuente unica de verdad para colores, fuentes, espaciado y radio de borde) y 11 widgets atomicos de Slate desplegados en 167 instancias. Diez Dogmas de Diseno UX (D1-D10) gobiernan todos los paneles como ley permanente: oxigeno vertical, proximidad horizontal, encabezados de seccion estandarizados, tarjetas KPI con barras de acento, identidad de color por sistema, jerarquia tipografica, escala de espaciado base-4, consciencia de densidad, mecanismo de temas y filtros integrados en encabezados. El Hub Dashboard muestra 12 tarjetas de sistemas con navegacion directa. El System Observer monitoriza todos los subsistemas con sparklines en vivo y puntos de salud. Cada uno de los 13 sistemas tiene un inspector dedicado con datos reales (nunca placeholders). El Test Dashboard ejecuta pruebas de todos los sistemas con exportacion JSON. El Visual Showcase sirve como catalogo interactivo del sistema de diseno. Todo fue auditado por 4 agentes de IA independientes con remediacion consolidada.

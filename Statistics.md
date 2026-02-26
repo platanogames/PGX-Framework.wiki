@@ -80,7 +80,7 @@ Hard numbers verified against the current codebase. PGX Framework v0.4.0, Unreal
 | Testing guides | **9+** |
 | Extension guides | **13** |
 | Interactive tutorials (bilingual) | **18** |
-| AI navigation system cards | **14** |
+| Internal reference cards | **14** |
 
 ---
 
@@ -113,8 +113,3 @@ Hard numbers verified against the current codebase. PGX Framework v0.4.0, Unreal
 | Message | Pub/sub bus, GameplayTag channels | v1.0 |
 | EventHandler | Behavior resolution, typed payloads | v1.0 |
 
----
-
-## Resumen en Espanol
-
-Estadisticas verificadas contra el codebase actual (v0.4.0, UE 5.6.1). 26 plugins totales, 13 sistemas production-ready, 1,300+ archivos fuente. 23 paneles de editor, 58 fabricas de Data Assets, 170+ nodos Blueprint, 180+ GameplayTags, 95+ comandos de consola. 957 advertencias de analisis estatico corregidas. 90+ archivos de documentacion. 167 instancias de widgets atomicos desplegadas en 27 paneles migrados al sistema de tokens visuales.

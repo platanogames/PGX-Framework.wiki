@@ -76,8 +76,3 @@ The Version Control panel appears in the PGX toolbar's tools submenu, has its ow
 
 For teams using the workspace manifest and validation scripts, the panel complements the automated CI workflows (validate, package, sync) with the in-editor visibility needed during active development.
 
----
-
-## Resumen en Espanol
-
-Version Control proporciona un panel Slate acoplable dentro del editor Unreal con las operaciones Git mas comunes durante una sesion de desarrollo. Incluye vista de changelists (archivos modificados/agregados/eliminados), operaciones de commit (staging y mensajes), historial de commits con resumenes de cambios, gestion de branches (ver, cambiar, advertencias de seguridad), e integracion con el portapapeles para compartir referencias. No es un reemplazo de un cliente Git completo — cubre el 80% de interacciones frecuentes (status, stage, commit, log, branch) y deja las operaciones complejas (rebase, merge conflicts, remotes) para herramientas dedicadas. Sigue el mismo sistema de construccion visual que todos los paneles PGX e integra con el toolbar, hub y quick access del framework.

@@ -290,23 +290,3 @@ PGX makes level transitions a solved problem. The pipeline is deterministic. The
 
 For teams working on games with many levels — or even just a main menu and a gameplay level — this eliminates an entire category of bugs that traditionally consume disproportionate QA and engineering time.
 
----
-
-## Resumen en Espanol
-
-El sistema LevelFlow convierte las transiciones de nivel de Unreal Engine en un pipeline determinista de 6 fases, eliminando las cadenas de callbacks fragiles y las pantallas negras que plagan la mayoria de los proyectos.
-
-El problema: coordinar la carga de nivel, sub-levels, compilacion de shaders, puntos de entrada, pantallas de carga, y estado de juego requiere orquestacion manual que cada proyecto reinventa con resultados inconsistentes.
-
-La solucion de PGX:
-- **Pipeline de 6 estados**: Idle, Preparing, Loading, Transitioning, PostLoad, Complete/Failed
-- **Catalogo de niveles por GameplayTag**: nunca rutas hardcodeadas en codigo gameplay
-- **Sub-levels con prioridad**: geometria critica antes que audio ambiental
-- **Espera de shaders nativa**: no muestra el nivel hasta que los shaders esten compilados
-- **Tiempos minimos/maximos**: la pantalla de carga se ve lo suficiente, nunca se queda pegada
-- **Integracion automatica con estado de juego**: el tag de game flow se setea al entrar al nivel
-- **7 codigos de resultado**: exito, tag no encontrado, ya en el nivel, transicion en progreso, carga fallida, cancelada, timeout
-
-8 comandos de consola, 18 nodos Blueprint, inspector con catalogo visual, historial de transiciones, y visor de sub-levels. Actor colocable en niveles para declarar puntos de entrada.
-
-El resultado: transiciones de nivel que simplemente funcionan, desde el prototipo hasta el shipping.

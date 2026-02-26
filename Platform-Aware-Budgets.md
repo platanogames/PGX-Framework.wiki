@@ -204,8 +204,3 @@ Platform budgets could live in Project Settings — a single configuration page 
 
 3. **Framework philosophy**: The Data Asset is always the box. Configuration lives in the Data Asset. This is consistent with every other PGX system.
 
----
-
-## Resumen en Espanol
-
-Profile v2.0 proporciona Platform Configuration Data Assets que definen presupuestos por sistema para cada plataforma destino. Once subsistemas enfuerzan estos presupuestos: Audio (sonidos concurrentes, memoria), PSO (presupuesto de shaders), Save (presupuesto de disco, encriptacion), GameFlow (feature flags), Loading (RAM/VRAM), LevelFlow (pool de streaming), Log (presupuesto de disco), MGOS (restricciones de modo), Message (limites de historial), EventHandler (presupuestos de cache), y Registry (limites de entradas). El modelo de resolucion usa tres reglas: AND para capacidades (todas las plataformas deben soportarlo), MIN para presupuestos numericos (la plataforma mas restrictiva gana), y MostRestrictive para features de tres estados (Disallowed > Fallback > Allowed). El Platform Health Dashboard visualiza estado de presupuestos con barras por sistema y por plataforma, alertas de violacion, y simulacion de perfiles — selecciona un perfil de plataforma y ve como se resolverian los presupuestos sin cambiar de plataforma destino. Las clases base de PGX participan a traves del evento ApplyPlatformProfile para ajustar comportamiento segun los presupuestos resueltos.

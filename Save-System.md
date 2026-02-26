@@ -425,20 +425,3 @@ The per-instance integration via base class checkboxes means save system adoptio
 
 This is what enterprise-grade persistence looks like: not more features, but fewer failure modes.
 
----
-
-## Resumen en Espanol
-
-El sistema Save v1.0 es un sistema de persistencia con jerarquia Contexto/Dominio/Slot, doble capa (memoria + disco), y garantias de integridad.
-
-**El problema**: Cada proyecto UE5 implementa saves de forma distinta. Solucion monolitica sin versionado, sin migracion, sin async, sin checksums. Cuando el formato cambia, los saves existentes se rompen. Cuando hay un crash durante escritura, no hay forma de detectar la corrupcion.
-
-**La solucion**: Contexto = particion del proyecto (Campana, Settings). Dominio = categoria de datos dentro del contexto (Player, World). Slot = archivo de save especifico. Cada dominio tiene su propio tipo de save game, su propia ruta de migracion, su propio ciclo de vida.
-
-**Dos capas**: Acceso en memoria (lectura/escritura inmediata por clave-valor) vs persistencia en disco (Save/Load explicitos, sync o async). El codigo del juego nunca bloquea por I/O durante operacion normal.
-
-**Integridad**: Compresion zlib + checksum CRC32 en archivo sidecar. Versionado con migracion encadenada (v1->v2->v3). Deteccion explicita de corrupcion. Saves legacy sin checksum se cargan con advertencia.
-
-**En el editor**: Inspector con 4 paneles (contextos, dominios, pipeline, slots). Nodo Blueprint que auto-resuelve el tipo de save game desde el domain tag en tiempo de compilacion. 43 nodos Blueprint en 7 categorias. 5 comandos de consola.
-
-**Integracion**: Checkboxes en el Details panel de actores/componentes: "Participar en Save" + selector de dominio. Cero codigo. El framework maneja registro, callbacks, y enrutamiento.

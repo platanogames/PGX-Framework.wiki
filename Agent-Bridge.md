@@ -139,8 +139,3 @@ The developer never left the editor. The AI never needed to understand Unreal's 
 - The chat interface is a convenience, not a replacement for the AI tool's full interface.
 - The bridge does not persist state between editor sessions — plans and history are per-session.
 
----
-
-## Resumen en Espanol
-
-El Agent Bridge ejecuta un servidor HTTP dentro del editor Unreal con autenticacion por token. Expone 11 endpoints REST para operaciones de activos (crear, duplicar, renombrar, eliminar), chat conversacional, seguimiento de planes multi-paso y gestion de sesiones. Toda operacion de mutacion se ejecuta dentro de una transaccion del editor — soporte completo de deshacer/rehacer con Ctrl+Z. Un script conector en Python conecta herramientas CLI de IA con el servidor del bridge, usando solo la biblioteca estandar de Python sin dependencias externas. El catalogo de automatizaciones es consultable via API para que el asistente de IA descubra operaciones disponibles sin conocimiento hardcodeado. El panel inspector muestra estado de conexion, catalogo, historial de ejecucion e interfaz de chat. El bridge maneja operaciones a nivel de activos — no modifica codigo fuente C++ ni grafos Blueprint.

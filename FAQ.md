@@ -154,8 +154,3 @@ Data Assets integrate natively with the Unreal Editor -- they appear in the Cont
 
 Direct references between systems create compile-time coupling that violates the star topology. If the Audio system needs to know when a level loads, it subscribes to a message -- it does not import the Loading system. This means either system can be removed without affecting the other. The message bus adds routing overhead measured in microseconds; the architectural benefit is measured in months of maintenance saved.
 
----
-
-## Resumen en Espanol
-
-Preguntas frecuentes sobre PGX Framework. PGX es middleware C++ modular para UE5, no un template de juego. Utiliza una topologia en estrella donde cada plugin depende solo del core. Soporta Blueprint y C++ por igual, con 170+ nodos y 79 eventos sobreescribibles. La configuracion es 100% por Data Assets, sin valores hardcodeados. 23 paneles de editor integrados en Slate nativo. 13 sistemas production-ready con 957 advertencias de analisis estatico corregidas. Gratuito para estudios con ingresos menores a 50.000 EUR anuales. Documentacion completa bilingue (ingles/espanol) con 90+ archivos.

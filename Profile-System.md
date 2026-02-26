@@ -467,18 +467,3 @@ Organized into three categories:
 | Query | Is Feature Allowed, Get Profile State, Is Profile Resolved, Get Persistence Backend |
 | Advanced | Simulate Platform, Simulate Build Context, Clear Simulation, Has Simulation Overrides, Get Active Targets |
 
----
-
-## Resumen en Espanol
-
-El sistema Profile es el "tribunal constitucional" del framework. Define que puede hacer tu proyecto, en que plataformas, con que limites de recursos, y con que politicas de operacion.
-
-**El problema**: En UE5, la configuracion de plataforma esta dispersa en archivos ini, defines de C++, y hardcodes por sistema. No hay una unica fuente de verdad. No puedes simular "como se comportaria en Switch" sin recompilar.
-
-**La solucion**: Un modelo de 5 capas (Identidad, Capacidades, Politicas, Presupuestos, Caracteristicas) que se resuelve en un perfil compuesto al arrancar. Reglas deterministas: AND para booleanos, MIN para presupuestos, la politica mas restrictiva para features. 11 subsistemas respetan los limites de plataforma.
-
-**v2.0** agrega Data Assets de configuracion por plataforma. Cada plataforma target tiene su propio asset con presupuestos especificos por subsistema. La resolucion multi-plataforma garantiza que el resultado es la interseccion mas conservadora de todos los targets.
-
-**En el editor**: Inspector con 6 paneles, simulacion de plataforma en tiempo real (sin modificar assets), y Platform Health Dashboard para visualizar presupuestos. 9 comandos de consola y 12 nodos Blueprint.
-
-**Filosofia de diseno**: Si funciona en simulacion, funciona en hardware. Un solo asset. Una sola API. Cero arqueologia de configuracion.

@@ -166,8 +166,3 @@ The solution: bridge wiring on the L1 side uses only interfaces and delegate bin
 
 No L2 headers are included in L1 code. The star topology is preserved.
 
----
-
-## Resumen en Espanol
-
-PGX proporciona 10 clases base (Actor, Character, Pawn, GameMode, PlayerController, GameState, PlayerState, HUD, Component, CoreHUD) pre-cableadas con los 13 subsistemas. La configuracion es por-instancia en el panel Details (44 propiedades editables): participacion en guardado, suscripcion a game flow, consciencia de transiciones de nivel, consciencia de pantallas de carga, tags de audio. Todos los booleanos por defecto en false — el actor se comporta como su clase UE5 base hasta que se activa cada canal. 79 eventos Blueprint sobreescribibles permiten extender el comportamiento desde el Event Graph sin tocar C++. Las 10 clases son completamente subclaseables desde Blueprint (BlueprintType + Blueprintable). El cableado de bridge lee propiedades de instancia (no Data Assets), permitiendo que dos instancias de la misma clase tengan diferentes configuraciones. La seguridad de delegates se garantiza con bindings condicionales en begin-play, unbindings en end-play, y una auditoria de lifetime safety verificada. La topologia estrella se preserva: L1 no incluye headers de L2.

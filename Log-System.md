@@ -363,18 +363,3 @@ The extension pattern ensures this investment is future-proof. A renderer writte
 
 This is what observability looks like in a game framework: not more text, but better structure. Not more features in the viewer, but more knowledge in the data.
 
----
-
-## Resumen en Espanol
-
-El sistema Log v3.0 es un sistema de observabilidad polimorfica. Cada dominio PGX (Audio, Save, GameFlow, etc.) tiene su propia visualizacion en el Log Viewer.
-
-**El problema**: UE_LOG es texto plano. Cuando depuras audio, ves las mismas columnas que cuando depuras saves. La estructura de los datos se pierde al momento de escribir el log. No puedes ordenar, filtrar, ni graficar por campos especificos del dominio.
-
-**La solucion**: Entradas de log estructuradas con parametros tipados (clave-valor). Cada sistema escribe datos con su estructura intacta. 13 renderers de dominio (uno por sistema implementado + uno generico) saben como visualizar sus entradas con columnas especificas.
-
-**Patron de extension**: Struct + Renderer + Config DA. El viewer central nunca cambia. Nuevos dominios se auto-descubren via AssetRegistry. Los renderers son subclasificables en Blueprint.
-
-**En el editor**: Log Viewer con filtro de dominio, modos Live/Manual, ventanas de detalle con indicador STALE/LIVE, busqueda por texto y tags, exportacion JSON asincrona.
-
-**Filosofia**: No mas texto, sino mejor estructura. No mas features en el viewer, sino mas conocimiento en los datos. La inversion se compone: cada nuevo renderer hace al viewer mas valioso para todo el proyecto.

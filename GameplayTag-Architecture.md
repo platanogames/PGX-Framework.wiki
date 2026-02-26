@@ -144,8 +144,3 @@ GameplayTags solve this: the user creates new tags in the project's tag configur
 
 The tradeoff — tags are stringly-typed and can be misspelled — is mitigated by the editor's tag picker UI and the branch restriction metadata that limits which tags appear in which context.
 
----
-
-## Resumen en Espanol
-
-PGX usa 180+ GameplayTags con un modelo de propiedad por rama. Cada sistema posee sus ramas exclusivamente (Audio posee PGX.Audio.*, Save posee PGX.Save.*). Ningun sistema puede definir tags bajo la rama de otro. El editor enforce esta propiedad mediante metadata en propiedades editables que restringe el tag picker al branch del sistema dueño — aplicado en 18 propiedades editables. Tres excepciones por diseno: GameFlow (hub que recibe tags de todos los sistemas), Message (bus pub/sub — cualquier sistema publica/suscribe), y EventHandler (bus de comportamiento — cualquier sistema dispara eventos). El patron cross-DLL estandar declara tags en headers y los define en archivos fuente; modulos editor-only usan request en runtime en vez de linkear a instancias compiladas. Las definiciones estaticas en headers fallan bajo builds adaptivos no-unity (descubierto por experiencia real, revertido). Los tags se categorizan en: configuracion de sistema, gestion de estado, eventos/mensajes, categorias/clasificacion, y condiciones.

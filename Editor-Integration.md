@@ -578,8 +578,3 @@ The Scaffold tool automates project setup for new PGX-based projects:
    surface -- Content Browser, toolbar, Hub, inspector, accent bars. Visual
    identification is instant.
 
----
-
-## Resumen en Espanol
-
-PGX integra 23 paneles de editor nativos (NomadTabs) dockables que cubren cada subsistema y herramienta del framework. El Hub es un dashboard central con 12 tarjetas que dan acceso directo a cada inspector. El System Observer muestra el estado en tiempo real de todos los subsistemas con sparklines y health dots. La integracion con Content Browser proporciona 58 tipos de Data Asset organizados por sistema bajo una seccion dedicada "PGX FRAMEWORK", con codigos de color por sistema. El toolbar incluye 26 iconos SVG custom, 19 pins de acceso rapido configurables, y un submenu de herramientas. El Visual Construction System garantiza consistencia visual con un sistema de design tokens centralizado, 11 widgets atomicos reutilizables (accent bars, KPI chips, section dividers, sparklines, etc.), y 10 dogmas de diseno UX como ley permanente. Cada sistema registra comandos de consola con la convencion `pgx.{sistema}.{comando}`. El Test Dashboard ejecuta las 7 pruebas estandar de cada sistema. El Simulation Harness inyecta datos sinteticos en los 13 subsistemas para testing de integracion. El Scaffold automatiza la configuracion de nuevos proyectos con templates, validacion, y transacciones con undo.

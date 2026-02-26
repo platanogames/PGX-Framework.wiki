@@ -335,22 +335,3 @@ History and revert eliminate the state-tracking boilerplate. Every channel remem
 
 The result is a state management system where the game project never modifies framework code. States are tags. Rules are assets. Channels are independent. History is automatic. The skeleton is flexible.
 
----
-
-## Resumen en Espanol
-
-El sistema GameFlow v1.0 es un gestor de estado basado en GameplayTags con 8 canales independientes, validacion por Data Asset, historial, y revert.
-
-**El problema**: En UE5, los state machines se construyen con enums. Agregar un estado requiere recompilacion. Los estados son planos — no puedes separar estado de UI del estado de AI. La validacion es manual (cadenas if-else). No hay historial.
-
-**La solucion**: GameplayTags en lugar de enums. 8 canales independientes (Global, UI, Characters, AI, Cameras, Systems, LevelLogic, Actors). Cada canal es un FSM independiente con su propio estado, historial, y reglas de validacion.
-
-**Tags extensibles**: El framework define las ramas raiz. El proyecto del juego agrega sus estados como tags hijos via Project Settings. Cero modificacion de codigo del framework. Cero recompilacion.
-
-**Validacion declarativa**: Data Assets de reglas por canal. Destinos permitidos (whitelist), queries de veto (blacklist), permiso de revert. Sin regla = todo permitido (default permisivo).
-
-**Historial automatico**: Cada canal recuerda todos sus estados anteriores con timestamps. Revert a estado anterior es una llamada con validacion integrada.
-
-**En el editor**: Inspector con 8 canales coloreados, historial de transiciones cruzado, detalle por canal. 6 comandos de consola, 15 nodos Blueprint en 3 categorias.
-
-**Filosofia de diseno**: Los estados son tags (extensibles sin compilar). Las reglas son assets (auditables sin leer codigo). Los canales son independientes (el equipo de UI no afecta al equipo de AI). El esqueleto del juego es flexible por construccion.

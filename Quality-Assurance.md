@@ -88,7 +88,7 @@ Static analysis catches syntax-level issues. The Audit Doctrine catches architec
 
 ### Documentation
 
-**DA10 — Truth Sync**: AI navigation documents, human documentation, and source code must agree. When code changes, both documentation layers must be updated in the same operation.
+**DA10 — Truth Sync**: Documentation and source code must agree. When code changes, documentation must be updated in the same operation.
 
 **DA11 — Deliverable Completeness**: Every system must have all 15 per-system deliverables (or documented justifications for N/A items).
 
@@ -157,9 +157,7 @@ No system is marked as complete without verifying:
 
 - [ ] Code compiles with 0 errors, 0 warnings (warnings treated as errors)
 - [ ] All 15 per-system deliverables completed (or justified N/A)
-- [ ] AI navigation card created/updated and verified against source
-- [ ] Human documentation created (Architecture + Usage + Testing guides)
-- [ ] Project state document updated
+- [ ] Documentation created and verified (Architecture + Usage + Testing guides)
 - [ ] 13-item editor wiring checklist completed
 - [ ] Console commands registered and functional
 - [ ] All engineering standards (S0-S7) compliance verified
@@ -206,8 +204,3 @@ Quality in PGX is not a separate activity performed by a separate team. It is a 
 
 No single layer is sufficient. Together, they form a pipeline where each stage's output feeds the next stage's input, and the final output is a system that is correct, complete, and polished.
 
----
-
-## Resumen en Espanol
-
-El pipeline de QA de PGX tiene seis capas. Capa 1: clang-tidy con 30 checks en 3 niveles, orquestador por plugin con cache incremental, 957 warnings corregidos en 2 rondas. Capa 2: Doctrina de Auditoria con 13 reglas (DA0-DA12) que cubren seguridad de memoria (UPROPERTY guards, simetria de delegates), arquitectura (topologia estrella, integridad de dependencias de build), convenciones (logging, tags, fabricas, Blueprint) y UX (progressive disclosure, editor wiring). Capa 3: utilidades de test estandarizadas — 7+ funciones por sistema, 95+ en total, ejecutables desde el Test Dashboard. Capa 4: Simulation Harness con ~160 llamadas API cubriendo ~90% de la superficie publica. Capa 5: auditorias multi-agente — 4 agentes de IA independientes auditaron 22 paneles, produciendo 12 problemas sistemicos, 8 criticos, 42 mayores, con remediacion consolidada en 9 planes. Capa 6: Definition of Done con 8 items de bloqueo. Adicionalmente, una auditoria dedicada de lifetime safety corrigio ~190 lineas de capturas inseguras de punteros en callbacks asincronos y bindings de delegates.

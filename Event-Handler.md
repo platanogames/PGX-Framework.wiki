@@ -373,18 +373,3 @@ The telemetry and blackbox are not afterthoughts -- they are core features. In p
 
 For projects with dozens or hundreds of game events, the Event Handler provides the infrastructure that otherwise gets built ad-hoc in each system. One resolution mechanism, one cache, one telemetry pipeline, one debugging interface. Applied uniformly across the entire project.
 
----
-
-## Resumen en Espanol
-
-El Event Handler es un bus de resolucion de comportamiento data-driven. Mapea GameplayTags a clases handler via filas de DataTable, resolviendo y ejecutando comportamientos en runtime con un modelo 1:1 (un tag, un handler).
-
-Complementa el Message System (1:N notificacion) con ejecucion dirigida (1:1 accion). Junto con Message y Data Registry, forma la infraestructura L1 de tres buses: Message (notificar), EventHandler (ejecutar), Registry (almacenar).
-
-3 modos de lifecycle controlan la gestion de instancias: Singleton (una instancia para siempre), Cached (reutilizado hasta eviccion LRU), Ephemeral (nuevo por ejecucion, destruido despues). El sistema de condiciones permite prerequisitos por handler. El dispatch recursivo permite handlers compuestos con guarda de profundidad (default: 8).
-
-Telemetria por-tag (conteo de ejecuciones, tiempo promedio, tasa de fallo) y blackbox recorder (buffer circular de las ultimas 256 ejecuciones) proporcionan observabilidad de produccion sin necesidad de logging adicional. Reporte Markdown exportable manual o automaticamente al terminar una sesion PIE.
-
-Los handlers built-in (AutoSave, FlushConfig, condiciones de Loading/Saving, ceremonias Audio) demuestran el patron: comunicacion con sistemas L2 exclusivamente via Message Bus, sin dependencias directas. 27 nodos Blueprint cubren ejecucion, queries, registro, cache, telemetria y blackbox.
-
-Para equipos con docenas o cientos de eventos de juego, el Event Handler proporciona la infraestructura que de otro modo se construye ad-hoc en cada sistema -- un mecanismo de resolucion, un cache, un pipeline de telemetria, una interfaz de debugging. Aplicado uniformemente a todo el proyecto.

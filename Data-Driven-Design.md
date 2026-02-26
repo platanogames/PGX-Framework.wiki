@@ -415,8 +415,3 @@ When you need custom serialization? Create a Blueprint (or C++ class) that exten
 
 **The framework provides the engineering. You provide the game logic. The Data Asset connects them.**
 
----
-
-## Resumen en Espanol
-
-El diseno data-driven de PGX sigue una filosofia simple: el Data Asset es siempre la caja, y la clase custom del desarrollador es la forma que encaja en ella. Toda la configuracion de cada sistema vive en un Data Asset, no en constructores C++, archivos INI, ni Developer Settings. El workflow del desarrollador se reduce a tres pasos: crear el asset en el Content Browser, llenar propiedades en el panel Details, y el sistema lo descubre automaticamente via Asset Registry. PGX utiliza progressive disclosure -- cada Config DA muestra 3-5 propiedades esenciales por defecto, con el resto bajo el dropdown "Advanced", siguiendo el mismo patron que Epic aplica en toda la engine. El Class Override Pattern permite a los desarrolladores especificar su propia clase custom (Blueprint o C++) a traves del Data Asset, y el sistema base cede automaticamente sin crear instancias duplicadas. Con 58 tipos de Data Asset across 13 sistemas, todos siguen las mismas reglas: factory dedicada, color por sistema, tooltips, auto-discovery, y extension sin modificar el framework. El test de UX es claro: si un desarrollador nuevo necesita leer documentacion para saber DONDE configurar algo, el diseno ha fallado.

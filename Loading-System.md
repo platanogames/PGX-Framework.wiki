@@ -322,24 +322,3 @@ For the player, this means loading screens that always appear, always show accur
 
 The history system also serves as a powerful profiling tool. "Our Forest level loading screen averages 4.2 seconds, 1.8 seconds of which is shader compilation. If we pre-warm those shaders, we can cut loading time by 43%." This kind of data-driven optimization is impossible without instrumentation, and PGX provides it out of the box.
 
----
-
-## Resumen en Espanol
-
-El sistema de Loading resuelve el problema mas comun y frustrante del desarrollo en Unreal Engine: pantallas de carga que se destruyen durante la transicion, se quedan pegadas, muestran progreso falso, o rompen el estado de input del jugador.
-
-El problema fundamental: las pantallas de carga deben sobrevivir la destruccion del nivel, bloquear input sin perder estado, coordinar con compilacion de shaders, manejar errores de red, y proveer progreso preciso. La mayoria de implementaciones son un nido de bugs.
-
-La solucion de PGX:
-- **Overlay persistente**: sobrevive transiciones de nivel porque no forma parte del grafo de objetos del nivel
-- **Maquina de estados de 6 fases**: Idle, Preparing, FadingIn, Active, WaitingClose, FadingOut
-- **6 estrategias visuales**: Minimal, Imagen estatica, Slideshow, Material animado, Video, Custom
-- **Progreso combinado**: carga de assets + compilacion de shaders, con peso configurable y timeout
-- **Captura de input**: guarda estado del cursor/input al entrar, lo restaura exacto al salir
-- **Watchdog timers**: 2 timeouts de seguridad (Preparing 5s, WaitingClose 20s) impiden estados pegados
-- **3 politicas de reentrada**: Ignorar, Reiniciar, o Encolar solicitudes durante carga activa
-- **Manejo de errores de red**: se conecta a los delegates de fallo de red del engine
-
-8 codigos de resultado, 10 comandos de consola, 15 nodos Blueprint, inspector con catalogo de perfiles, historial de cargas, y controles de debug.
-
-El resultado: pantallas de carga que siempre aparecen, siempre muestran progreso real, y siempre se cierran. Nunca mas debugging de loading screens.

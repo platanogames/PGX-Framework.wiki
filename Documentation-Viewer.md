@@ -89,8 +89,3 @@ The rendering pipeline:
 
 The parser uses a proven C library for Markdown parsing, ensuring correct handling of edge cases in Markdown syntax. The Slate rendering layer is PGX-specific — it maps Markdown elements to the framework's visual token system.
 
----
-
-## Resumen en Espanol
-
-El Documentation Viewer renderiza Markdown de forma nativa usando widgets de Slate — sin navegador web, sin CEF, sin proceso Chromium externo. El Markdown se parsea en un arbol de elementos tipados y se renderiza como widgets Slate nativos con los mismos tokens de diseno que el resto de paneles PGX. Incluye busqueda de texto completo a traves de 90+ archivos de documentacion, marcadores persistentes, recarga en vivo via file watcher, y navegacion por referencias cruzadas con historial atras/adelante. Todo el contenido es bilingue (ingles/espanol). La decision de renderizado nativo elimina la dependencia de CEF, reduce la huella de memoria, acelera el arranque, y mantiene la consistencia visual con el resto del editor.

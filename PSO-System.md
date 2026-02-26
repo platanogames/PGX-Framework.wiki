@@ -297,20 +297,3 @@ The result is a game that feels polished from the first frame. No stuttering. No
 
 For teams shipping on multiple platforms, the context-based activation model means the same configuration assets work everywhere. The cache is per-platform, but the configuration is universal.
 
----
-
-## Resumen en Espanol
-
-El sistema PSO resuelve el problema de los tirones (hitches) que ocurren durante los primeros segundos de juego, causados por la compilacion en tiempo real de Pipeline State Objects (combinaciones de material + tipo de malla + pase de renderizado).
-
-En lugar de listas manuales o caches binarios fragiles, PGX usa Data Assets de configuracion que el sistema descubre automaticamente. El desarrollador declara que materiales y tipos de malla usa su juego, y el sistema los pre-compila de forma asincrona antes de que el jugador los vea.
-
-Caracteristicas principales:
-- **Maquina de estados de 6 fases**: Idle, Loading, Compiling, Complete, Failed, Paused
-- **4 modos de activacion**: al iniciar, al cargar nivel, por tag de estado, o manualmente
-- **3 politicas de concurrencia**: rechazar nuevo, cancelar y reiniciar, o fusionar
-- **Modo de grabacion**: captura los PSOs reales que tu juego necesita durante sesiones de prueba
-- **Cache persistente a disco** con 4 politicas de guardado
-- **14 comandos de consola**, **19 nodos Blueprint**, inspector dedicado
-
-El resultado: un juego que se siente pulido desde el primer frame. Sin tirones. Sin compilaciones visibles. El GPU ya hizo el trabajo antes de que los ojos del jugador lleguen a la pantalla.

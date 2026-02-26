@@ -113,14 +113,4 @@ PGX follows five core principles:
 
 ---
 
-## Resumen en Español
-
-PGX (Professional Game Extensions) es un framework modular profesional en C++ para Unreal Engine 5. Proporciona 26 plugins con 13 sistemas production-ready que cubren las necesidades arquitectónicas más comunes: sistema de guardado con versionado y migración, audio con mezcla de 5 capas y ducking, pantallas de carga persistentes, máquina de estados multi-canal, precalentamiento de shaders, perfiles de plataforma, observabilidad del garbage collector, y más.
-
-Cada sistema sigue el mismo patrón probado: subsistema, Data Asset de configuración, comandos de consola, librería Blueprint, utilidad de test, y panel de editor. Todo configurable sin tocar código, todo observable en tiempo real.
-
-No es un template de juego — es middleware profesional. La capa arquitectónica entre un proyecto UE5 vacío y una arquitectura de juego lista para producción.
-
----
-
 *PGX Framework is developed by [Platano Games](https://www.platanogames.es). See [Licensing & Distribution](Licensing-and-Distribution) for commercial terms.*

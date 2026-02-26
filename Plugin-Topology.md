@@ -325,8 +325,3 @@ Most UE5 frameworks optimize for features first and modularity second. PGX inver
 
 The cost is three validated exceptions and the discipline to route all cross-plugin communication through the L1 message bus. For 13 production systems and counting, that cost has been worth it.
 
----
-
-## Resumen en Espanol
-
-La topologia estrella es la decision arquitectonica fundamental de PGX. Cada plugin L2 depende unicamente de L1 Core Runtime, sin dependencias L2-a-L2, con exactamente 3 excepciones validadas (Loading necesita GameFlow y PSO para transiciones seguras, PSO necesita GameFlow para activar pipelines). Esta topologia esta reforzada a nivel de build system, manifiesto de workspace, y script de validacion CI. El resultado practico es que cualquier plugin L2 puede ser eliminado o distribuido independientemente sin afectar al resto del framework. La comunicacion entre plugins se realiza a traves del Message Bus de L1, un sistema pub/sub asincronico que desacopla completamente al emisor del receptor. Los modulos Editor tienen reglas mas permisivas -- pueden referenciar modulos Runtime de L2 para crear factories, inspectores y type actions, pero esta referencia solo existe en el editor, nunca en el build de distribucion. Con 13 sistemas en produccion y 14 mas scaffolded, la topologia ha mantenido su integridad sin necesidad de nuevas excepciones.

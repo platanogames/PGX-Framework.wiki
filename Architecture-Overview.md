@@ -291,7 +291,7 @@ Architecture without enforcement is aspiration. PGX codifies its engineering sta
 
 **S1: Delegate Lifecycle Guard.** Every delegate binding has a symmetric unbinding. This is the number-one source of crashes in UE5 projects -- a delegate fires into a destroyed object. PGX enforces bind/unbind symmetry at the pattern level, with verification rules for every delegate call.
 
-**S2: Contract Truth Sync.** Documentation must match code. When a system changes, both AI navigation docs and human-facing docs must be updated in the same session. Stale documentation is treated as a defect.
+**S2: Contract Truth Sync.** Documentation must match code. When a system changes, all documentation must be updated in the same session. Stale documentation is treated as a defect.
 
 **S3: Build Dependency Integrity.** Every include implies a build dependency. Dependencies are minimal and correct. No L2-to-L2 runtime dependencies (star topology enforcement).
 
@@ -395,8 +395,3 @@ PGX uses a branch strategy for engine version support:
 
 This strategy allows studios to stay on a stable engine version while PGX development moves forward, then upgrade on their own schedule.
 
----
-
-## Resumen en Espanol
-
-PGX es un framework modular C++ para Unreal Engine 5 construido sobre un modelo de tres capas: L1 (Core Runtime), L2 (plugins de funcionalidad), y la capa Template (tu juego). La topologia estrella es la decision arquitectonica mas importante: cada plugin L2 depende unicamente de L1, nunca de otro L2, con solo 3 excepciones validadas y documentadas relacionadas con el orden de carga. Esto garantiza que cualquier plugin puede ser eliminado o distribuido de forma independiente sin afectar al resto. Cada sistema production-ready entrega 15 artefactos obligatorios que incluyen subsistema, Data Asset de configuracion, comandos de consola, libreria Blueprint, utilidad de testing, panel inspector, y documentacion. La comunicacion entre plugins se realiza exclusivamente a traves del Message Bus de L1, un sistema pub/sub tipado con canales basados en Gameplay Tags. El framework contiene 26 plugins, 13 sistemas en produccion, mas de 1300 archivos fuente, 23 paneles de editor, y 170+ nodos Blueprint. PGX no es un template -- es la capa arquitectonica entre UE5 y tu juego, disenada para escalar desde un desarrollador solo hasta un equipo de 50 personas sin fricciones.
