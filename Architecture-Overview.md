@@ -1,6 +1,6 @@
 # Architecture Overview
 
-> PGX v0.4.0 | Unreal Engine 5.6.1 | 26 Plugins | 13 Production Systems
+> PGX v0.4.0 | Unreal Engine 5.6.1 | 27 Plugins | 13 Production Systems
 
 ---
 
@@ -135,7 +135,7 @@ No new L2-to-L2 exceptions have been added since the architecture was establishe
 
 ## The Plugin Ecosystem
 
-PGX v0.4.0 contains 26 plugins organized across the three layers:
+PGX v0.4.0 contains 27 plugins organized across the three layers:
 
 ### L1 -- Foundation (1 Plugin, Multiple Systems)
 
@@ -164,7 +164,7 @@ The Core plugin contains all infrastructure systems:
 | **MGOS** | Production | Garbage collection observability: inference-based monitoring, leak detection, behavioral profiling |
 | Input through Cinematic | Scaffolded | 14 systems with plugin structure ready, awaiting implementation |
 
-### Tool Plugins (4 Production)
+### Tool Plugins (5 Production)
 
 | Plugin | What It Does |
 |--------|-------------|
@@ -173,7 +173,7 @@ The Core plugin contains all infrastructure systems:
 | **Sim Harness** | Simulation and testing harness with deep injection across 13 systems |
 | **Scaffold** | Automated project scaffolding with templates and transactional execution |
 
-Plus two specialized tools: Version Control integration and Agent Bridge for automation.
+Plus Version Control integration for Git workflow support.
 
 ---
 
@@ -239,16 +239,16 @@ For deterministic behavior resolution (where multiple handlers might respond to 
 
 | Metric | Value |
 |--------|-------|
-| Plugins | **26** (1 L1, 21 L2, 4 tool) |
+| Plugins | **27** (1 L1, 21 L2, 5 tool) |
 | Production systems | **13** |
 | Source files | **1,300+** |
 | Data Asset types | **58** |
-| Editor panels | **23** dockable NomadTabs |
+| Editor panels | **25** dockable NomadTabs |
 | Console commands | **95+** |
 | Blueprint nodes | **170+** |
 | Gameplay tags | **180+** |
 | Test functions | **95+** |
-| Custom SVG icons | **26** |
+| Custom SVG icons | **28** |
 | Documentation files | **90+** |
 | Static analysis warnings fixed | **957** |
 | L2-to-L2 runtime exceptions | **3** (validated, documented) |
@@ -265,7 +265,7 @@ Every production system ships with an **inspector panel** -- a dockable Slate ta
 
 ### The Toolbar
 
-A unified PGX toolbar provides quick access to all 23 inspector panels, organized by system. Quick-access pins allow developers to dock their most-used panels. The toolbar also hosts the system observer (a live dashboard of all subsystem states), the test dashboard (run all system tests with color-coded results), and shortcuts to documentation.
+A unified PGX toolbar provides quick access to all 25 inspector panels, organized by system. Quick-access pins allow developers to dock their most-used panels. The toolbar also hosts the system observer (a live dashboard of all subsystem states), the test dashboard (run all system tests with color-coded results), and shortcuts to documentation.
 
 ### Content Browser
 
@@ -273,7 +273,7 @@ The Content Browser extension adds a dedicated PGX section to the right-click me
 
 ### The Design System
 
-PGX panels follow a visual construction system with shared design tokens -- fonts, colors, spacing, and accent colors are defined in a single source of truth. Eleven atomic widgets (accent bars, section dividers, KPI chips, status badges, footer bars, and more) ensure visual consistency across all 23 panels. Ten UX design dogmas govern layout decisions. The result is that every panel looks like it belongs to the same product, not like it was written by thirteen different developers on thirteen different days.
+PGX panels follow a visual construction system with shared design tokens -- fonts, colors, spacing, and accent colors are defined in a single source of truth. Eleven atomic widgets (accent bars, section dividers, KPI chips, status badges, footer bars, and more) ensure visual consistency across all 25 panels. Ten UX design dogmas govern layout decisions. The result is that every panel looks like it belongs to the same product, not like it was written by thirteen different developers on thirteen different days.
 
 ### Why This Matters Architecturally
 

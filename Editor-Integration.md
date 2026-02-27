@@ -1,4 +1,4 @@
-# Editor Integration -- 23 Panels, One Framework
+# Editor Integration -- 25 Panels, One Framework
 
 ## The Problem
 
@@ -22,9 +22,9 @@ inspect, configure, and debug the entire framework without opening a source file
 
 ---
 
-## The 23 NomadTabs
+## The 25 NomadTabs
 
-PGX registers 23 dockable editor panels (NomadTabs) that can be opened from the
+PGX registers 25 dockable editor panels (NomadTabs) that can be opened from the
 toolbar, pinned to the layout, and arranged alongside your viewport and Details
 panel.
 
@@ -67,7 +67,6 @@ panel.
 | Docs Viewer        | Documentation v1.1  | Native Slate markdown renderer     |
 | Version Control    | Version Control v1.0| Source control integration         |
 | Simulation Harness | Sim Harness v2.0    | Deep injection test environment    |
-| Agent Bridge       | Agent Bridge v0.2   | HTTP automation API + chat         |
 | Visual Showcase    | Visual Construction | Design token gallery + widgets     |
 | Scaffold           | Scaffold v0.2       | Automated project setup wizard     |
 
@@ -106,13 +105,13 @@ or tool, arranged in a grid:
 |  |  [Open]        |  |  [Open]        |  |  [Open]        |          |
 |  +----------------+  +----------------+  +----------------+           |
 |                                                                       |
-|  +----------------+  +----------------+  +----------------+           |
-|  |  SIM HARNESS   |  |  AGENT BRIDGE  |  |  SCAFFOLD      |          |
-|  |  PSPH v2.0     |  |  v0.2.0        |  |  v0.2.0        |          |
-|  |  Deep inject   |  |  HTTP autom.   |  |  Project       |          |
-|  |  test env      |  |  bridge        |  |  scaffolding   |          |
-|  |  [Open]        |  |  [Open]        |  |  [Open]        |          |
-|  +----------------+  +----------------+  +----------------+           |
+|  +----------------+  +----------------+                               |
+|  |  SIM HARNESS   |  |  SCAFFOLD      |                              |
+|  |  PSPH v2.0     |  |  v0.2.0        |                              |
+|  |  Deep inject   |  |  Project       |                              |
+|  |  test env      |  |  scaffolding   |                              |
+|  |  [Open]        |  |  [Open]        |                              |
+|  +----------------+  +----------------+                               |
 +-----------------------------------------------------------------------+
 ```
 
@@ -237,11 +236,11 @@ opens it in the Details panel. No wizard, no dialog, no configuration step.
 
 ---
 
-## Toolbar: 26 Icons, Quick Access, Tools Menu
+## Toolbar: 28 Icons, Quick Access, Tools Menu
 
 PGX adds a toolbar section to the UE5 main toolbar with three components:
 
-### 1. Quick Access Bar (19 Pins)
+### 1. Quick Access Bar (25 Pins)
 
 Each system inspector can be pinned to the toolbar for one-click access. The
 developer toggles pins through Editor Settings. When pinned, the system's SVG icon
@@ -280,7 +279,6 @@ PGX v
 +-- Test Dashboard
 +-- Platform Health
 +-- Simulation Harness
-+-- Agent Bridge
 +-- Visual Showcase
 +-- Scaffold
 +-- Docs Viewer
@@ -289,7 +287,7 @@ PGX v
 
 ### 3. Custom SVG Icons
 
-PGX includes 26 custom SVG icons, one per system and tool. These icons are designed
+PGX includes 28 custom SVG icons, one per system and tool. These icons are designed
 at 20x20 and 40x40 pixel sizes for standard and high-DPI displays. They appear in:
 
 - The toolbar quick-access bar
@@ -305,7 +303,7 @@ transparent backgrounds, optimized for readability at small sizes.
 
 ## Visual Construction System
 
-All 23 panels share a consistent visual language enforced by a design token system.
+All 25 panels share a consistent visual language enforced by a design token system.
 Instead of each panel author choosing their own fonts, colors, spacing, and widget
 styles, every visual decision is centralized:
 
@@ -359,7 +357,7 @@ Semantic Colors:
 | Health Dots      | Color-coded dot indicators for system health         |
 | Graph Legend      | Labeled legend for sparkline and graph widgets       |
 
-These widgets are used 167+ times across the 23 panels. A panel author composes
+These widgets are used 167+ times across the 25 panels. A panel author composes
 their layout from these building blocks, and the token system guarantees that a
 "Section Divider" in the Save Inspector looks identical to one in the Audio Inspector.
 
@@ -557,17 +555,17 @@ The Scaffold tool automates project setup for new PGX-based projects:
 
 ## Key Takeaways
 
-1. **Every system is observable.** 23 dockable panels, 40+ console commands, live
+1. **Every system is observable.** 25 dockable panels, 40+ console commands, live
    dashboards. You never need to add a log statement to understand system state.
 
 2. **Content Browser is the entry point.** 58 Data Asset types organized by system,
    color-coded, one click to create. No wizards, no dialogs.
 
 3. **Visual consistency is enforced.** A design token system and 11 atomic widgets
-   guarantee that all 23 panels look like they belong to the same framework. Ten
+   guarantee that all 25 panels look like they belong to the same framework. Ten
    design dogmas prevent visual drift.
 
-4. **Toolbar is customizable.** 19 pinnable shortcuts, 26 custom SVG icons, a tools
+4. **Toolbar is customizable.** 25 pinnable shortcuts, 28 custom SVG icons, a tools
    submenu with everything. Each developer configures their own quick-access bar.
 
 5. **Testing is built-in.** Test Dashboard runs all system tests from one panel.

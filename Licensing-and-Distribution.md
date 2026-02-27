@@ -69,8 +69,8 @@ The Community tier exists because PGX was born in an independent development con
 ### What "Free" Means
 
 - Full source code access -- identical to paid tiers
-- All 26 plugins, all 13 production-ready systems
-- All editor tooling (23 panels, 58 Data Asset factories, 26 SVG icons)
+- All 27 plugins, all 13 production-ready systems
+- All editor tooling (25 panels, 58 Data Asset factories, 28 SVG icons)
 - All documentation (90+ files, bilingual English/Spanish)
 - All future updates and new systems
 - Community support through official channels

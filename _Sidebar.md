@@ -28,7 +28,6 @@
 * [Overview](Tooling-Overview)
 * [Editor Tools](Editor-Tools)
 * [Simulation Harness](Simulation-Harness)
-* [Agent Bridge](Agent-Bridge)
 * [Project Scaffold](Project-Scaffold)
 * [Documentation Viewer](Documentation-Viewer)
 * [Version Control](Version-Control)

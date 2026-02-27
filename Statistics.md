@@ -8,7 +8,7 @@ Hard numbers verified against the current codebase. PGX Framework v0.4.0, Unreal
 
 | Metric | Value |
 |--------|-------|
-| Total plugins | **26** |
+| Total plugins | **27** |
 | Production-ready systems | **13** |
 | Planned L2 plugins (stub) | **14** |
 | Source files | **1,300+** |
@@ -20,11 +20,11 @@ Hard numbers verified against the current codebase. PGX Framework v0.4.0, Unreal
 
 | Metric | Value |
 |--------|-------|
-| Dockable inspector panels (NomadTabs) | **23** |
-| Custom SVG icons | **26** |
+| Dockable inspector panels (NomadTabs) | **25** |
+| Custom SVG icons | **28** |
 | Data Asset factories | **58** |
 | Blueprint class factories | **23** |
-| Quick access toolbar pins | **19** |
+| Quick access toolbar pins | **25** |
 | Hub dashboard system cards | **12** |
 | Content Browser asset categories | **8+** |
 

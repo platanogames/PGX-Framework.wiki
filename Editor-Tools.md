@@ -20,11 +20,11 @@ PGX Editor Tools solves this by making **every system visually inspectable from 
 
 ## The Visual Construction System
 
-Before we talk about individual panels, we need to talk about why all 23 of them look and feel the same. That consistency is not accidental — it's the result of a design token system that serves as the single source of truth for every visual decision in the framework's editor UI.
+Before we talk about individual panels, we need to talk about why all 25 of them look and feel the same. That consistency is not accidental — it's the result of a design token system that serves as the single source of truth for every visual decision in the framework's editor UI.
 
 ### Design Tokens
 
-A single header file defines every color, font, spacing value, border radius, and motion timing used across all PGX editor panels. There are no hardcoded hex values scattered across 23 different files. There are no "magic numbers" for padding. Every visual property traces back to a named token.
+A single header file defines every color, font, spacing value, border radius, and motion timing used across all PGX editor panels. There are no hardcoded hex values scattered across 25 different files. There are no "magic numbers" for padding. Every visual property traces back to a named token.
 
 The token categories:
 
@@ -60,7 +60,7 @@ On top of the token system, PGX provides 11 purpose-built Slate widgets that enc
 
 ### The 10 UX Design Dogmas
 
-These are non-negotiable rules that govern every editor panel in the framework. They emerged from a formal audit process (four independent AI agents reviewed all 22 panels and scored them on a 20-point UX scale) and were codified as permanent design law.
+These are non-negotiable rules that govern every editor panel in the framework. They emerged from a formal audit process (four independent reviewers evaluated all 22 panels and scored them on a 20-point UX scale) and were codified as permanent design law.
 
 **D1 — Vertical Oxygen**: Section dividers carry 24px top padding. Content blocks never touch without explicit spacing. If it looks cramped, it is cramped.
 
@@ -91,7 +91,7 @@ The Hub is the framework's landing page. Twelve system cards arranged in a grid,
 - System name and version
 - Health status indicator (using Health Dot widgets)
 - One-click navigation to the system's inspector panel
-- Agent badges for interactive tutorials
+- Tutorial badges for interactive walkthroughs
 
 The Hub is not a status page — it is a navigation surface. It answers one question: "Which system do I need to look at?" and gets you there in one click.
 
@@ -177,7 +177,7 @@ The Showcase is not documentation — it is a live rendering of the actual token
 
 The PGX toolbar integrates into UE5's main toolbar with:
 
-- **Quick Access buttons**: Up to 19 pinnable shortcuts for frequently used inspector panels. Pin preferences persist in editor settings.
+- **Quick Access buttons**: Up to 25 pinnable shortcuts for frequently used inspector panels. Pin preferences persist in editor settings.
 - **Tools submenu**: Complete list of all available inspector panels and tool windows.
 - **Safe Restart**: A guarded editor restart command (Ctrl+Shift+R) that checks for active PIE sessions and unsaved packages before proceeding.
 
@@ -235,9 +235,9 @@ This checklist exists because editor wiring was consistently the most-forgotten 
 
 ## The Audit Pipeline
 
-The editor tooling was not built once and shipped. It went through a formal multi-agent audit:
+The editor tooling was not built once and shipped. It went through a formal multi-perspective audit:
 
-1. **Four independent AI agents** (different models, different perspectives) audited all 22 panels
+1. **Four independent reviewers** (different perspectives) audited all 22 panels
 2. **Consolidated findings**: 12 systemic issues, 8 critical, 42 major, 28 minor, 15 suggestions
 3. **Average UX score before remediation**: 11.9 out of 20
 4. **9 implementation plans** executed across all panels

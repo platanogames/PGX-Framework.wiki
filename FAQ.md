@@ -68,7 +68,7 @@ It means no hardcoded values. Save slot counts, audio mix layers, loading screen
 
 ### What editor panels does PGX provide?
 
-PGX includes 23 dockable panels (NomadTabs) covering system inspection, testing, documentation, and productivity. Key panels include the System Observer (live subsystem status), Test Dashboard (automated test runner), Log Viewer (polymorphic domain rendering), and per-system inspectors for Save, GameFlow, PSO, Audio, and more. Each panel follows the same visual design language with consistent layout, color coding, and interaction patterns.
+PGX includes 25 dockable panels (NomadTabs) covering system inspection, testing, documentation, and productivity. Key panels include the System Observer (live subsystem status), Test Dashboard (automated test runner), Log Viewer (polymorphic domain rendering), and per-system inspectors for Save, GameFlow, PSO, Audio, and more. Each panel follows the same visual design language with consistent layout, color coding, and interaction patterns.
 
 ### How does PGX integrate with the Content Browser?
 

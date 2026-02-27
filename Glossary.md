@@ -30,9 +30,9 @@ Key terms used throughout PGX documentation.
 
 ## Editor
 
-- **NomadTab**: An Unreal Editor dockable panel that can be placed anywhere in the editor layout. PGX registers 23 custom NomadTabs, each providing a specialized inspector or tool for a specific system.
+- **NomadTab**: An Unreal Editor dockable panel that can be placed anywhere in the editor layout. PGX registers 25 custom NomadTabs, each providing a specialized inspector or tool for a specific system.
 
-- **Quick Access Pin**: A toolbar shortcut that opens a specific inspector panel with one click. PGX provides 19 pinnable quick access entries, configurable through Editor Settings.
+- **Quick Access Pin**: A toolbar shortcut that opens a specific inspector panel with one click. PGX provides 25 pinnable quick access entries, configurable through Editor Settings.
 
 - **Hub Dashboard**: A centralized panel showing cards for all implemented systems. Each card displays system status, key metrics, and a button to open the corresponding inspector. The Hub serves as the entry point for PGX editor navigation.
 
@@ -48,7 +48,7 @@ Key terms used throughout PGX documentation.
 
 - **Visual Token**: A named constant representing a color, font, spacing value, or other visual property. All PGX editor panels draw from a single source of truth for visual consistency. Over 60 tokens are defined, covering system-specific accent colors, standard font sizes, spacing units, and status indicators.
 
-- **Atomic Widget**: A reusable Slate component built on the Visual Token system. PGX provides 11 atomic widget types (accent bars, section dividers, KPI chips, status badges, panel headers, footer bars, table rows, and more) used across all 23 panels. 167 instances are deployed throughout the editor.
+- **Atomic Widget**: A reusable Slate component built on the Visual Token system. PGX provides 11 atomic widget types (accent bars, section dividers, KPI chips, status badges, panel headers, footer bars, table rows, and more) used across all 25 panels. 167 instances are deployed throughout the editor.
 
 - **UX Dogma**: One of 10 non-negotiable design rules governing all PGX editor panels. These cover information hierarchy, color usage, typography, interactivity, and visual consistency. Every panel is audited against these dogmas.
 
@@ -69,8 +69,6 @@ Key terms used throughout PGX documentation.
 - **Simulation Harness**: A tool that injects realistic test data across all 13 implemented systems. It populates save slots, game flow states, audio playback, PSO pipelines, and more -- approximately 160 API calls covering 90% of the framework's surface. Used for evaluating editor panels, testing system interactions, and demonstrating the framework.
 
 - **Audit Doctrine**: A set of 13 code quality rules covering aspects that automated static analysis cannot detect -- architectural compliance, naming conventions, documentation completeness, delegate lifecycle safety, and editor wiring integrity.
-
-- **Agent Bridge**: An HTTP-based automation interface that allows external tools to perform editor operations programmatically. Supports asset creation, duplication, renaming, and deletion through authenticated REST endpoints.
 
 - **Scaffold**: An automated project scaffolding tool that creates folder structures, Data Assets, and starter configurations from built-in or custom templates. Provides a guided three-phase workflow with undo support.
 

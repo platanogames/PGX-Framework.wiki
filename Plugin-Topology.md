@@ -1,6 +1,6 @@
 # Plugin Topology -- Star Architecture for Modular UE5 Frameworks
 
-> PGX v0.4.0 | 26 Plugins | Star Topology | 3 Validated Exceptions
+> PGX v0.4.0 | 27 Plugins | Star Topology | 3 Validated Exceptions
 
 ---
 
@@ -104,7 +104,6 @@ Editor-only plugins that do not run in shipping builds:
 | **Sim Harness** | Deep injection testing across 13 systems |
 | **Scaffold** | Automated project scaffolding with templates |
 | **Version Control** | Git integration for editor workflow |
-| **Agent Bridge** | HTTP automation bridge for external tools |
 
 Tool plugins may reference L2 Runtime modules in their editor code (for inspector panels and factories), but this is editor-only -- no runtime coupling.
 
@@ -230,7 +229,7 @@ The star topology is not a guideline. It is enforced at multiple levels:
 3. Register the plugin in the workspace manifest.
 4. Implement the 15 per-system deliverables.
 
-The existing 25 plugins do not change. Build times increase by only the new module's compilation cost, not proportionally to the framework's size. The dependency graph gains one new spoke.
+The existing 27 plugins do not change. Build times increase by only the new module's compilation cost, not proportionally to the framework's size. The dependency graph gains one new spoke.
 
 ### When the Star Is Not Enough
 

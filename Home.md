@@ -1,6 +1,6 @@
 # PGX Framework — Professional Game Extensions for Unreal Engine 5
 
-> **v0.4.0** | **UE 5.6.1** | **26 plugins** | **13 production systems** | **1,300+ source files**
+> **v0.4.0** | **UE 5.6.1** | **27 plugins** | **13 production systems** | **1,300+ source files**
 
 ---
 
@@ -36,7 +36,7 @@ PGX solves this by providing **battle-tested implementations** of these common s
 - **[Initialization Pipeline](Initialization-Pipeline)** — Deterministic boot sequence
 - **[Cross-Plugin Communication](Cross-Plugin-Communication)** — Three-bus model
 - **[Blueprint API Design](Blueprint-API-Design)** — Uniform categories, progressive disclosure
-- **[Editor Integration](Editor-Integration)** — 23 panels, toolbar, Content Browser
+- **[Editor Integration](Editor-Integration)** — 25 panels, toolbar, Content Browser
 
 ### Systems
 
@@ -59,10 +59,9 @@ Each of PGX's 13 production-ready systems follows the same proven architecture w
 | [**Event Handler**](Event-Handler) | v1.0 | Data-driven behavior resolution with telemetry |
 
 ### Tooling
-- **[Overview](Tooling-Overview)** — 6 tool plugins
+- **[Overview](Tooling-Overview)** — 5 tool plugins
 - **[Editor Tools](Editor-Tools)** — Visual Construction System, NomadTabs, Hub
 - **[Simulation Harness](Simulation-Harness)** — 13-system injection with ~160 API calls
-- **[Agent Bridge](Agent-Bridge)** — AI-assisted development
 - **[Project Scaffold](Project-Scaffold)** — Template-based project setup
 - **[Documentation Viewer](Documentation-Viewer)** — Native Slate Markdown renderer
 - **[Version Control](Version-Control)** — Git workflow integration
@@ -86,16 +85,16 @@ Each of PGX's 13 production-ready systems follows the same proven architecture w
 
 | Metric | Value |
 |--------|-------|
-| Total plugins | **26** |
+| Total plugins | **27** |
 | Source files | **1,300+** |
 | Production-ready systems | **13** |
 | Data Asset types | **58** |
-| Editor panels (NomadTabs) | **23** |
+| Editor panels (NomadTabs) | **25** |
 | Console commands | **95+** |
 | Blueprint nodes | **170+** |
 | GameplayTags | **180+** |
 | Test functions | **95+** |
-| Custom SVG icons | **26** |
+| Custom SVG icons | **28** |
 | Documentation files | **90+** |
 | Static analysis warnings fixed | **957** |
 

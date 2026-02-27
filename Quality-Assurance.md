@@ -124,12 +124,12 @@ The harness catches the bugs that individual test utilities miss: cross-system t
 
 ---
 
-## Layer 5: Multi-Agent Panel Audits
+## Layer 5: Multi-Perspective Panel Audits
 
 PGX pioneered a formal audit process for editor UI quality:
 
-1. **Audit guide**: A structured prompt defining evaluation criteria across 5 dimensions (layout, information density, interactivity, visual consistency, accessibility)
-2. **Four independent AI agents**: Different models with different biases and strengths audit all panels simultaneously
+1. **Audit guide**: A structured evaluation criteria across 5 dimensions (layout, information density, interactivity, visual consistency, accessibility)
+2. **Four independent reviewers**: Different perspectives and strengths audit all panels simultaneously
 3. **Per-panel scoring**: Each panel receives a score out of 20 on each dimension
 4. **Consolidated report**: Cross-referencing all four audits, deduplicating findings, prioritizing by severity
 

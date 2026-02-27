@@ -12,7 +12,7 @@ You build your second panel. You pick font sizes again, slightly different this 
 
 By the tenth panel, you have ten different visual vocabularies. Every panel "looks fine" on its own, but switching between them feels like switching between applications built by different teams. The Mental model overhead is real: the user has to re-learn visual cues every time they change panels.
 
-This is not a hypothetical scenario. It is exactly what happened in PGX before the Visual Construction System was built. A formal audit by four independent AI agents scored the framework's 22 panels at an average of 11.9 out of 20 on visual consistency. The bottom panels scored 7 out of 20.
+This is not a hypothetical scenario. It is exactly what happened in PGX before the Visual Construction System was built. A formal audit by four independent reviewers scored the framework's 22 panels at an average of 11.9 out of 20 on visual consistency. The bottom panels scored 7 out of 20.
 
 The solution is not "try harder" or "follow guidelines." The solution is a system that makes inconsistency harder than consistency.
 
@@ -20,7 +20,7 @@ The solution is not "try harder" or "follow guidelines." The solution is a syste
 
 ## The Token System
 
-A single header file defines every visual value used across all 23 PGX editor panels. There are no hardcoded colors, no magic numbers, no per-file font definitions. Every visual decision traces back to a named token.
+A single header file defines every visual value used across all 25 PGX editor panels. There are no hardcoded colors, no magic numbers, no per-file font definitions. Every visual decision traces back to a named token.
 
 ### Color Tokens
 
