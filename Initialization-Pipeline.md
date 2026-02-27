@@ -156,7 +156,7 @@ scope).
 
 ---
 
-## Config Asset Auto-Discovery
+## Config Resolution: Settings-First
 
 Every PGX subsystem follows the same data-driven initialization pattern:
 
@@ -165,10 +165,10 @@ Initialize()
   |
   +-- InitializeDependency<PreviousSubsystem>()
   |
-  +-- AssetRegistry scan for Config Data Asset
+  +-- Resolve Config DA from Project Settings
   |     |
-  |     +-- Found? --> Read configuration values
-  |     +-- Not found? --> Use compiled defaults, log warning
+  |     +-- Assigned? --> Read configuration values
+  |     +-- Not assigned? --> Use compiled defaults, log warning
   |
   +-- Apply configuration
   |
@@ -178,16 +178,12 @@ Initialize()
 ```
 
 The Config Data Asset is a specialized asset type that the developer creates in the
-Content Browser. Each system has exactly one config type. The subsystem discovers it
-at initialization through an AssetRegistry query filtered by asset class -- no manual
-registration, no path hardcoding.
+Content Browser. Each system has exactly one config type. The developer assigns it in
+**Project Settings > PGX** -- one slot per system, deterministic and explicit. No
+ambiguity about which asset is active.
 
-This timing is safe because UE5 guarantees that the AssetRegistry is fully
-populated by the time `UGameInstanceSubsystem::Initialize()` runs, in both editor
-and packaged builds.
-
-If no config asset exists, the system operates with sensible defaults. The developer
-is never forced to create configuration before getting a working system.
+If no config asset is assigned, the system operates with sensible defaults. The
+developer is never forced to create configuration before getting a working system.
 
 ---
 
@@ -312,8 +308,8 @@ diagnostic.
 2. **Each scope has a reason.** GameInstance for session data, World for level data,
    Engine for observability. No system is in the wrong scope.
 
-3. **Config discovery is safe.** AssetRegistry is guaranteed ready at
-   GameInstanceSubsystem init time. No timing hacks needed.
+3. **Config resolution is deterministic.** Each system reads its Config DA from
+   Project Settings -- one slot, one asset, no ambiguity.
 
 4. **Delegates are symmetric.** Every bind has an unbind. The lifecycle scope
    determines where each pair lives.

@@ -52,7 +52,7 @@ Both, by design. Over 170 Blueprint nodes cover the full API surface, organized 
 
 ### How do I configure a PGX system?
 
-Create a Data Asset in the Content Browser, fill in properties in the Details panel, done. Every PGX system discovers its configuration automatically through the Asset Registry at initialization. There is no registration step, no code to write, no configuration file to edit. Simple properties are visible by default; advanced properties appear under expandable sections. A developer who has never read PGX documentation should be able to configure a system by following the editor UI.
+Create a Config Data Asset in the Content Browser, fill in properties in the Details panel, and assign it to the system's config slot in **Project Settings > PGX**. Each system has one slot -- one asset, one source of truth, deterministic resolution. There is no code to write, no configuration file to edit, no ambiguity about which asset is active. Simple properties are visible by default; advanced properties appear under expandable sections. A developer who has never read PGX documentation should be able to configure a system by following the editor UI.
 
 ### Can I extend PGX systems?
 

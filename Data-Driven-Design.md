@@ -48,7 +48,7 @@ Examples:
 - Concurrency limit, batch size, warm-up priority (PSO)
 - Default volume, ducking curves, HDR settings (Audio)
 
-There is exactly one Config DA per system. The system discovers it automatically at initialization through the Asset Registry -- no manual registration, no code changes, no ini entries. Drop the asset in the project folder, and the system finds it.
+There is exactly one Config DA per system. The developer assigns it in **Project Settings > PGX** -- one slot per system, one assignment, deterministic resolution. No ambiguity about which asset is active. No manual registration, no code changes, no ini entries.
 
 ### Object Data Assets -- Game Content
 
@@ -92,34 +92,38 @@ Every PGX system follows the same workflow. No exceptions.
                     |
                     v
     +-----------------------------------+
-    |  STEP 3: Done                     |
+    |  STEP 3: Assign in Settings       |
     |                                   |
-    |  System discovers the asset       |
-    |    automatically via              |
-    |    Asset Registry scan            |
+    |  Project Settings > PGX           |
+    |  Drop the asset into the          |
+    |    system's config slot           |
+    |  One slot per system --           |
+    |    deterministic, explicit        |
     |  No code changes needed           |
-    |  No registration calls            |
     |  No ini file entries              |
     +-----------------------------------+
 ```
 
-That is the complete workflow. A developer who has never read a line of PGX documentation can create a working save system by right-clicking in the Content Browser, choosing the Save Config asset, and filling in three properties.
+That is the complete workflow. A developer who has never read a line of PGX documentation can create a working save system by right-clicking in the Content Browser, choosing the Save Config asset, filling in three properties, and assigning it in Project Settings.
 
 ---
 
-## Auto-Discovery
+## Config Resolution: Settings-First
 
-How does the system find the Data Asset? Through the Unreal Engine Asset Registry.
+How does the system find the Data Asset? Through **Project Settings**.
 
-When a PGX system initializes, it queries the Asset Registry for assets of its Config DA type. If it finds one, it uses it. If it finds none, it uses sensible defaults. If it finds more than one, it logs a warning and uses the first one found.
+Each PGX system has a dedicated config slot in **Project Settings > PGX**. The developer creates a Config Data Asset and assigns it to the corresponding slot. At initialization, the subsystem reads its configuration from the assigned asset. One slot, one asset, one source of truth -- deterministic and explicit.
 
 This means:
+- **No ambiguity.** The developer controls exactly which asset each system uses.
 - **No registration code.** You do not call "RegisterConfig" anywhere.
 - **No ini references.** You do not add a path to any configuration file.
 - **No startup logic.** You do not override any initialization function.
-- **Just drop the asset.** The system finds it because it exists.
+- **Assign once, done.** The system reads from Project Settings at startup.
 
-This is the same pattern Epic uses for several engine systems. PGX applies it consistently across all 13 production systems.
+If no asset is assigned, the system operates with sensible defaults. The developer is never forced to create configuration before getting a working system.
+
+The **Config Dashboard** panel provides a visual overview of all 11 system config slots, showing which systems have an assigned asset and which are running on defaults.
 
 ---
 
@@ -310,7 +314,7 @@ The developer creates Data Assets in the editor. These assets are serialized and
 
 ### Initialization Time
 
-When the game starts (or when the editor enters Play-In-Editor), PGX systems initialize in a deterministic order. Each system queries the Asset Registry for its Config DA. If found, the system reads the configuration. If not found, defaults apply.
+When the game starts (or when the editor enters Play-In-Editor), PGX systems initialize in a deterministic order. Each system resolves its Config DA from Project Settings. If an asset is assigned, the system reads the configuration. If no asset is assigned, defaults apply.
 
 ```
     Engine Start
@@ -346,8 +350,8 @@ Why Data Assets and not the other UE5 configuration mechanisms?
 
 | Mechanism | PGX Position | Reason |
 |-----------|-------------|--------|
-| **Data Assets** | Primary configuration method | Discoverable in Content Browser, typed properties, supports per-level overrides, serialized with project content, visible in editor Details panel |
-| **Developer Settings** | Used for editor-only preferences | Pin states, inspector visibility toggles -- things that vary per developer, not per project |
+| **Data Assets** | Primary configuration method | Discoverable in Content Browser, typed properties, supports per-level overrides, serialized with project content, visible in editor Details panel. Assigned to systems via Project Settings slots. |
+| **Developer Settings** | Used for editor-only preferences and config slot assignment | Pin states, inspector visibility toggles (per-developer), and PGX config slot assignments (per-project) |
 | **INI Files** | Not used for PGX configuration | Not discoverable in editor, no typed validation, merge conflicts in version control, different syntax than the rest of UE5 workflows |
 | **C++ Constructors** | Not used for configuration | Requires recompilation to change, not visible to non-programmers, scattered across codebase |
 | **Blueprint Defaults** | Not used for system config | Appropriate for gameplay objects, not for system-level configuration that should be asset-driven |
@@ -365,7 +369,7 @@ Every Data Asset type follows the same rules:
 - Color-coded by system
 - Properties organized with progressive disclosure
 - Tooltips on every property
-- Auto-discovered by the owning system (for Config DAs) or queryable through the Data Registry (for Object DAs)
+- Resolved from Project Settings (for Config DAs) or queryable through the Data Registry (for Object DAs)
 
 The consistency means that learning one system's workflow teaches you all of them. The Save Config DA and the Audio Config DA look different in their properties, but they behave identically in how you create, configure, discover, and override them.
 
