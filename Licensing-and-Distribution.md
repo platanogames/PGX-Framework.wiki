@@ -1,245 +1,124 @@
-# Licensing & Distribution
+# License & Distribution
 
-PGX Framework uses an **Open Core** model with a **Source-Available Proprietary** license. The full source code is provided to licensees -- this is not obfuscated middleware. You receive the same code the framework authors work with.
+PGX Framework is **open source**, licensed under the **Apache License 2.0**. The full source code is public: you can read it, clone it, build it, modify it, and ship it — including in commercial products — under the Apache-2.0 terms. There is no invitation, no tier, and no revenue threshold.
 
-Access is granted **by invitation** to the private GitHub repository. You request access, we verify your identity, and you receive full source code with commit history. This ensures a controlled, professional environment for all licensees.
+> **Status: Early Development (0.x).** PGX is functional and actively used, but APIs may change between releases until the first stable (1.0) version.
 
 ---
 
 ## License Model
 
-PGX is **Open Core** -- not open source. The Core framework is free for independent developers under the Community tier, with revenue-based licensing for professional studios. Open Core means full source access for everyone, with premium support and services for those who need it.
+PGX is licensed under **Apache License 2.0** ([full text](https://www.apache.org/licenses/LICENSE-2.0)). In short:
 
-| Tier | Revenue Threshold | Annual Fee | What You Get |
-|------|-------------------|------------|-------------|
-| **Community** | Under EUR 50,000/year | **Free** | Full framework, all updates, community support |
-| **Growth** | EUR 50,000 -- EUR 100,000/year | Contact us | Full framework + priority support + extended license |
-| **Studio** | Over EUR 100,000/year | Contact us | Full framework + priority support + custom terms |
+- **Free for any use**, including commercial products, with no royalties and no revenue share.
+- **A perpetual, worldwide patent grant** from contributors, in addition to the copyright license.
+- **Modify and redistribute freely**, provided you keep the existing copyright, patent, trademark, and attribution notices and state the changes you made.
 
-Revenue means **gross revenue from products using PGX** -- not total company revenue. If your studio earns EUR 200,000/year but the PGX-based project earns EUR 30,000, you qualify for the Community tier.
+Copyright is retained by **Platano Games**; Apache-2.0 grants you the rights above without transferring ownership.
 
 ---
 
-## Key Terms
+## What You Can Do
 
-### What You Receive
+- **Use PGX in any project** — commercial or non-commercial, solo or studio, any number of products.
+- **Modify freely** — add systems, remove systems, override defaults, extend base classes. The Class Override Pattern exists specifically to make this straightforward.
+- **Redistribute** — share PGX or your modifications under Apache-2.0.
+- **Build and sell vertical extensions** (e.g. an "FPS Kit" or "RPG Kit" built on PGX) — your extension is yours; PGX underneath stays Apache-2.0.
 
-- **Invitation to the private GitHub repository** -- full commit history, issue tracker, and releases
-- Complete C++ source code for all plugins (not compiled libraries, not bytecode)
-- Full editor tooling source (Slate panels, Content Browser extensions, toolbar integration)
-- All documentation (architecture, usage, testing, extension guides)
-- All engine version updates as they are released
+## Attribution Requirements (Apache-2.0)
 
-### What You May Do
+- Keep the `LICENSE` and `NOTICE` files when you redistribute PGX or a derivative.
+- Retain the per-file copyright/SPDX headers (`SPDX-License-Identifier: Apache-2.0` + `Copyright 2024-2026 Platano Games`).
+- If you modify a file, state that you changed it.
 
-- **Modify freely** -- Adapt any part of PGX to fit your project's needs. Add systems, remove systems, override defaults, extend base classes. The Class Override Pattern exists specifically to make this straightforward.
-- **Ship products** -- Use PGX in any number of commercial or non-commercial products under your license tier.
-- **Build vertical extensions** -- Create game-specific kits that depend on PGX (e.g., "PGX FPS Kit", "PGX RPG Kit") and sell them. Buyers must hold their own PGX license.
-- **Internal tooling** -- Use PGX as the foundation for your studio's internal tools and pipelines.
+## Third-Party / Unreal Engine
 
-### What You May Not Do
-
-- **Redistribute the framework** -- You may not share, upload, or distribute PGX source code or compiled binaries, whether modified or unmodified.
-- **Create competing frameworks** -- You may not use PGX code as the basis for a general-purpose middleware product.
-- **Remove attribution** -- PGX copyright notices must remain in source files.
-- **Sublicense** -- You cannot grant PGX access to third parties. Each studio needs its own license.
+PGX is built for Unreal Engine. Files derived from Unreal Engine sample content or templates (including Lyra) carry the `Copyright Epic Games, Inc. All Rights Reserved.` header. Those portions remain governed by the **Unreal Engine EULA** ([unrealengine.com/eula](https://www.unrealengine.com/eula)) and are **not** licensed under Apache-2.0. Using PGX means complying with both the Apache-2.0 license and the UE EULA.
 
 ---
 
-## License Scope
+## Distribution
 
-### Per-Studio License
+PGX lives in a public GitHub repository. Clone it, drop the plugins into your project's `Plugins/` folder (or the engine `Plugins/`), generate project files, and build.
 
-A single PGX license covers **all team members** within one legal entity. There is no per-seat pricing. Whether your studio has 2 people or 50, one license covers everyone.
+- **Public repository** — full source for the production-ready plugins, documentation, and samples.
+- **Issues & Discussions** — report bugs and ask questions through the repository's issue templates and Discussions.
+- **Releases** — tagged versions; the `0.x` line precedes the first stable `1.0`.
 
-### Multi-Project Use
-
-Your license covers **all projects** within your studio. Build five games on PGX with one license. The revenue threshold applies to the cumulative gross revenue from all PGX-based products.
-
-### Engine Version Coverage
-
-All Unreal Engine version updates are included in every license tier. When PGX adds support for a new UE release, you receive it at no additional cost.
+The repository ships the **13 production-ready** plugins. The **19 early-stage** plugins (v0.0.1) are in active development and may be added to the public surface as they mature.
 
 ---
 
-## Community Tier Details
+## Optional Professional Services
 
-The Community tier exists because PGX was born in an independent development context. The framework's design philosophy -- zero-configuration start, progressive disclosure, data-driven architecture -- reflects the needs of small teams who cannot afford dedicated engine programmers.
-
-### What "Free" Means
-
-- Full source code access -- identical to paid tiers
-- All 27 plugins, all 13 production-ready systems
-- All editor tooling (25 panels, 58 Data Asset factories, 28 SVG icons)
-- All documentation (90+ files, bilingual English/Spanish)
-- All future updates and new systems
-- Community support through official channels
-
-### What "Free" Does Not Mean
-
-- No priority support (community channels only)
-- No custom integration assistance
-- No architectural consulting
-- Standard license terms (no custom clauses)
-
-### Revenue Tracking
-
-PGX operates on an **honor system** with annual self-reporting. We do not require financial audits for Community tier users. If your PGX-based products cross the EUR 50,000 threshold, you contact us to upgrade. It is straightforward and transparent.
-
----
-
-## Growth Tier Details
-
-The Growth tier is designed for studios that have found product-market fit and are scaling. Your PGX-based products generate between EUR 50,000 and EUR 100,000 in annual gross revenue.
-
-### Additional Benefits
-
-- **Priority support** -- Direct communication channel with the development team
-- **Extended license terms** -- Broader usage rights for studio-specific needs
-- **Early access** -- Preview builds of upcoming systems and features
-- **Migration assistance** -- Help with engine version transitions
-
----
-
-## Studio Tier Details
-
-The Studio tier serves established studios with PGX-based products generating over EUR 100,000 in annual gross revenue.
-
-### Additional Benefits
-
-- Everything in Growth tier
-- **Custom terms** -- License clauses tailored to your studio's legal requirements
-- **Architectural consulting** -- Direct access to framework architects for integration planning
-- **Custom system development** -- Commissioned development of PGX systems for your specific needs
-- **Training** -- On-site or remote training for your engineering team
-- **SLA** -- Service level agreement for response times and issue resolution
-
----
-
-## Vertical Extensions
-
-Studios can build and sell **game-specific extensions** that depend on PGX. These are add-on products that provide domain-specific functionality on top of the framework's foundation.
-
-### Examples
-
-- An "FPS Kit" providing weapon management, ballistics, and loadout systems built on PGX's Data Registry and Construction systems
-- An "RPG Kit" providing quest management, dialogue trees, and character progression built on PGX's Save, GameFlow, and Event Handler systems
-- A "Multiplayer Kit" providing session management and state replication built on PGX's Message Bus and GameFlow systems
-
-### Requirements
-
-- The extension must not include PGX source code -- it depends on PGX as a separate product
-- Buyers of your extension must hold their own valid PGX license
-- Your extension's documentation must clearly state the PGX dependency
-- You retain full ownership and revenue rights for your extension
-
----
-
-## Professional Services
-
-Beyond licensing, Platano Games offers professional services for studios that need hands-on assistance.
+The framework is free. Beyond it, **Platano Games** offers optional paid services for teams that want hands-on help. These fund continued development; none of them gate access to PGX.
 
 ### Integration Consulting
-
-Architectural review of your project to determine the optimal PGX integration strategy. Which systems to adopt, which to customize, how to structure your game-specific layer on top of PGX.
+Architectural review of your project to determine the optimal PGX integration strategy — which systems to adopt, which to customize, how to structure your game-specific layer.
 
 ### Custom System Development
-
-Commissioned development of new PGX systems or modifications to existing ones, tailored to your project's requirements. Delivered as source code following PGX conventions.
+Commissioned development of new PGX systems or modifications to existing ones, delivered as source following PGX conventions.
 
 ### Team Training
-
-Structured training programs covering PGX architecture, extension patterns, editor tooling, and best practices. Available remotely or on-site. Content adapted to your team's experience level.
+Structured programs covering PGX architecture, extension patterns, editor tooling, and best practices — remote or on-site, adapted to your team's level.
 
 ### Code Review
+Review of your PGX-based code for architectural compliance, performance, and best practices — valuable during pre-production to establish patterns that scale.
 
-Review of your PGX-based code for architectural compliance, performance, and best practices. Particularly valuable during pre-production to establish patterns that scale.
-
----
-
-## Educational Use
-
-### Academic Institutions
-
-Universities, colleges, and vocational schools can apply for **educational licenses at no cost**. The educational license covers:
-
-- Full source code access for instructors and enrolled students
-- Use in coursework, assignments, and academic projects
-- Use in student portfolios and thesis work
-- Access to documentation and guides
-
-### Restrictions on Educational Licenses
-
-- May not be used for commercial products (student startups must obtain a standard license)
-- Access is limited to the duration of enrollment or employment at the institution
-- The institution must apply through official channels
-
-### Student Transition
-
-Students who graduate and wish to continue using PGX in their professional work qualify for the Community tier at no cost (assuming they meet the revenue threshold). There is no gap in access.
+### Platano Games Academy
+Education built around PGX: professional C++ game architecture taught through a real, shipping-quality framework.
 
 ---
 
-## Why This Model?
+## Why Open Source?
+
+### Adoption
+A framework earns trust when developers can clone it, read every line, build it, and try it. Open source removes the black box and lets studios evaluate PGX on its merits.
 
 ### Sustainability
-
-Fully open source frameworks for Unreal Engine face a fundamental challenge: UE5 development requires significant expertise and continuous maintenance as the engine evolves. The Open Core model solves this -- the foundation is free and source-accessible, while revenue from professional tiers funds sustained development indefinitely.
-
-### Transparency
-
-You always know what you are paying for and why. The revenue thresholds are public. The tier benefits are documented. There are no hidden fees, no per-seat charges, no runtime royalties, no revenue share percentages.
-
-### Alignment
-
-The EUR 50,000 threshold means **most independent projects will never pay a license fee**. The framework's development is funded by studios that are generating meaningful revenue -- studios for whom PGX's value is proven, not speculative.
+Development is funded by the optional services around the framework (consulting, training, custom work, education) — not by charging for the core. The core grows because more users mean more partnerships.
 
 ### Developer-First
-
-PGX provides full source code because developers deserve to understand, debug, and modify their tools. Binary-only middleware creates black boxes. Source-available middleware creates partnerships.
+Developers deserve to understand, debug, and modify their tools. Apache-2.0 gives full source plus a patent grant, so adopting PGX carries no hidden legal risk.
 
 ---
 
 ## Long-Term Vision
 
-PGX is designed as a **career-long investment**. The framework grows with the Unreal Engine ecosystem, adding new systems and supporting new engine versions. Licensees benefit from continuous improvement across several dimensions:
+PGX is designed as a career-long investment that grows with the Unreal Engine ecosystem:
 
-- **New systems** -- The 14 planned L2 plugins (Input, Camera, UI, Ability, Inventory, etc.) are actively being developed
-- **Engine updates** -- Each new UE release gets a dedicated PGX branch within weeks of stable release
-- **Quality improvements** -- Static analysis, panel audits, and code quality passes are ongoing
-- **Tooling evolution** -- Editor panels, Content Browser integration, and developer workflows are continuously refined
+- **New systems** — the early-stage L2 plugins (Input, Camera, UI, Ability, Inventory, and others) are actively being developed toward production readiness.
+- **Engine updates** — each new UE release gets a dedicated PGX branch.
+- **Quality improvements** — static analysis, panel audits, and code-quality passes are ongoing.
+- **Tooling evolution** — editor panels, Content Browser integration, and developer workflows are continuously refined.
 
-The framework's architecture (star topology, data-driven configuration, message-based communication) is designed to accommodate growth without breaking changes. Systems added in year three will follow the same patterns as systems built in year one.
+The architecture (star topology, data-driven configuration, message-based communication) is designed to accommodate growth without breaking changes once `1.0` lands.
 
 ---
 
-## Frequently Asked Questions (Licensing)
+## Frequently Asked Questions (License)
 
-**Q: Does the Community tier have any functional limitations?**
-No. The source code, plugins, editor tools, and documentation are identical across all tiers. The difference is support level and additional services.
+**Q: Is PGX really free for commercial use?**
+Yes. Apache-2.0 permits commercial use with no fee, no royalty, and no revenue share.
 
-**Q: What happens if my revenue crosses EUR 50,000 mid-year?**
-Contact us to upgrade to the Growth tier. We prorate based on the remaining calendar year.
+**Q: Do I have to open-source my game if I use PGX?**
+No. Apache-2.0 is permissive — it does not require you to release your own code. You only keep the PGX attribution notices.
 
-**Q: How do I get access to PGX?**
-Request an invitation through our website. We verify your identity and grant access to the private GitHub repository. The public repository contains comprehensive documentation, architecture descriptions, and statistics to help you evaluate before requesting access.
+**Q: Can I sell a kit built on PGX?**
+Yes. Your extension is your own product. PGX underneath remains Apache-2.0; keep its notices.
 
-**Q: Do I need a license for each UE project?**
-No. One license covers all projects within your studio, regardless of how many games you ship.
+**Q: How do I get PGX?**
+Clone the public GitHub repository. No invitation or license request is needed.
 
-**Q: What about contractors and freelancers?**
-Contractors working on your PGX-based project are covered by your studio license for the duration of their engagement. They do not need a separate license.
-
-**Q: Is there a perpetual license option?**
-The Community tier is perpetual by default. Growth and Studio tiers are annual but include a perpetual fallback -- if you do not renew, you retain access to the version available at the time of expiration, without further updates.
+**Q: What about the Unreal Engine code in the repo?**
+Files marked `Copyright Epic Games, Inc.` are governed by the UE EULA, not Apache-2.0. Comply with both.
 
 ---
 
 ## Contact
 
-For licensing inquiries, educational applications, or professional services:
+For professional services, educational programs, or partnership inquiries:
 
 **Website:** [www.platanogames.es](https://www.platanogames.es)
 
-**Platano Games** -- Professional game development tools and education.
-
+**Platano Games** — Professional game development tools and education.

@@ -1,6 +1,6 @@
 # Plugin Topology -- Star Architecture for Modular UE5 Frameworks
 
-> PGX v0.4.0 | 27 Plugins | Star Topology | 3 Validated Exceptions
+> PGX v0.4.0 | 33 Plugins (13 production-ready + 19 early-stage) | Star Topology | 3 Validated Exceptions
 
 ---
 
@@ -229,7 +229,7 @@ The star topology is not a guideline. It is enforced at multiple levels:
 3. Register the plugin in the workspace manifest.
 4. Implement the 15 per-system deliverables.
 
-The existing 27 plugins do not change. Build times increase by only the new module's compilation cost, not proportionally to the framework's size. The dependency graph gains one new spoke.
+The existing 33 plugins do not change. Build times increase by only the new module's compilation cost, not proportionally to the framework's size. The dependency graph gains one new spoke.
 
 ### When the Star Is Not Enough
 

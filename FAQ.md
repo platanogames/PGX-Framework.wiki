@@ -96,7 +96,7 @@ The foundation supports it. Base classes include network role filtering for comp
 
 ### What Unreal Engine versions are supported?
 
-PGX currently targets Unreal Engine 5.6.1. The multi-engine version strategy uses branches (a snapshot is frozen when adopting a new engine version) and release tags that encode both the PGX version and the engine version. Engine updates are included in all license tiers.
+PGX currently targets Unreal Engine 5.6.1. The multi-engine version strategy uses branches (a snapshot is frozen when adopting a new engine version) and release tags that encode both the PGX version and the engine version. Engine updates are released under the same Apache-2.0 license.
 
 ---
 
@@ -124,19 +124,19 @@ Each system provides a test utility with standardized test functions. The Test D
 
 ### How do I get PGX?
 
-PGX is distributed through the Platano Games Academy at [www.platanogames.es](https://www.platanogames.es). Licensed users receive access to the private GitHub repository containing full source code, documentation, and tooling.
+PGX is open source. Clone the public GitHub repository — full source code, documentation, and tooling, no invitation or license request needed. Optional paid services (support, consulting, training) are available through Platano Games at [www.platanogames.es](https://www.platanogames.es).
 
-### Is PGX free for indie developers?
+### Is PGX free?
 
-The Community tier is free for studios whose PGX-based products generate less than EUR 50,000 in annual gross revenue. This covers the vast majority of independent projects. Full details are available on the [Licensing & Distribution](Licensing-and-Distribution) wiki page.
+Yes — for everyone, including commercial use. PGX is licensed under Apache-2.0: no fee, no royalty, no revenue share. See the [License & Distribution](Licensing-and-Distribution) page for the terms.
 
 ### Can I evaluate PGX before committing?
 
-This public repository provides comprehensive documentation, architecture descriptions, statistics, and this wiki. For source code evaluation, contact us through the academy website to arrange a time-limited review.
+Yes — clone the public repository and read every line. The full source, documentation, statistics, and this wiki are open. There is nothing to commit to: Apache-2.0 lets you use it freely.
 
 ### What happens if PGX development stops?
 
-Your license includes perpetual access to the version available at the time of any interruption. The source code is yours to use and modify for your projects. PGX's architecture (star topology, data-driven, message-based) means you can maintain and extend the framework independently if needed.
+Apache-2.0 is perpetual and irrevocable — the source is yours to use, fork, and maintain regardless. PGX's architecture (star topology, data-driven, message-based) means you can extend and maintain it independently if needed.
 
 ---
 

@@ -1,6 +1,6 @@
 # Architecture Overview
 
-> PGX v0.4.0 | Unreal Engine 5.6.1 | 27 Plugins | 13 Production Systems
+> PGX v0.4.0 | Unreal Engine 5.6.1 | Apache-2.0 | 33 Plugins (13 production-ready + 19 early-stage) | 13 Production Systems
 
 ---
 
@@ -135,7 +135,7 @@ No new L2-to-L2 exceptions have been added since the architecture was establishe
 
 ## The Plugin Ecosystem
 
-PGX v0.4.0 contains 27 plugins organized across the three layers:
+PGX v0.4.0 contains 33 plugins organized across the three layers:
 
 ### L1 -- Foundation (1 Plugin, Multiple Systems)
 

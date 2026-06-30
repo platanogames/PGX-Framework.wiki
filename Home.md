@@ -1,6 +1,8 @@
 # PGX Framework — Professional Game Extensions for Unreal Engine 5
 
-> **v0.4.0** | **UE 5.6.1** | **27 plugins** | **13 production systems** | **1,300+ source files**
+> **v0.4.0** | **UE 5.6.1** | **Apache-2.0** | **33 plugins (13 production-ready + 19 early-stage)** | **1,300+ source files**
+
+> **Status: Early Development (0.x).** PGX is open source and functional, but APIs may change between releases until the first stable (1.0) version.
 
 ---
 
@@ -77,7 +79,7 @@ Each of PGX's 13 production-ready systems follows the same proven architecture w
 - **[Glossary](Glossary)** — Key terms and concepts
 - **[Statistics](Statistics)** — Hard numbers from the codebase
 - **[FAQ](FAQ)** — Common questions and comparisons
-- **[Licensing & Distribution](Licensing-and-Distribution)** — Commercial model and tiers
+- **[License & Distribution](Licensing-and-Distribution)** — Apache-2.0, open source
 
 ---
 
@@ -85,7 +87,7 @@ Each of PGX's 13 production-ready systems follows the same proven architecture w
 
 | Metric | Value |
 |--------|-------|
-| Total plugins | **27** |
+| Total plugins | **33** (13 production-ready + 19 early-stage) |
 | Source files | **1,300+** |
 | Production-ready systems | **13** |
 | Data Asset types | **58** |
@@ -112,4 +114,4 @@ PGX follows five core principles:
 
 ---
 
-*PGX Framework is developed by [Platano Games](https://www.platanogames.es). See [Licensing & Distribution](Licensing-and-Distribution) for commercial terms.*
+*PGX Framework is developed by [Platano Games](https://www.platanogames.es) and released as open source under the Apache License 2.0. See [License & Distribution](Licensing-and-Distribution).*
