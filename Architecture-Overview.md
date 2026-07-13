@@ -239,9 +239,9 @@ For deterministic behavior resolution (where multiple handlers might respond to 
 
 | Metric | Value |
 |--------|-------|
-| Plugins | **27** (1 L1, 21 L2, 5 tool) |
+| Plugin descriptors | **33** |
 | Production systems | **13** |
-| Source files | **1,300+** |
+| Tracked source/build files | **1,390** |
 | Data Asset types | **58** |
 | Editor panels | **25** dockable NomadTabs |
 | Console commands | **95+** |
@@ -249,7 +249,7 @@ For deterministic behavior resolution (where multiple handlers might respond to 
 | Gameplay tags | **180+** |
 | Test functions | **95+** |
 | Custom SVG icons | **28** |
-| Documentation files | **90+** |
+| Monorepo Markdown files | **547** |
 | Static analysis warnings fixed | **957** |
 | L2-to-L2 runtime exceptions | **3** (validated, documented) |
 | Per-system deliverables | **15** (enforced checklist) |

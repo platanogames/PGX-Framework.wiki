@@ -1,6 +1,9 @@
 # Statistics
 
-Hard numbers verified against the current codebase. PGX Framework v0.4.0, Unreal Engine 5.6.1.
+Repository snapshot verified on **2026-07-13** against release-candidate commit
+`098eda4a`. File counts use Git-tracked files only and exclude generated Unreal
+state. Feature-level counters below remain tied to the v0.4.0 documentation
+baseline unless a newer date is stated.
 
 ---
 
@@ -8,11 +11,11 @@ Hard numbers verified against the current codebase. PGX Framework v0.4.0, Unreal
 
 | Metric | Value |
 |--------|-------|
-| Total plugins | **27** |
+| Plugin descriptors (`.uplugin`) | **33** |
 | Production-ready systems | **13** |
-| Planned L2 plugins (stub) | **14** |
-| Source files | **1,300+** |
-| Unreal modules | **28+** |
+| Other core, early-stage, and tool plugins | **20** |
+| Tracked headers, implementations, and build files | **1,390** |
+| Unreal module build files | **64** |
 
 ---
 
@@ -74,13 +77,10 @@ Hard numbers verified against the current codebase. PGX Framework v0.4.0, Unreal
 
 | Metric | Value |
 |--------|-------|
-| Total documentation files | **90+** |
-| Architecture documents | **21** |
-| Usage guides | **20+** |
-| Testing guides | **9+** |
-| Extension guides | **13** |
+| Markdown files in the monorepo snapshot | **547** |
+| Markdown files under plugin `Docs/` trees | **199** |
+| Public wiki content pages | **37** |
 | Interactive tutorials (bilingual) | **18** |
-| Internal reference cards | **14** |
 
 ---
 

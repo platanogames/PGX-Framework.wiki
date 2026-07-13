@@ -1,6 +1,6 @@
 # PGX Framework — Professional Game Extensions for Unreal Engine 5
 
-> **v0.4.0** | **UE 5.6.1** | **Apache-2.0** | **33 plugins (13 production-ready + 19 early-stage)** | **1,300+ source files**
+> **v0.4.0** | **UE 5.6.1** | **Apache-2.0** | **33 plugin descriptors** | **13 production-ready systems**
 
 > **Status: Early Development (0.x).** PGX is open source and functional, but APIs may change between releases until the first stable (1.0) version.
 
@@ -88,7 +88,7 @@ Each of PGX's 13 production-ready systems follows the same proven architecture w
 | Metric | Value |
 |--------|-------|
 | Total plugins | **33** (13 production-ready + 19 early-stage) |
-| Source files | **1,300+** |
+| Tracked source/build files | **1,390** |
 | Production-ready systems | **13** |
 | Data Asset types | **58** |
 | Editor panels (NomadTabs) | **25** |
@@ -97,8 +97,11 @@ Each of PGX's 13 production-ready systems follows the same proven architecture w
 | GameplayTags | **180+** |
 | Test functions | **95+** |
 | Custom SVG icons | **28** |
-| Documentation files | **90+** |
+| Monorepo Markdown files | **547** |
 | Static analysis warnings fixed | **957** |
+
+File counts were verified on 2026-07-13 against release-candidate commit
+`098eda4a`; see [Statistics](Statistics) for the evidence boundary.
 
 ---
 
