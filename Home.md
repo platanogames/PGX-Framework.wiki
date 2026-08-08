@@ -1,120 +1,72 @@
-# PGX Framework — Professional Game Extensions for Unreal Engine 5
+# PGX Framework Wiki
 
-> **v0.4.0** | **UE 5.6.1** | **Apache-2.0** | **33 plugin descriptors** | **13 production-ready systems**
+> **Development Preview (`0.x`):** PGX is open for architecture and API
+> evaluation while development continues. Breaking changes are possible and the
+> current preview is not recommended for production projects.
 
-> **Status: Early Development (0.x).** PGX is open source and functional, but APIs may change between releases until the first stable (1.0) version.
+PGX is a set of C++ plugins for Unreal Engine 5. It adds reusable runtime systems
+and editor tools using Unreal's existing subsystems, Data Assets, Gameplay Tags,
+Blueprint APIs and module boundaries.
 
----
+[Español](es/Home) · [Repository](https://github.com/platanogames/PGX-Framework)
+· [Getting Started](Getting-Started) · [Plugin Matrix](Public-Plugin-Matrix)
 
-## What Is PGX?
+## Included in this preview
 
-**PGX (Professional Game Extensions)** is a modular C++ framework for Unreal Engine 5 that provides a complete, production-ready architectural layer between raw UE5 and your game code.
+This preview contains **12 plugins and 23 modules**:
 
-PGX is **not** a game template. It is **middleware** — a systematic collection of interconnected subsystems, each wrapping the corresponding UE5 facility with a clean, documented, observable facade. You bring the game design; PGX provides the engineering foundation.
+- **Foundation:** PGXCore.
+- **Runtime systems:** Audio, Game Flow, Loading, memory/GC observation, PSO
+  warm-up and Save.
+- **Editor experience:** integrated inspectors, documentation, scaffolding,
+  tutorials and source-control workflows.
 
-Every UE5 project faces the same architectural challenges: save systems with versioning and migration, audio management with mix layers and ducking, loading screens that survive level transitions, game state machines with validation rules, pipeline state object warm-up to eliminate shader hitches, platform profile management, garbage collection observability. Teams rebuild these from scratch every project, spending months on infrastructure before writing a single line of gameplay code.
+Components not present in the public repository are outside this preview's API
+and support boundary.
 
-PGX solves this by providing **battle-tested implementations** of these common systems — all following the same patterns, all configurable through Data Assets, all with editor tooling built in.
+## Architecture in one diagram
 
----
+```mermaid
+graph TD
+  Core[PGXCore]
+  Audio[PGXAudio] --> Core
+  GameFlow[PGXGameFlow] --> Core
+  Loading[PGXLoading] --> Core
+  MGOS[PGXMGOS] --> Core
+  PSO[PGXPSO] --> Core
+  Save[PGXSave] --> Core
+  Docs[PGXDocs] --> Core
+  Scaffold[PGXScaffold] --> Core
+  Tutorials[PGXTutorials] --> Core
+  VC[PGXVersionControl] --> Core
+  Tools[PGXEditorTools] --> Core
+  Tools --> Audio
+  Tools --> GameFlow
+  Tools --> Loading
+  Tools --> MGOS
+  Tools --> PSO
+  Tools --> Save
+  Tools --> VC
+```
 
-## Who Is PGX For?
+Feature runtime modules depend on Core, not on one another. They coordinate
+through Core messages, Gameplay Tags, interfaces and registries. PGXEditorTools
+collects their inspectors in an editor-only module.
 
-| Audience | Value |
-|----------|-------|
-| **Solo developers** | Get the architecture of a 20-person studio from day one |
-| **Small teams** | Shared foundation — same patterns, same conventions, same tools |
-| **Studios** | Reusable investment that carries across every project |
-| **Educators** | Complete reference implementation of professional UE5 architecture |
+## Where to start
 
----
+1. Read [Development Preview and Release Model](Development-Preview-and-Release-Model).
+2. Follow [Getting Started](Getting-Started).
+3. Inspect the [Public Plugin Matrix](Public-Plugin-Matrix).
+4. Study [Architecture Overview](Architecture-Overview) and
+   [Cross-Plugin Communication](Cross-Plugin-Communication).
+5. Check [Build and Validation](Build-and-Validation) and [Known Issues](Known-Issues).
 
-## Quick Navigation
+## Verified build
 
-### Architecture
-- **[Architecture Overview](Architecture-Overview)** — Three-layer model, star topology, the numbers
-- **[Data-Driven Design](Data-Driven-Design)** — Config DAs, Object DAs, "the box and the shapes"
-- **[Plugin Topology](Plugin-Topology)** — Star topology diagram, dependency rules
-- **[Initialization Pipeline](Initialization-Pipeline)** — Deterministic boot sequence
-- **[Cross-Plugin Communication](Cross-Plugin-Communication)** — Three-bus model
-- **[Blueprint API Design](Blueprint-API-Design)** — Uniform categories, progressive disclosure
-- **[Editor Integration](Editor-Integration)** — 25 panels, toolbar, Content Browser
+The candidate has been compiled from a clean exported tree using Unreal Engine
+5.6 on a Windows editor target. That is a bounded candidate result, not a claim
+of packaged-game, cross-platform or all-version compatibility.
 
-### Systems
-
-Each of PGX's 13 production-ready systems follows the same proven architecture with a consistent set of deliverables:
-
-| System | Version | Focus |
-|--------|---------|-------|
-| [**Profile**](Profile-System) | v2.0 | Platform-aware budgets enforced across 11 subsystems |
-| [**Log**](Log-System) | v3.0 | Polymorphic observability with 13 domain renderers |
-| [**Save**](Save-System) | v1.0 | Context/domain/slot hierarchy with async I/O and migration chains |
-| [**GameFlow**](GameFlow-System) | v1.0 | 8-channel GameplayTag-driven state machine |
-| [**PSO**](PSO-System) | v2.0 | Shader precompilation pipeline eliminating first-load hitches |
-| [**LevelFlow**](LevelFlow-System) | v1.0 | 6-state deterministic level transition pipeline |
-| [**Loading**](Loading-System) | v1.0 | Persistent loading overlays with PSO coordination |
-| [**MGOS**](MGOS-System) | v1.0 | Garbage collection observability with behavioral classification |
-| [**Audio**](Audio-System) | v1.1 | Dual-backend audio with 5-layer mix model |
-| [**Data Registry**](Data-Registry) | v2.0 | DataTable-first asset registry with O(1) lookups |
-| [**Construction**](Construction-System) | v1.3 | 8 Data Asset types for data-driven actor construction |
-| [**Message**](Message-System) | v1.0 | Typed pub/sub bus with tag channels |
-| [**Event Handler**](Event-Handler) | v1.0 | Data-driven behavior resolution with telemetry |
-
-### Tooling
-- **[Overview](Tooling-Overview)** — 5 tool plugins
-- **[Editor Tools](Editor-Tools)** — Visual Construction System, NomadTabs, Hub
-- **[Simulation Harness](Simulation-Harness)** — 13-system injection with ~160 API calls
-- **[Project Scaffold](Project-Scaffold)** — Template-based project setup
-- **[Documentation Viewer](Documentation-Viewer)** — Native Slate Markdown renderer
-- **[Version Control](Version-Control)** — Git workflow integration
-
-### Engineering
-- **[Quality Assurance](Quality-Assurance)** — 957 static analysis warnings fixed, 13 audit rules
-- **[Visual Construction](Visual-Construction)** — Design token system with 11 atomic widgets
-- **[GameplayTag Architecture](GameplayTag-Architecture)** — 180+ tags with branch ownership
-- **[L1 Integration](L1-Integration)** — 10 base classes wired to 13 subsystems
-- **[Platform-Aware Budgets](Platform-Aware-Budgets)** — Cross-subsystem enforcement
-
-### Reference
-- **[Glossary](Glossary)** — Key terms and concepts
-- **[Statistics](Statistics)** — Hard numbers from the codebase
-- **[FAQ](FAQ)** — Common questions and comparisons
-- **[License & Distribution](Licensing-and-Distribution)** — Apache-2.0, open source
-
----
-
-## The Numbers
-
-| Metric | Value |
-|--------|-------|
-| Total plugins | **33** (13 production-ready + 19 early-stage) |
-| Tracked source/build files | **1,390** |
-| Production-ready systems | **13** |
-| Data Asset types | **58** |
-| Editor panels (NomadTabs) | **25** |
-| Console commands | **95+** |
-| Blueprint nodes | **170+** |
-| GameplayTags | **180+** |
-| Test functions | **95+** |
-| Custom SVG icons | **28** |
-| Monorepo Markdown files | **547** |
-| Static analysis warnings fixed | **957** |
-
-File counts were verified on 2026-07-13 against release-candidate commit
-`098eda4a`; see [Statistics](Statistics) for the evidence boundary.
-
----
-
-## Design Philosophy
-
-PGX follows five core principles:
-
-1. **UE5-First** — Never reinvent what Epic provides. Every system wraps and extends the corresponding UE5 facility.
-2. **Data-Driven** — All configuration through Data Assets. No hardcoded values. No recompilation needed for tuning.
-3. **Zero-Knowledge Usable** — Create an asset, fill properties, have a working system. Documentation is a bonus, not a requirement.
-4. **Observable** — Every system has console commands, editor panels, and traceability. Debug anything at runtime without code changes.
-5. **Decoupled** — Systems communicate through message buses, not direct references. Remove any plugin without affecting others.
-
----
-
-*PGX Framework is developed by [Platano Games](https://www.platanogames.es) and released as open source under the Apache License 2.0. See [License & Distribution](Licensing-and-Distribution).*
+The documentation in each repository tag describes that release. This Wiki
+adds navigation and longer architectural guides.
