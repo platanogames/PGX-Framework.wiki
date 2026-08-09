@@ -9,5 +9,5 @@
 - PGXVersionControl se apoya en el proveedor de control de versiones de Unreal.
 
 Las herramientas pueden observar y validar la configuración y el estado. No
-sustituyen la configuración guardada en los recursos ni forman parte del paquete para tiempo
-de ejecución por el mero hecho de estar presentes en el código fuente.
+sustituyen la configuración guardada en los recursos ni forman parte de un
+paquete de ejecución por el mero hecho de estar presentes en el código fuente.

@@ -1,15 +1,18 @@
 # Matriz pública de plugins
 
-| Capa | Plugins | Responsabilidad |
-|---|---|---|
-| Fundación | `PGXCore` | Contratos, configuración, registros, mensajes, gestores, diagnóstico y primitivas de editor |
-| Tiempo de ejecución | `PGXAudio` | Reproducción, canales, motores internos, reutilización de instancias y mezcla |
-| Tiempo de ejecución | `PGXGameFlow` | Máquina de estados con Gameplay Tags |
-| Tiempo de ejecución | `PGXLoading` | Presentación de carga, flujo de niveles, streaming y progreso |
-| Tiempo de ejecución | `PGXMGOS` | Observación de GC y salud de clases |
-| Tiempo de ejecución | `PGXPSO` | Precalentamiento de PSO y activación contextual |
-| Tiempo de ejecución | `PGXSave` | Slots, serialización, proveedores, copias de seguridad y migraciones |
-| Editor | `PGXEditorTools`, `PGXDocs`, `PGXScaffold`, `PGXTutorials`, `PGXVersionControl` | Inspección, documentación y flujos de autoría |
+La versión preliminar `v0.1.0` contiene **26 plugins y 48 módulos**.
 
-Total: 12 plugins y 23 módulos. La tabla describe responsabilidades, no una
-garantía de madurez o estabilidad de API.
+| Madurez | Plugins |
+|---|---|
+| Fundación | PGXCore |
+| Sistemas preliminares consolidados | PGXAudio, PGXGameFlow, PGXLoading, PGXMGOS, PGXPSO, PGXSave |
+| Versiones funcionales | PGXAbility, PGXCrafting, PGXInput, PGXInteraction, PGXInventory, PGXSpawn, PGXTrade |
+| Versiones estructuradas | PGXAI, PGXCamera, PGXColony, PGXEnvironment, PGXUI, PGXVehicles |
+| Herramientas de editor y verificación | PGXDocs, PGXEditorTools, PGXScaffold, PGXSimHarness, PGXTutorials, PGXVersionControl |
+
+La presencia de un plugin no implica que todas sus funciones previstas estén
+implementadas. Consulta [Plugins preliminares](Early-Preview-Plugins) para los
+límites concretos.
+
+Online, Multiplayer, Materials, VFX, Animation y Cinematic quedan fuera de la
+API pública y del límite de soporte de esta instantánea.

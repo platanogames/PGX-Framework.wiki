@@ -2,29 +2,31 @@
 
 ## ¿Está PGX listo para producción?
 
-No. Es una versión preliminar de desarrollo para evaluación técnica.
+No. Es una vista previa de desarrollo para evaluación y comentarios técnicos.
 
-## ¿Qué incluye ahora?
+## ¿Qué se publica?
 
-12 plugins y 23 módulos. La etiqueta de Git del repositorio define el límite
-exacto.
+La versión preliminar `v0.1.0` contiene **26 plugins y 48 módulos**. Su etiqueta
+y sus notas definen el límite exacto.
 
-## ¿Qué versión de Unreal está validada?
+## ¿Ha superado ya la compilación limpia ampliada?
 
-El candidato actual tiene una compilación limpia de editor UE 5.6 en Windows.
-Todavía no hay una matriz amplia de versiones, plataformas y objetivos de
-compilación.
+Sí, dentro del límite documentado de Unreal Engine 5.6 y Windows Development. El
+árbol exportado superó las recompilaciones limpias de Editor y Game y las
+344/344 pruebas de Automation. Esto no demuestra compilaciones empaquetadas,
+otras plataformas ni subconjuntos arbitrarios.
 
-## ¿Puedo habilitar cualquier plugin de forma aislada?
+## ¿Están completos todos los plugins?
 
-No debe asumirse. Sigue los descriptores y reglas de módulo. La constelación
-completa es el límite verificado actual.
+No. La matriz separa sistemas consolidados, versiones funcionales y versiones
+estructuradas. Consulta [Plugins preliminares](Early-Preview-Plugins).
 
-## ¿Cómo se comunican los sistemas?
+## ¿Qué demuestra Simulation Harness?
 
-Mediante mensajes tipados, Gameplay Tags, interfaces, registros y `delegates` de
-PGXCore, sin dependencias directas entre sistemas hermanos durante la ejecución.
+Solo los casos que ejecuta y reporta. La cobertura parcial o ausente permanece
+visible; no certifica que un sistema esté completo.
 
-## ¿Hay un proyecto de ejemplo?
+## ¿Qué queda excluido?
 
-El proyecto de ejemplo público mantenido sigue en preparación.
+Online, Multiplayer, Materials, VFX, Animation y Cinematic no forman parte de
+esta instantánea.

@@ -20,5 +20,5 @@ modules with distinct target roles:
 - Blueprint libraries and editor extension points.
 
 Core deliberately avoids plugin dependencies on feature systems. Domain-specific
-factories and discovery use late-bound contracts so the dependency direction
+factories and discovery use late-bound contracts, so the dependency direction
 stays inward.

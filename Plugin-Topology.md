@@ -1,44 +1,54 @@
 # Plugin Topology
 
-## Declared plugin graph
+## Expanded graph
 
 ```mermaid
 graph TD
   Core[PGXCore]
+  Ability[PGXAbility] --> Core
+  AI[PGXAI] --> Core
   Audio[PGXAudio] --> Core
+  Camera[PGXCamera] --> Core
+  Colony[PGXColony] --> Core
+  Crafting[PGXCrafting] --> Core
+  Environment[PGXEnvironment] --> Core
   Flow[PGXGameFlow] --> Core
+  Input[PGXInput] --> Core
+  Interaction[PGXInteraction] --> Core
+  Inventory[PGXInventory] --> Core
   Loading[PGXLoading] --> Core
   MGOS[PGXMGOS] --> Core
   PSO[PGXPSO] --> Core
   Save[PGXSave] --> Core
+  Spawn[PGXSpawn] --> Core
+  Trade[PGXTrade] --> Core
+  UI[PGXUI] --> Core
+  Vehicles[PGXVehicles] --> Core
   Docs[PGXDocs] --> Core
   Scaffold[PGXScaffold] --> Core
   Tutorials[PGXTutorials] --> Core
   VC[PGXVersionControl] --> Core
   Tools[PGXEditorTools] --> Core
-  Tools --> Audio
-  Tools --> Flow
-  Tools --> Loading
-  Tools --> MGOS
-  Tools --> PSO
-  Tools --> Save
-  Tools --> VC
+  Harness[PGXSimHarness] --> Core
+  Harness --> Tools
+  Harness --> Docs
 ```
 
-Engine plugin edges are not shown above: Core uses SlateIM and StructUtils,
-Audio uses AudioModulation, and Tutorials uses EditorScriptingUtilities.
+The simplified diagram omits several declared editor aggregation edges. The
+`.uplugin` descriptors and `Build.cs` files remain authoritative.
 
-## What the graph means
+## Selection rules
 
-- Runtime feature plugins depend on Core rather than on one another.
-- PGXEditorTools is a leaf aggregator for editor inspection, not a runtime hub.
-- Features can exchange messages through Core without adding a sibling runtime
-  module dependency.
-- Removing or selecting a plugin must follow descriptors and build rules; this
-  preview does not promise arbitrary plugin combinations.
+- Runtime features generally depend inward on Core.
+- PGXEditorTools is an editor aggregator, not a runtime hub.
+- SimHarness depends on the systems it inspects and is editor-only.
+- A smaller constellation must satisfy every descriptor and module dependency.
+- No arbitrary subset is currently claimed as verified.
 
-## Content boundary
+## Excluded boundary
 
-PGXDocs and PGXPSO are the only descriptors in this candidate that declare
-`CanContainContent=true`. The remaining plugins are source/configuration plugins
-according to their current descriptors.
+Online, Multiplayer, Materials, VFX, Animation and Cinematic are not selected
+for this public snapshot. Their absence is an explicit release boundary, not
+evidence that equivalent functionality exists elsewhere.
+
+Only PGXDocs and PGXPSO currently declare `CanContainContent=true`.

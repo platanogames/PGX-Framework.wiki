@@ -8,6 +8,7 @@
 - [Development Preview](Development-Preview-and-Release-Model)
 - [Getting Started](Getting-Started)
 - [Public Plugin Matrix](Public-Plugin-Matrix)
+- [Early Preview Plugins](Early-Preview-Plugins)
 - [Known Issues](Known-Issues)
 
 ### Architecture
@@ -29,7 +30,7 @@
 - [Editor Integration](Editor-Integration)
 - [Editor Visual System](Visual-Construction)
 
-### Plugins
+### Established systems
 
 - [PGXCore](Core-Foundation)
 - [PGXAudio](Audio-System)
@@ -38,6 +39,11 @@
 - [PGXMGOS](MGOS-System)
 - [PGXPSO](PSO-System)
 - [PGXSave](Save-System)
+
+### Preview systems and tools
+
+- [Early Preview Plugins](Early-Preview-Plugins)
+- [Simulation Harness](Simulation-Harness)
 - [PGXEditorTools](Editor-Tools)
 - [PGXDocs](Documentation-Viewer)
 - [PGXScaffold](Project-Scaffold)

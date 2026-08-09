@@ -2,42 +2,42 @@
 
 ## Is PGX ready for production?
 
-No. It is a Development Preview intended for evaluation, learning, testing and
-technical feedback. Breaking changes may occur between `0.x` releases.
+No. It is a Development Preview for evaluation, learning, testing and technical
+feedback. Breaking changes may occur between `0.x` releases.
 
 ## What is public today?
 
-This preview contains 12 plugins and 23 modules. The repository tree
-and release notes define the exact boundary; components absent from the tag are
-not part of its public API.
+The `v0.1.0` preview release contains **26 plugins and 48 modules**. Its tagged
+tree and release notes define the exact public boundary.
 
-## Which Unreal Engine versions are supported?
+## Has v0.1.0 passed a clean build?
 
-The release candidate has a clean Unreal Engine 5.6 Windows editor build. A
-broader version/platform/target matrix has not yet been published.
+Yes, within the documented Unreal Engine 5.6 Windows Development boundary. The
+exported tree passed clean Editor and Game rebuilds and 344/344 Automation tests.
+This does not establish packaged builds, other platforms or arbitrary subsets.
 
 ## Can I enable any plugin independently?
 
-Do not assume arbitrary combinations. PGXCore is the foundation, descriptors
-declare plugin requirements, and PGXEditorTools aggregates a larger editor set.
-Only the complete 12-plugin set has a verified build.
+Do not assume arbitrary combinations. PGXCore is the foundation; descriptors
+and module rules declare additional requirements.
 
-## Does PGX replace Unreal subsystems, assets or source control?
+## Are all included plugins complete?
 
-No. PGX extends Unreal's native models. PGXVersionControl uses Unreal Source
-Control as its provider layer.
+No. The matrix separates established systems, functional previews and structured
+previews. Structured previews may expose useful state and schemas while central
+runtime behavior is still absent.
 
-## How do plugins communicate without direct dependencies?
+## What is PGXSimHarness evidence of?
 
-Through PGXCore typed messages, Gameplay Tags, shared interfaces, delegates and
-tagged registries. See [Cross-Plugin Communication](Cross-Plugin-Communication).
+Only the checks it reports. Partial or missing coverage is expected and visible;
+the harness is not proof that a plugin or the framework is complete.
 
-## Is there a sample project?
+## What is explicitly excluded?
 
-A maintained public sample and runtime walkthrough are still roadmap items.
+Online, Multiplayer, Materials, VFX, Animation and Cinematic are outside this
+snapshot.
 
 ## How should I report an issue?
 
-Include the PGX revision, Unreal version, platform, target, plugin set, minimal
-steps and focused logs. Remove credentials, licensed assets and private project
-code.
+Include the revision, Unreal version, platform, target, plugin set, minimal steps
+and focused logs. Remove credentials, licensed assets and private project code.

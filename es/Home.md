@@ -1,37 +1,32 @@
 # Wiki de PGX Framework
 
-> **Versión preliminar de desarrollo (`0.x`):** PGX se publica para evaluar su arquitectura
-> y sus API mientras continúa el desarrollo. Puede haber cambios incompatibles y
-> todavía no se recomienda para producción.
+> **Vista previa de desarrollo (`0.x`):** PGX se publica para evaluar su
+> arquitectura y sus API mientras continúa el desarrollo. Puede haber cambios
+> incompatibles y no se recomienda todavía para producción.
 
-PGX es un conjunto de plugins en C++ para Unreal Engine 5. Extiende los modelos
-nativos de plugins, módulos, subsistemas, Data Assets, Gameplay Tags, Blueprint
-y herramientas de editor.
+[English](../Home) · [Primeros pasos](Getting-Started) ·
+[Matriz pública](Public-Plugin-Matrix)
 
-[English](../Home) · [Repositorio](https://github.com/platanogames/PGX-Framework)
-· [Primeros pasos](Getting-Started) · [Matriz de plugins](Public-Plugin-Matrix)
+## Alcance de v0.1.0
 
-## Límite público actual
+La Development Preview `v0.1.0` se publicó el 2026-08-09 y contiene:
+**26 plugins y 48 módulos**.
 
-El candidato contiene **12 plugins y 23 módulos**:
+- Fundación: PGXCore.
+- Sistemas preliminares consolidados: Audio, Game Flow, Loading, MGOS, PSO y Save.
+- Versiones funcionales: Ability, Crafting, Input, Interaction, Inventory,
+  Spawn y Trade.
+- Versiones estructuradas: AI, Camera, Colony, Environment, UI y Vehicles.
+- Herramientas: Docs, Editor Tools, Scaffold, Simulation Harness, Tutorials y
+  Version Control.
 
-- **Fundación:** PGXCore.
-- **Tiempo de ejecución:** Audio, Game Flow, Loading, observación de memoria/GC,
-  PSO y Save.
-- **Editor:** inspectores integrados, documentación, creación de estructuras
-  base, tutoriales y flujos de control de versiones.
+Online, Multiplayer, Materials, VFX, Animation y Cinematic quedan fuera.
 
-Los componentes que no aparecen en el repositorio público quedan fuera de la API
-y del límite de soporte de esta versión preliminar.
+La instantánea exportada completa superó las recompilaciones limpias de Editor y
+Game y las 344/344 pruebas de Automation en Unreal Engine 5.6, con objetivos
+Windows Development. La evidencia cubre 26 plugins, 48 módulos y 1.305 archivos
+de plugin exportados. Consulta [Compilación y validación](Build-and-Validation)
+para ver los recuentos exactos y sus límites.
 
-El candidato se ha compilado desde un árbol exportado limpio con Unreal Engine
-5.6 para un target de editor en Windows. No implica todavía compatibilidad con
-compilaciones empaquetadas, otras plataformas o todas las versiones del motor.
-
-## Ruta recomendada
-
-1. [Versión preliminar y modelo de versiones](Development-Preview-and-Release-Model)
-2. [Primeros pasos](Getting-Started)
-3. [Matriz pública de plugins](Public-Plugin-Matrix)
-4. [Arquitectura](Architecture-Overview)
-5. [Compilación y validación](Build-and-Validation)
+Consulta [Plugins preliminares](Early-Preview-Plugins),
+[Simulation Harness](Simulation-Harness) y [Problemas conocidos](Known-Issues).

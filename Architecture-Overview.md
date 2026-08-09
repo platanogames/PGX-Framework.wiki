@@ -1,9 +1,21 @@
 # Architecture Overview
 
 PGX uses Unreal Engine's native extension model: plugins contain modules;
-modules expose subsystems, Data Assets, settings, native interfaces, Blueprint
-libraries and editor integrations. The framework does not replace the engine's
-object, reflection, asset or build systems.
+modules expose subsystems, Data Assets, settings, interfaces, Blueprint APIs and
+editor integrations. PGX does not replace Unreal's object, reflection, asset or
+build systems.
+
+## v0.1.0 snapshot
+
+The `v0.1.0` Development Preview contains **26 plugins and 48 modules**:
+
+- 21 Runtime modules;
+- 24 Editor modules;
+- 2 UncookedOnly modules;
+- 1 DeveloperTool module.
+
+Module type is part of the target boundary. Source being present does not prove
+packaged-runtime compatibility.
 
 ## Layers
 
@@ -11,58 +23,51 @@ object, reflection, asset or build systems.
 flowchart TB
   Authoring[Project Settings and Data Assets]
   Core[PGXCore contracts and registries]
-  Runtime[Domain runtime subsystems]
+  Established[Established runtime systems]
+  Preview[Functional and structured previews]
   API[Native and Blueprint APIs]
   Observe[Logs, trace, observables and inspectors]
 
   Authoring --> Core
-  Core --> Runtime
-  Runtime --> API
-  Runtime --> Observe
-  Observe -. editor feedback .-> Authoring
+  Core --> Established
+  Core --> Preview
+  Established --> API
+  Preview --> API
+  Established --> Observe
+  Preview --> Observe
 ```
 
 ### Foundation
 
-PGXCore defines common configuration, profile, registry, messaging, handler,
-logging, trace, observability and validation contracts. Feature systems depend
-inward on Core.
+PGXCore owns shared configuration, registry, messaging, handler, logging,
+trace, observability and validation contracts.
 
-### Runtime systems
+### Established systems
 
-Audio, GameFlow, Loading, MGOS, PSO and Save own their domain types and
-subsystems. They do not have direct runtime compile dependencies on one another.
-Cross-system coordination uses Core messages, Gameplay Tags, interfaces and
-shared bridge payloads.
+Audio, GameFlow, Loading, MGOS, PSO and Save contain implemented domain
+behavior. They remain `0.x` systems rather than production guarantees.
+
+### Early previews
+
+Functional previews contain meaningful domain operations with known gaps.
+Structured previews mainly expose state, schemas, registries or dispatch seams.
+See [Early Preview Plugins](Early-Preview-Plugins) for precise boundaries.
 
 ### Editor experience
 
-Feature editor modules expose focused tools. PGXEditorTools aggregates several
-inspectors. PGXDocs, PGXScaffold, PGXTutorials and PGXVersionControl retain
-separate editor workflows.
+Feature editor modules expose focused tools. PGXEditorTools aggregates selected
+inspectors. Docs, Scaffold, Tutorials, Version Control and SimHarness retain
+separate workflows.
 
-## Module types
+## Contracts
 
-The preview contains:
+- Descriptors declare plugin requirements and loading rules.
+- Build rules declare module dependencies.
+- Data Assets and settings hold authored policy.
+- Subsystems own lifecycle and state.
+- Gameplay Tags identify states, channels and domains.
+- Messages and delegates expose change without arbitrary sibling dependencies.
+- Observability surfaces report state; they do not prove complete behavior.
 
-- 8 Runtime modules;
-- 12 Editor modules;
-- 2 UncookedOnly modules;
-- 1 DeveloperTool module.
-
-Module type is part of the target boundary. Source being present in the
-repository does not by itself establish packaged-runtime compatibility.
-
-## Architectural contracts
-
-- **Descriptors** declare plugin requirements and loading rules.
-- **Build rules** declare compile-time module dependencies.
-- **Data Assets/settings** hold authored policy.
-- **Subsystems** own runtime lifecycle and state.
-- **Gameplay Tags** identify states, channels and domains.
-- **Messages/delegates** expose change without sibling compile dependencies.
-- **Observability/editor tools** show system state without controlling runtime
-  behavior.
-
-Continue with [Plugin Topology](Plugin-Topology), [Configuration and Registry](Configuration-and-Registry)
+Continue with [Plugin Topology](Plugin-Topology), [Module Reference](Module-Reference)
 and [Cross-Plugin Communication](Cross-Plugin-Communication).
