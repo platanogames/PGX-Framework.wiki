@@ -2,16 +2,19 @@
 
 ## Current boundary
 
-The expanded snapshot contains 26 plugins, 48 modules and 1,305 exported plugin
-files. On Unreal Engine 5.6 with Windows Development targets, its clean Editor
-and Game rebuilds and 344/344 Automation tests passed. See
-[Build and Validation](Build-and-Validation) for exact counts and limits.
+The `v0.1.1` snapshot contains 26 plugins and 48 modules. On Unreal Engine 5.7.4
+with Windows Development targets, it passed 792/792 Editor build actions,
+414/414 Game build actions, 242/242 Editor Automation tests, 115/115 Game
+Automation tests and 3/3 `PGX.Demo` tests. See
+[Build and Validation](Build-and-Validation) for the limits of those results.
 
 ## Install a tagged preview
 
-1. Download or clone a tagged PGX Framework release.
+1. Prefer the version-specific artifact attached to the `v0.1.1` GitHub Release.
+   GitHub automatic source archives contain the cumulative catalog.
 2. Close the Unreal Editor.
-3. Copy the required plugin folders without renaming them.
+3. From `versions/v0.1.1/Plugins/`, copy the required plugin folders without
+   renaming them.
 4. Include PGXCore and every plugin/engine dependency declared by the selected
    descriptors.
 5. Regenerate project files and compile the intended target.
@@ -20,6 +23,11 @@ and Game rebuilds and 344/344 Automation tests passed. See
 
 Do not bypass missing dependency warnings. No arbitrary subset is currently
 claimed as validated.
+
+To inspect a configured integration, open
+`versions/v0.1.1/Samples/PGXDemo/PGXDemo.uproject`. It demonstrates Message,
+GameFlow, Save and InputBuffer. The other 22 plugins are present for dependency,
+loading and linking checks, not as runtime demonstrations.
 
 ## Suggested evaluation path
 

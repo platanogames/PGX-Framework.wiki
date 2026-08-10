@@ -7,14 +7,23 @@ feedback. Breaking changes may occur between `0.x` releases.
 
 ## What is public today?
 
-The `v0.1.0` preview release contains **26 plugins and 48 modules**. Its tagged
-tree and release notes define the exact public boundary.
+The `v0.1.1` preview release contains **26 plugins and 48 modules** under
+`versions/v0.1.1/`. Its tag, release artifact and notes define the exact public
+boundary.
 
-## Has v0.1.0 passed a clean build?
+## Has v0.1.1 passed a clean build?
 
-Yes, within the documented Unreal Engine 5.6 Windows Development boundary. The
-exported tree passed clean Editor and Game rebuilds and 344/344 Automation tests.
-This does not establish packaged builds, other platforms or arbitrary subsets.
+Yes, within the documented Unreal Engine 5.7.4 Windows Development boundary.
+The candidate passed 792/792 Editor actions, 414/414 Game actions, 242/242
+Editor Automation tests, 115/115 Game Automation tests and 3/3 `PGX.Demo`
+tests. This does not establish packaged builds, other platforms or arbitrary
+subsets.
+
+## What does the example project demonstrate?
+
+`Samples/PGXDemo` demonstrates Message, GameFlow, Save and InputBuffer. The
+other 22 plugins are loaded and linked, but the sample does not demonstrate
+their runtime behavior.
 
 ## Can I enable any plugin independently?
 

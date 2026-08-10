@@ -7,6 +7,12 @@ versión publicada.
 Unreal Engine no está incluido en la licencia de PGX y continúa sujeto a sus
 propios términos. El material de terceros mantiene sus licencias y avisos.
 
-Una etiqueta pública de Git contiene únicamente los plugins, código,
-configuración, recursos, documentación y archivos de gobernanza seleccionados
-para esa versión. El árbol de la etiqueta define el límite distribuible.
+La única rama `release` contiene un catálogo acumulado. Cada directorio
+`versions/vX.Y.Z/` conserva los plugins, código, configuración, recursos,
+documentación y ejemplos seleccionados para esa versión. Las etiquetas y las
+publicaciones de GitHub son límites inmutables.
+
+Para instalar PGX, utiliza preferiblemente el artefacto específico adjunto a la
+publicación. Los archivos de código fuente generados automáticamente por GitHub
+incluyen el catálogo completo, no solo un directorio versionado. El contenido
+del directorio elegido define el límite distribuible.

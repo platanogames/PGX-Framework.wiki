@@ -1,6 +1,6 @@
 # PGXGameFlow
 
-PGXGameFlow provides a multi-channel state machine whose states are identified by
+PGXGameFlow provides a multichannel state machine whose states are identified by
 Gameplay Tags.
 
 ## Modules

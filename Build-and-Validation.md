@@ -2,13 +2,13 @@
 
 ## Verified preview evidence
 
-- 26 plugins, 48 modules and 1,305 exported plugin files.
-- Unreal Engine 5.6, Windows Development targets.
-- Clean Editor rebuild: 778/778 actions, pass.
-- Clean Game rebuild: 417/417 actions, pass.
-- Editor Automation: 232/232 passed, 0 failed and 0 skipped.
-- Game Automation: 112/112 passed, 0 failed and 0 skipped.
-- Combined Automation: 344/344 passed.
+- 26 plugins and 48 modules in one compatible constellation.
+- Unreal Engine 5.7.4, Windows Development targets.
+- Clean Editor build: 792/792 actions passed.
+- Clean Game build: 414/414 actions passed.
+- Editor Automation: 242/242 tests passed.
+- Game Automation: 115/115 tests passed.
+- `PGX.Demo`: 3/3 tests passed.
 - Public export boundary and forbidden-content checks executed during release
   preparation.
 - Documentation links and navigation are checked separately.
@@ -27,6 +27,10 @@ rejected.
 
 These results do not establish packaged or Shipping targets, other platforms,
 other Unreal Engine versions, complete runtime behavior or arbitrary subsets.
+
+`Samples/PGXDemo` demonstrates Message, GameFlow, Save and InputBuffer. The
+other 22 plugins are loaded and linked but are not runtime demonstrations in the
+sample.
 
 ## Release verification checklist
 

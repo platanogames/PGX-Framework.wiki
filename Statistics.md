@@ -1,6 +1,6 @@
 # Snapshot Facts
 
-Facts for the `v0.1.0` preview release:
+Facts for the `v0.1.1` preview release:
 
 - 26 public plugins;
 - 48 modules;
@@ -9,8 +9,8 @@ Facts for the `v0.1.0` preview release:
 - 2 UncookedOnly modules;
 - 1 DeveloperTool module;
 - 2 content-bearing descriptors: PGXDocs and PGXPSO.
-- 1,305 exported plugin files.
 
-These are structural counts, not maturity ratings. The verified snapshot also
-passed 778/778 Editor build actions, 417/417 Game build actions and 344/344
-Automation tests under the documented Windows Development boundary.
+These are structural counts, not maturity ratings. Under the documented Unreal
+Engine 5.7.4 Windows Development boundary, the candidate passed 792/792 Editor
+build actions, 414/414 Game build actions, 242/242 Editor Automation tests,
+115/115 Game Automation tests and 3/3 `PGX.Demo` tests.

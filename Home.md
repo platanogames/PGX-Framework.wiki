@@ -11,10 +11,11 @@ the engine's native models.
 [Español](es/Home) · [Repository](https://github.com/platanogames/PGX-Framework)
 · [Getting Started](Getting-Started) · [Plugin Matrix](Public-Plugin-Matrix)
 
-## Included in v0.1.0
+## Included in v0.1.1
 
-The `v0.1.0` Development Preview was published on 2026-08-09 and contains
-**26 plugins and 48 modules**.
+The `v0.1.1` Development Preview contains **26 plugins and 48 modules** in one
+compatible constellation. It lives under `versions/v0.1.1/` on the single
+`release` branch.
 
 - **Foundation:** PGXCore.
 - **Established preview systems:** Audio, Game Flow, Loading, MGOS, PSO and Save.
@@ -52,13 +53,14 @@ runtime hubs.
 
 1. Read [Development Preview and Release Model](Development-Preview-and-Release-Model).
 2. Follow [Getting Started](Getting-Started).
-3. Inspect the [Public Plugin Matrix](Public-Plugin-Matrix).
-4. Review [Early Preview Plugins](Early-Preview-Plugins).
-5. Read [Simulation Harness](Simulation-Harness) and [Known Issues](Known-Issues).
+3. Open the ready-to-use `Samples/PGXDemo` project.
+4. Inspect the [Public Plugin Matrix](Public-Plugin-Matrix).
+5. Review [Early Preview Plugins](Early-Preview-Plugins).
+6. Read [Simulation Harness](Simulation-Harness) and [Known Issues](Known-Issues).
 
 ## Verification status
 
-The complete exported snapshot passed clean Editor and Game rebuilds and 344/344
-Automation tests on Unreal Engine 5.6 with Windows Development targets. This
-evidence covers 26 plugins, 48 modules and 1,305 exported plugin files. See
-[Build and Validation](Build-and-Validation) for exact counts and limits.
+The exported candidate passed 792/792 Editor build actions, 414/414 Game build
+actions, 242/242 Editor Automation tests, 115/115 Game Automation tests and 3/3
+`PGX.Demo` tests on Unreal Engine 5.7.4 with Windows Development targets. See
+[Build and Validation](Build-and-Validation) for the limits of those results.

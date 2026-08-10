@@ -1,6 +1,6 @@
 # Matriz pública de plugins
 
-La versión preliminar `v0.1.0` contiene **26 plugins y 48 módulos**.
+La versión preliminar `v0.1.1` contiene **26 plugins y 48 módulos**.
 
 | Madurez | Plugins |
 |---|---|

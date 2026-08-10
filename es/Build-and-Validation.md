@@ -2,13 +2,13 @@
 
 ## Evidencia verificada
 
-- 26 plugins, 48 módulos y 1.305 archivos de plugin exportados.
-- Unreal Engine 5.6, con objetivos Windows Development.
-- Recompilación limpia de Editor: 778/778 acciones superadas.
-- Recompilación limpia de Game: 417/417 acciones superadas.
-- Automation de Editor: 232/232 superadas, sin fallos ni pruebas omitidas.
-- Automation de Game: 112/112 superadas, sin fallos ni pruebas omitidas.
-- Automation combinada: 344/344 superadas.
+- 26 plugins y 48 módulos en una constelación compatible.
+- Unreal Engine 5.7.4, con objetivos Windows Development.
+- Compilación limpia de Editor: 792/792 acciones superadas.
+- Compilación limpia de Game: 414/414 acciones superadas.
+- Automation de Editor: 242/242 pruebas superadas.
+- Automation de Game: 115/115 pruebas superadas.
+- `PGX.Demo`: 3/3 pruebas superadas.
 - Comprobaciones de límite público y contenido prohibido.
 - Validación de enlaces y navegación de la documentación.
 
@@ -25,3 +25,7 @@ tags durante la ejecución se rechaza de forma intencionada.
 Estos resultados no demuestran objetivos empaquetados o Shipping, otras
 plataformas, otras versiones de Unreal Engine, comportamiento completo en
 ejecución ni subconjuntos arbitrarios.
+
+`Samples/PGXDemo` demuestra Message, GameFlow, Save e InputBuffer. Los otros 22
+plugins se cargan y enlazan, pero el ejemplo no demuestra su comportamiento
+durante la ejecución.

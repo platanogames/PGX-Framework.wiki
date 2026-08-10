@@ -9,17 +9,23 @@ try the included systems and provide feedback before the public APIs are frozen.
 - APIs and configuration formats may change between `0.x` releases.
 - Every tagged snapshot defines its own plugin and support boundary.
 - Production use is not currently recommended.
-- Release notes and migration notes take precedence over assumptions based on a
-  development branch.
+- Release notes and migration notes take precedence over assumptions based on
+  untagged work.
 
-## Public snapshot policy
+## Versioned public catalog
 
-The public monorepo receives reviewed release snapshots. A candidate is checked
-for explicit file scope, dependency closure, licensing, internal-development
-residue, secrets, documentation integrity and a clean exported-tree build.
+The public monorepo uses one `release` branch. Each reviewed snapshot is stored
+under `versions/vX.Y.Z/` with its plugins, documentation and samples. Adding a
+new snapshot does not replace the older version directory.
 
-Published tags are intended to be immutable. A correction moves forward in a
-new release rather than rewriting an existing tag.
+A candidate is checked for explicit file scope, dependency closure, licensing,
+internal-development residue, secrets, documentation integrity and clean
+exported-tree builds.
+
+Published tags and GitHub Releases are immutable. The version-specific release
+artifact is the preferred installation download. GitHub automatic source
+archives contain the cumulative catalog. A correction moves forward in a new
+release rather than rewriting an existing tag or version directory.
 
 ## Contributions
 
@@ -30,7 +36,8 @@ credentials or unrelated logs.
 
 ## Toward 1.0
 
-The path to `1.0` includes a maintained compatibility matrix, reproducible
-sample, documented public API and deprecation policy, migration notes and stable
-release/contribution procedures. `1.0` will stabilize the selected public
-contract; it will not imply that every conceivable PGX system is complete.
+The path to `1.0` includes a maintained compatibility matrix, broader PGXDemo
+coverage, a documented public API and deprecation policy, migration notes and
+stable release/contribution procedures. `1.0` will stabilize the selected
+public contract; it will not imply that every conceivable PGX system is
+complete.

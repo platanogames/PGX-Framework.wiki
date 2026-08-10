@@ -5,9 +5,9 @@ modules expose subsystems, Data Assets, settings, interfaces, Blueprint APIs and
 editor integrations. PGX does not replace Unreal's object, reflection, asset or
 build systems.
 
-## v0.1.0 snapshot
+## v0.1.1 snapshot
 
-The `v0.1.0` Development Preview contains **26 plugins and 48 modules**:
+The `v0.1.1` Development Preview contains **26 plugins and 48 modules**:
 
 - 21 Runtime modules;
 - 24 Editor modules;
