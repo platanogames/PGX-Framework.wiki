@@ -10,7 +10,7 @@ terms. Third-party material retains its own terms and notices.
 ## Public distribution boundary
 
 The single `release` branch contains a cumulative catalog. Each
-`versions/vX.Y.Z/` directory holds the plugins, source, configuration,
+`versions/pgx-vX.Y.Z/ue-<engine-version>/` directory holds the plugins, source, configuration,
 resources, documentation and samples selected for that version. Generated build
 output, private development material and content without a verified
 redistribution boundary are excluded.

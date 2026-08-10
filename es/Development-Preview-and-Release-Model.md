@@ -5,7 +5,7 @@ la arquitectura, probar los sistemas incluidos y aportar observaciones antes de
 estabilizar las API.
 
 - Las API y configuraciones pueden cambiar entre versiones `0.x`.
-- Cada directorio `versions/vX.Y.Z/` define su propio límite de plugins y soporte.
+- Cada directorio `versions/pgx-vX.Y.Z/ue-<engine-version>/` define su propio límite de plugins y soporte.
 - No se recomienda todavía el uso en producción.
 - La única rama `release` conserva el catálogo acumulado de versiones.
 - Las etiquetas y publicaciones de GitHub son límites inmutables.

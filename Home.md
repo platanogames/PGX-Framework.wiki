@@ -11,10 +11,15 @@ the engine's native models.
 [Español](es/Home) · [Repository](https://github.com/platanogames/PGX-Framework)
 · [Getting Started](Getting-Started) · [Plugin Matrix](Public-Plugin-Matrix)
 
+## Version and engine paths
+
+- [`PGX v0.1.1 · Unreal Engine 5.7.4`](https://github.com/platanogames/PGX-Framework/tree/release) — `versions/pgx-v0.1.1/ue-5.7.4/`, patch-precise and fully validated.
+- [`PGX v0.1.0 · Unreal Engine 5.6`](https://github.com/platanogames/PGX-Framework/tree/release) — `versions/pgx-v0.1.0/ue-5.6/`, minor-version precision; no exact 5.6 patch was recorded.
+
 ## Included in v0.1.1
 
 The `v0.1.1` Development Preview contains **26 plugins and 48 modules** in one
-compatible constellation. It lives under `versions/v0.1.1/` on the single
+compatible constellation. It lives under `versions/pgx-v0.1.1/ue-5.7.4/` on the single
 `release` branch.
 
 - **Foundation:** PGXCore.

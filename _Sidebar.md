@@ -7,6 +7,7 @@
 
 - [Development Preview](Development-Preview-and-Release-Model)
 - [Getting Started](Getting-Started)
+- [Release branch catalog](https://github.com/platanogames/PGX-Framework/tree/release)
 - [Public Plugin Matrix](Public-Plugin-Matrix)
 - [Early Preview Plugins](Early-Preview-Plugins)
 - [Known Issues](Known-Issues)

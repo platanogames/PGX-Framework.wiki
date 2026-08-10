@@ -8,7 +8,7 @@ Unreal Engine no está incluido en la licencia de PGX y continúa sujeto a sus
 propios términos. El material de terceros mantiene sus licencias y avisos.
 
 La única rama `release` contiene un catálogo acumulado. Cada directorio
-`versions/vX.Y.Z/` conserva los plugins, código, configuración, recursos,
+`versions/pgx-vX.Y.Z/ue-<engine-version>/` conserva los plugins, código, configuración, recursos,
 documentación y ejemplos seleccionados para esa versión. Las etiquetas y las
 publicaciones de GitHub son límites inmutables.
 

@@ -8,7 +8,7 @@ feedback. Breaking changes may occur between `0.x` releases.
 ## What is public today?
 
 The `v0.1.1` preview release contains **26 plugins and 48 modules** under
-`versions/v0.1.1/`. Its tag, release artifact and notes define the exact public
+`versions/pgx-v0.1.1/ue-5.7.4/`. Its tag, release artifact and notes define the exact public
 boundary.
 
 ## Has v0.1.1 passed a clean build?

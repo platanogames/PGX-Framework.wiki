@@ -13,7 +13,7 @@ Automation tests and 3/3 `PGX.Demo` tests. See
 1. Prefer the version-specific artifact attached to the `v0.1.1` GitHub Release.
    GitHub automatic source archives contain the cumulative catalog.
 2. Close the Unreal Editor.
-3. From `versions/v0.1.1/Plugins/`, copy the required plugin folders without
+3. From `versions/pgx-v0.1.1/ue-5.7.4/Plugins/`, copy the required plugin folders without
    renaming them.
 4. Include PGXCore and every plugin/engine dependency declared by the selected
    descriptors.
@@ -25,7 +25,7 @@ Do not bypass missing dependency warnings. No arbitrary subset is currently
 claimed as validated.
 
 To inspect a configured integration, open
-`versions/v0.1.1/Samples/PGXDemo/PGXDemo.uproject`. It demonstrates Message,
+`versions/pgx-v0.1.1/ue-5.7.4/Samples/PGXDemo/PGXDemo.uproject`. It demonstrates Message,
 GameFlow, Save and InputBuffer. The other 22 plugins are present for dependency,
 loading and linking checks, not as runtime demonstrations.
 

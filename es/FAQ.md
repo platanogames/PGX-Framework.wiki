@@ -7,7 +7,7 @@ No. Es una vista previa de desarrollo para evaluación y comentarios técnicos.
 ## ¿Qué se publica?
 
 La versión preliminar `v0.1.1` contiene **26 plugins y 48 módulos** bajo
-`versions/v0.1.1/`. Su etiqueta, artefacto y notas definen el límite exacto.
+`versions/pgx-v0.1.1/ue-5.7.4/`. Su etiqueta, artefacto y notas definen el límite exacto.
 
 ## ¿Ha superado ya la compilación limpia ampliada?
 

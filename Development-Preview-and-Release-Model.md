@@ -15,7 +15,7 @@ try the included systems and provide feedback before the public APIs are frozen.
 ## Versioned public catalog
 
 The public monorepo uses one `release` branch. Each reviewed snapshot is stored
-under `versions/vX.Y.Z/` with its plugins, documentation and samples. Adding a
+under `versions/pgx-vX.Y.Z/ue-<engine-version>/` with its plugins, documentation and samples. Adding a
 new snapshot does not replace the older version directory.
 
 A candidate is checked for explicit file scope, dependency closure, licensing,

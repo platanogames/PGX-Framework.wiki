@@ -7,10 +7,15 @@
 [English](../Home) · [Primeros pasos](Getting-Started) ·
 [Matriz pública](Public-Plugin-Matrix)
 
+## Rutas de versión y motor
+
+- [`PGX v0.1.1 · Unreal Engine 5.7.4`](https://github.com/platanogames/PGX-Framework/tree/release) — `versions/pgx-v0.1.1/ue-5.7.4/`, precisión de parche y validación completa.
+- [`PGX v0.1.0 · Unreal Engine 5.6`](https://github.com/platanogames/PGX-Framework/tree/release) — `versions/pgx-v0.1.0/ue-5.6/`, precisión de versión menor; no se registró un parche 5.6 exacto.
+
 ## Alcance de v0.1.1
 
 La Development Preview `v0.1.1` contiene **26 plugins y 48 módulos** en una
-constelación compatible. Se conserva bajo `versions/v0.1.1/` en la única rama
+constelación compatible. Se conserva bajo `versions/pgx-v0.1.1/ue-5.7.4/` en la única rama
 `release`.
 
 - Fundación: PGXCore.

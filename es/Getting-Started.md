@@ -9,7 +9,7 @@ Automation de Game y 3/3 pruebas `PGX.Demo`. Consulta
 1. Descarga preferiblemente el artefacto específico adjunto a la publicación
    `v0.1.1` de GitHub. Los archivos automáticos contienen el catálogo acumulado.
 2. Cierra Unreal Editor.
-3. Copia los plugins necesarios desde `versions/v0.1.1/Plugins/` sin
+3. Copia los plugins necesarios desde `versions/pgx-v0.1.1/ue-5.7.4/Plugins/` sin
    renombrarlos.
 4. Incluye PGXCore y todas las dependencias declaradas por los descriptores.
 5. Regenera los archivos de proyecto y compila el objetivo previsto.
@@ -21,6 +21,6 @@ de un problema, registra la revisión, la versión de Unreal, la plataforma, el
 objetivo, los plugins habilitados y los pasos exactos.
 
 Para inspeccionar una integración configurada, abre
-`versions/v0.1.1/Samples/PGXDemo/PGXDemo.uproject`. El ejemplo demuestra Message,
+`versions/pgx-v0.1.1/ue-5.7.4/Samples/PGXDemo/PGXDemo.uproject`. El ejemplo demuestra Message,
 GameFlow, Save e InputBuffer. Los otros 22 plugins sirven para comprobar
 dependencias, carga y enlazado, no como demostraciones durante la ejecución.
