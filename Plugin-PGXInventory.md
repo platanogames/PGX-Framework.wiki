@@ -9,12 +9,12 @@ Component-based add/remove/stack/transfer with slot and weight limits.
 
 Component-based add/remove/stack/transfer with slot and weight limits.
 
-PGXInventory: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXInventory: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXInventory
-  accDescr: PGXInventory: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXInventory: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXInventory"]
   M0["PGXInventoryRuntime"]
   P -->|Runtime| M0

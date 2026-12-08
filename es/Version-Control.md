@@ -9,12 +9,12 @@ Changelists, validaciones e inspección sobre el control de versiones de Unreal.
 
 Changelists, validaciones e inspección sobre el control de versiones de Unreal.
 
-PGXVersionControl: 1 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXVersionControl: 1 módulo declarado y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXVersionControl
-  accDescr: PGXVersionControl: 1 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXVersionControl: 1 módulo declarado y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXVersionControl"]
   M0["PGXVersionControlEditor"]
   P -->|Editor| M0

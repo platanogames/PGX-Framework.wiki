@@ -9,12 +9,12 @@ PGXPSO manages data-driven Pipeline State Object warm-up.
 
 Data-driven PSO warm-up, batching, deduplication, recording/export and contextual activation.
 
-PGXPSO: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXPSO: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXPSO
-  accDescr: PGXPSO: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXPSO: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXPSO"]
   M0["PGXPSORuntime"]
   P -->|Runtime| M0

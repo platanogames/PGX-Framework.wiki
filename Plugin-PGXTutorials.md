@@ -9,12 +9,12 @@ Editor tutorial hub, overlays and guided actions.
 
 Editor tutorial hub, overlays and guided actions.
 
-PGXTutorials: 1 declared modules and 2 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXTutorials: 1 declared module and 2 enabled plugin dependencies in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXTutorials
-  accDescr: PGXTutorials: 1 declared modules and 2 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXTutorials: 1 declared module and 2 enabled plugin dependencies in its descriptor. This is not an execution order.
   P["PGXTutorials"]
   M0["PGXTutorialsEditor"]
   P -->|Editor| M0

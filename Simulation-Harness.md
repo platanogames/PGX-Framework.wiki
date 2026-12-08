@@ -11,12 +11,12 @@ surface as implemented, partial or missing.
 
 Editor verification, demo population and partial/missing coverage reporting.
 
-PGXSimHarness: 1 declared modules and 21 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXSimHarness: 1 declared module and 21 enabled plugin dependencies in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXSimHarness
-  accDescr: PGXSimHarness: 1 declared modules and 21 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXSimHarness: 1 declared module and 21 enabled plugin dependencies in its descriptor. This is not an execution order.
   P["PGXSimHarness"]
   M0["PGXSimHarnessEditor"]
   P -->|Editor| M0

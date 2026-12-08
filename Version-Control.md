@@ -9,12 +9,12 @@ PGXVersionControl is an editor-only layer over Unreal Source Control.
 
 Unreal Source Control overlay for changelists, tags/templates, validation and inspection.
 
-PGXVersionControl: 1 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXVersionControl: 1 declared module and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXVersionControl
-  accDescr: PGXVersionControl: 1 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXVersionControl: 1 declared module and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXVersionControl"]
   M0["PGXVersionControlEditor"]
   P -->|Editor| M0

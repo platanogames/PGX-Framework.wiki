@@ -9,12 +9,12 @@ Registro de documentación, Markdown, búsqueda, enlaces y visor del editor.
 
 Registro de documentación, Markdown, búsqueda, enlaces y visor del editor.
 
-PGXDocs: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXDocs: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXDocs
-  accDescr: PGXDocs: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXDocs: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXDocs"]
   M0["PGXDocs"]
   P -->|Editor| M0

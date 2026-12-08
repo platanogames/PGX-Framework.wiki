@@ -9,12 +9,12 @@ Explicit target registry, selection, prompt snapshots and action lifecycle.
 
 Explicit target registry, selection, prompt snapshots and action lifecycle.
 
-PGXInteraction: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXInteraction: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXInteraction
-  accDescr: PGXInteraction: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXInteraction: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXInteraction"]
   M0["PGXInteractionRuntime"]
   P -->|Runtime| M0

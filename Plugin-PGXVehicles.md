@@ -9,12 +9,12 @@ Vehicle registry and claim, park, refuel and repair state operations.
 
 Vehicle registry and claim, park, refuel and repair state operations.
 
-PGXVehicles: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXVehicles: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXVehicles
-  accDescr: PGXVehicles: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXVehicles: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXVehicles"]
   M0["PGXVehiclesRuntime"]
   P -->|Runtime| M0

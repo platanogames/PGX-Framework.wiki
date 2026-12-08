@@ -9,12 +9,12 @@ Creación y pooling de actores, solicitudes, presupuestos y contabilidad de olea
 
 Creación y pooling de actores, solicitudes, presupuestos y contabilidad de oleadas.
 
-PGXSpawn: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXSpawn: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXSpawn
-  accDescr: PGXSpawn: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXSpawn: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXSpawn"]
   M0["PGXSpawnRuntime"]
   P -->|Runtime| M0

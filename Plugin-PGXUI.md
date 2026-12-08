@@ -9,12 +9,12 @@ Screen-stack, notification and widget-pool state services.
 
 Screen-stack, notification and widget-pool state services.
 
-PGXUI: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXUI: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXUI
-  accDescr: PGXUI: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXUI: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXUI"]
   M0["PGXUIRuntime"]
   P -->|Runtime| M0

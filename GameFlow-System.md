@@ -10,12 +10,12 @@ Gameplay Tags.
 
 Multi-channel Gameplay Tag state machine, rules, history and session state.
 
-PGXGameFlow: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXGameFlow: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXGameFlow
-  accDescr: PGXGameFlow: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXGameFlow: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXGameFlow"]
   M0["PGXGameFlowRuntime"]
   P -->|Runtime| M0

@@ -9,12 +9,12 @@ Presentación de carga, streaming y seguimiento de progreso.
 
 Presentación de carga, streaming y seguimiento de progreso.
 
-PGXLoading: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXLoading: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXLoading
-  accDescr: PGXLoading: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXLoading: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXLoading"]
   M0["PGXLoadingRuntime"]
   P -->|Runtime| M0

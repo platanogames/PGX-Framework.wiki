@@ -9,12 +9,12 @@ Actor spawning, pooling, request lifecycle, budgets and spawn-wave bookkeeping.
 
 Actor spawning, pooling, request lifecycle, budgets and spawn-wave bookkeeping.
 
-PGXSpawn: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXSpawn: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXSpawn
-  accDescr: PGXSpawn: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXSpawn: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXSpawn"]
   M0["PGXSpawnRuntime"]
   P -->|Runtime| M0

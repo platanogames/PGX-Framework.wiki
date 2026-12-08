@@ -9,12 +9,12 @@ Registro de agentes de juego y ejecución y consulta de Behavior Trees.
 
 Registro de agentes de juego y ejecución y consulta de Behavior Trees.
 
-PGXAI: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXAI: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXAI
-  accDescr: PGXAI: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXAI: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXAI"]
   M0["PGXAIRuntime"]
   P -->|Runtime| M0

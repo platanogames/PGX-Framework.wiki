@@ -9,12 +9,12 @@ Zonas, semillas definidas por el proyecto, umbrales, severidad y modificadores.
 
 Zonas, semillas definidas por el proyecto, umbrales, severidad y modificadores.
 
-PGXEnvironment: 1 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXEnvironment: 1 módulo declarado y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXEnvironment
-  accDescr: PGXEnvironment: 1 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXEnvironment: 1 módulo declarado y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXEnvironment"]
   M0["PGXEnvironmentRuntime"]
   P -->|Runtime| M0

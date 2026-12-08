@@ -9,12 +9,12 @@ Registro explícito y selección de objetivos, indicaciones y ciclo de acciones.
 
 Registro explícito y selección de objetivos, indicaciones y ciclo de acciones.
 
-PGXInteraction: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXInteraction: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXInteraction
-  accDescr: PGXInteraction: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXInteraction: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXInteraction"]
   M0["PGXInteractionRuntime"]
   P -->|Runtime| M0

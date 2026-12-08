@@ -9,12 +9,12 @@ Slots y dominios de guardado, serialización, copias de seguridad y proveedores 
 
 Slots y dominios de guardado, serialización, copias de seguridad y proveedores de almacenamiento.
 
-PGXSave: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXSave: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXSave
-  accDescr: PGXSave: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXSave: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXSave"]
   M0["PGXSaveRuntime"]
   P -->|Runtime| M0

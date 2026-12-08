@@ -9,12 +9,12 @@ Contratos compartidos: configuración, registro, mensajes, manejadores de evento
 
 Contratos compartidos: configuración, registro, mensajes, manejadores de eventos y observabilidad.
 
-PGXCore: 5 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXCore: 5 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXCore
-  accDescr: PGXCore: 5 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXCore: 5 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXCore"]
   M0["PGXCoreRuntime"]
   P -->|Runtime| M0

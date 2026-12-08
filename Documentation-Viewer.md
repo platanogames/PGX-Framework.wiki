@@ -10,12 +10,12 @@ search, link validation, file watching and an editor viewer.
 
 Documentation roots, registry, Markdown rendering, tree/search/link validation, watching and editor viewer.
 
-PGXDocs: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXDocs: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXDocs
-  accDescr: PGXDocs: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXDocs: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXDocs"]
   M0["PGXDocs"]
   P -->|Editor| M0

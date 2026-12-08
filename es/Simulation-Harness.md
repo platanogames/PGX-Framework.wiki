@@ -20,12 +20,12 @@ Consulta [Compilación y validación](Build-and-Validation) y
 
 Población de demos y verificación desde el editor, incluida la cobertura parcial o ausente.
 
-PGXSimHarness: 1 módulos declarados y 21 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXSimHarness: 1 módulo declarado y 21 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXSimHarness
-  accDescr: PGXSimHarness: 1 módulos declarados y 21 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXSimHarness: 1 módulo declarado y 21 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
   P["PGXSimHarness"]
   M0["PGXSimHarnessEditor"]
   P -->|Editor| M0

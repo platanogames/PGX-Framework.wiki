@@ -10,12 +10,12 @@ evidence about snapshots, baselines, class health and incidents.
 
 Garbage-collection observation, snapshots, baselines, class health and incidents.
 
-PGXMGOS: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXMGOS: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXMGOS
-  accDescr: PGXMGOS: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXMGOS: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXMGOS"]
   M0["PGXMGOSRuntime"]
   P -->|Runtime| M0

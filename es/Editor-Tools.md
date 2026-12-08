@@ -9,12 +9,12 @@ Centro de inspectores y herramientas de los sistemas seleccionados.
 
 Centro de inspectores y herramientas de los sistemas seleccionados.
 
-PGXEditorTools: 1 módulos declarados y 8 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXEditorTools: 1 módulo declarado y 8 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXEditorTools
-  accDescr: PGXEditorTools: 1 módulos declarados y 8 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXEditorTools: 1 módulo declarado y 8 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
   P["PGXEditorTools"]
   M0["PGXEditorToolsEditor"]
   P -->|Editor| M0

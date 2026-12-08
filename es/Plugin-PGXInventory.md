@@ -9,12 +9,12 @@ Añadir, retirar, apilar y transferir objetos con límites de peso y slots.
 
 Añadir, retirar, apilar y transferir objetos con límites de peso y slots.
 
-PGXInventory: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXInventory: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXInventory
-  accDescr: PGXInventory: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXInventory: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXInventory"]
   M0["PGXInventoryRuntime"]
   P -->|Runtime| M0

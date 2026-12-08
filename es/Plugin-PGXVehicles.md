@@ -9,12 +9,12 @@ Registro y estado de vehículos: reclamar, aparcar, repostar y reparar.
 
 Registro y estado de vehículos: reclamar, aparcar, repostar y reparar.
 
-PGXVehicles: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXVehicles: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXVehicles
-  accDescr: PGXVehicles: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXVehicles: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXVehicles"]
   M0["PGXVehiclesRuntime"]
   P -->|Runtime| M0

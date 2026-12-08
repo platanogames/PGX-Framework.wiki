@@ -9,12 +9,12 @@ Plantillas y planes de creación con validación, ejecución y reversión.
 
 Plantillas y planes de creación con validación, ejecución y reversión.
 
-PGXScaffold: 1 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXScaffold: 1 módulo declarado y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXScaffold
-  accDescr: PGXScaffold: 1 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXScaffold: 1 módulo declarado y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXScaffold"]
   M0["PGXScaffoldEditor"]
   P -->|Editor| M0

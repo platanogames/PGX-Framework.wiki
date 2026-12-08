@@ -9,12 +9,12 @@ Camera mode and configuration state.
 
 Camera mode and configuration state.
 
-PGXCamera: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXCamera: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXCamera
-  accDescr: PGXCamera: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXCamera: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXCamera"]
   M0["PGXCameraRuntime"]
   P -->|Runtime| M0

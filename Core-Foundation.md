@@ -16,12 +16,12 @@ modules with distinct target roles:
 
 Shared types, subsystems, configuration, registry, messages, event handlers, logging, trace, observability, validation and editor primitives.
 
-PGXCore: 5 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXCore: 5 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXCore
-  accDescr: PGXCore: 5 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXCore: 5 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXCore"]
   M0["PGXCoreRuntime"]
   P -->|Runtime| M0

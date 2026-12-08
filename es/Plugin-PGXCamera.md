@@ -9,12 +9,12 @@ Gestión del modo de cámara y su configuración.
 
 Gestión del modo de cámara y su configuración.
 
-PGXCamera: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXCamera: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXCamera
-  accDescr: PGXCamera: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXCamera: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXCamera"]
   M0["PGXCameraRuntime"]
   P -->|Runtime| M0

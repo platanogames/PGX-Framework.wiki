@@ -9,12 +9,12 @@ Estados por canal y Gameplay Tag, reglas de transición e historial.
 
 Estados por canal y Gameplay Tag, reglas de transición e historial.
 
-PGXGameFlow: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXGameFlow: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXGameFlow
-  accDescr: PGXGameFlow: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXGameFlow: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXGameFlow"]
   M0["PGXGameFlowRuntime"]
   P -->|Runtime| M0

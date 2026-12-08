@@ -9,12 +9,12 @@ Offers, reputation, information, promises and transaction records.
 
 Offers, reputation, information, promises and transaction records.
 
-PGXTrade: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXTrade: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXTrade
-  accDescr: PGXTrade: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXTrade: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXTrade"]
   M0["PGXTradeRuntime"]
   P -->|Runtime| M0

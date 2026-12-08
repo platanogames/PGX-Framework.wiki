@@ -9,12 +9,12 @@ PGXEditorTools collects the inspectors for the plugins in this release.
 
 Integrated editor hub and inspectors for selected systems and registries.
 
-PGXEditorTools: 1 declared modules and 8 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXEditorTools: 1 declared module and 8 enabled plugin dependencies in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXEditorTools
-  accDescr: PGXEditorTools: 1 declared modules and 8 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXEditorTools: 1 declared module and 8 enabled plugin dependencies in its descriptor. This is not an execution order.
   P["PGXEditorTools"]
   M0["PGXEditorToolsEditor"]
   P -->|Editor| M0

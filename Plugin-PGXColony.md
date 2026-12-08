@@ -9,12 +9,12 @@ Survivor registry, handles, configuration and tags.
 
 Survivor registry, handles, configuration and tags.
 
-PGXColony: 1 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXColony: 1 declared module and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXColony
-  accDescr: PGXColony: 1 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXColony: 1 declared module and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXColony"]
   M0["PGXColonyRuntime"]
   P -->|Runtime| M0

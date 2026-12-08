@@ -9,12 +9,12 @@ Zones, authored seeds, thresholds, severity and modifiers.
 
 Zones, authored seeds, thresholds, severity and modifiers.
 
-PGXEnvironment: 1 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXEnvironment: 1 declared module and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXEnvironment
-  accDescr: PGXEnvironment: 1 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXEnvironment: 1 declared module and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXEnvironment"]
   M0["PGXEnvironmentRuntime"]
   P -->|Runtime| M0

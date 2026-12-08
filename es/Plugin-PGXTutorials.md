@@ -9,12 +9,12 @@ Centro de tutoriales, indicaciones y acciones guiadas dentro del editor.
 
 Centro de tutoriales, indicaciones y acciones guiadas dentro del editor.
 
-PGXTutorials: 1 módulos declarados y 2 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXTutorials: 1 módulo declarado y 2 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXTutorials
-  accDescr: PGXTutorials: 1 módulos declarados y 2 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXTutorials: 1 módulo declarado y 2 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
   P["PGXTutorials"]
   M0["PGXTutorialsEditor"]
   P -->|Editor| M0

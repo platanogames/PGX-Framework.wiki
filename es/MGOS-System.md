@@ -9,12 +9,12 @@ Observación de la recolección de basura, instantáneas y líneas base por clas
 
 Observación de la recolección de basura, instantáneas y líneas base por clase.
 
-PGXMGOS: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXMGOS: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXMGOS
-  accDescr: PGXMGOS: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXMGOS: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXMGOS"]
   M0["PGXMGOSRuntime"]
   P -->|Runtime| M0

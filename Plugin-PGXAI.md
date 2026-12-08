@@ -9,12 +9,12 @@ Agent registry and Behavior Tree dispatch/status.
 
 Agent registry and Behavior Tree dispatch/status.
 
-PGXAI: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXAI: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXAI
-  accDescr: PGXAI: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXAI: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXAI"]
   M0["PGXAIRuntime"]
   P -->|Runtime| M0

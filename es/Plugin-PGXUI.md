@@ -9,12 +9,12 @@ Estado de la pila de pantallas, notificaciones y pool de widgets.
 
 Estado de la pila de pantallas, notificaciones y pool de widgets.
 
-PGXUI: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+PGXUI: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
 
 ```mermaid
 flowchart LR
   accTitle: Arquitectura de PGXUI
-  accDescr: PGXUI: 2 módulos declarados y 1 dependencias de plugin habilitadas en su descriptor. No es un orden de ejecución.
+  accDescr: PGXUI: 2 módulos declarados y 1 dependencia de plugin habilitada en su descriptor. No es un orden de ejecución.
   P["PGXUI"]
   M0["PGXUIRuntime"]
   P -->|Runtime| M0

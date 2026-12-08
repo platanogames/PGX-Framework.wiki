@@ -9,12 +9,12 @@ PGXScaffold is an editor-only project scaffolding workflow.
 
 Project analysis, templates, build plans, validation, transactional execution and rollback.
 
-PGXScaffold: 1 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXScaffold: 1 declared module and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXScaffold
-  accDescr: PGXScaffold: 1 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXScaffold: 1 declared module and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXScaffold"]
   M0["PGXScaffoldEditor"]
   P -->|Editor| M0

@@ -10,12 +10,12 @@ level-flow coordination.
 
 Loading presentation, visual strategies, level flow, streaming and progress.
 
-PGXLoading: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+PGXLoading: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
 
 ```mermaid
 flowchart LR
   accTitle: Architecture of PGXLoading
-  accDescr: PGXLoading: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  accDescr: PGXLoading: 2 declared modules and 1 enabled plugin dependency in its descriptor. This is not an execution order.
   P["PGXLoading"]
   M0["PGXLoadingRuntime"]
   P -->|Runtime| M0
