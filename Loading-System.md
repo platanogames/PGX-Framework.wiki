@@ -3,6 +3,50 @@
 PGXLoading owns loading presentation, visual strategies, progress, streaming and
 level-flow coordination.
 
+<!-- pgx-docs:guide-pgxloading -->
+## Plugin architecture
+
+[Español](es/Loading-System) · [All plugins](Public-Plugin-Matrix).
+
+Loading presentation, visual strategies, level flow, streaming and progress.
+
+PGXLoading: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+
+```mermaid
+flowchart LR
+  accTitle: Architecture of PGXLoading
+  accDescr: PGXLoading: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  P["PGXLoading"]
+  M0["PGXLoadingRuntime"]
+  P -->|Runtime| M0
+  M1["PGXLoadingEditor"]
+  P -->|Editor| M1
+  D0["PGXCore"]
+  P -. requires .-> D0
+```
+
+[Open full SVG](diagrams/en/pgxloading.svg) · [Mermaid source](diagrams/en/pgxloading.mmd).
+
+Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
+
+| Module | Type | Descriptor phase |
+|---|---|---|
+| `PGXLoadingRuntime` | Runtime | Default |
+| `PGXLoadingEditor` | Editor | Default |
+
+Plugin dependencies: `PGXCore`.
+
+**Candidate scope.** Packaged-target coverage remains open.
+
+### Entry points
+
+- `UPGXLevelFlowSubsystem` — `Plugins/PGXLoading/Source/PGXLoadingRuntime/Public/PGXLevelFlowSubsystem.h`
+- `UPGXLoadingSubsystem` — `Plugins/PGXLoading/Source/PGXLoadingRuntime/Public/PGXLoadingSubsystem.h`
+- `UPGXLevelFlowBlueprintLibrary` — `Plugins/PGXLoading/Source/PGXLoadingRuntime/Public/PGXLevelFlowBlueprintLibrary.h`
+
+Candidate documentation does not replace the published v0.1.1 download.
+<!-- /pgx-docs:guide-pgxloading -->
+
 ## Modules
 
 - `PGXLoadingRuntime`

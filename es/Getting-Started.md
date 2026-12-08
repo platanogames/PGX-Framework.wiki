@@ -24,3 +24,25 @@ Para inspeccionar una integración configurada, abre
 `versions/pgx-v0.1.1/ue-5.7.4/Samples/PGXDemo/PGXDemo.uproject`. El ejemplo demuestra Message,
 GameFlow, Save e InputBuffer. Los otros 22 plugins sirven para comprobar
 dependencias, carga y enlazado, no como demostraciones durante la ejecución.
+
+<!-- pgx-docs:demo-counter -->
+## Demo: ¿cuándo cuenta una interacción?
+
+La demo elige el próximo número; GameFlow valida el estado y Save persiste los datos. Solo se confirma el contador si guardar devuelve éxito. Ante un error se restaura el valor previo y, cuando procede, se solicita volver al estado anterior.
+
+```mermaid
+flowchart TD
+  accTitle: Demo: ¿cuándo cuenta una interacción?
+  accDescr: La demo elige el próximo número; GameFlow valida el estado y Save persiste los datos. Solo se confirma el contador si guardar devuelve éxito. Ante un error se restaura el valor previo y, cuando procede, se solicita volver al estado anterior.
+  A["La demo recibe la interacción"] --> B["Calcula el próximo contador"]
+  B --> C{"¿GameFlow acepta el cambio de estado?"}
+  C -->|No| F["Termina sin escribir el nuevo valor"]
+  C -->|Sí| D["Escribe el valor provisional en el dominio"]
+  D --> E{"¿SaveContext devuelve éxito?"}
+  E -->|Sí| G["Confirma el nuevo contador"]
+  E -->|No| H["Restaura el valor anterior en memoria"]
+  H --> I["Si procede, solicita volver al estado anterior"]
+```
+
+[Abrir SVG](../diagrams/es/demo-contador.svg) · [Fuente Mermaid](../diagrams/es/demo-contador.mmd).
+<!-- /pgx-docs:demo-counter -->

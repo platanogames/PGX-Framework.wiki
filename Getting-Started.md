@@ -1,5 +1,27 @@
 # Getting Started
 
+<!-- pgx-docs:demo-counter -->
+## Demo: when does an interaction count?
+
+The demo chooses the next number, GameFlow validates the state and Save persists the data. The counter is confirmed only when saving succeeds. On failure it restores the prior value and requests the previous state when applicable.
+
+```mermaid
+flowchart TD
+  accTitle: Demo: when does an interaction count?
+  accDescr: The demo chooses the next number, GameFlow validates the state and Save persists the data. The counter is confirmed only when saving succeeds. On failure it restores the prior value and requests the previous state when applicable.
+  A["The demo receives an interaction"] --> B["Calculate the next counter value"]
+  B --> C{"Does GameFlow accept the state change?"}
+  C -->|No| F["Stop without writing the new value"]
+  C -->|Yes| D["Write the provisional value to the domain"]
+  D --> E{"Does SaveContext succeed?"}
+  E -->|Yes| G["Confirm the new counter"]
+  E -->|No| H["Restore the previous in-memory value"]
+  H --> I["Request the previous state if applicable"]
+```
+
+[Open full SVG](diagrams/en/demo-contador.svg) · [Mermaid source](diagrams/en/demo-contador.mmd).
+<!-- /pgx-docs:demo-counter -->
+
 ## Current boundary
 
 The `v0.1.1` snapshot contains 26 plugins and 48 modules. On Unreal Engine 5.7.4

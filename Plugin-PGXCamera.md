@@ -1,0 +1,46 @@
+# PGXCamera
+
+Camera mode and configuration state.
+
+<!-- pgx-docs:guide-pgxcamera -->
+## Plugin architecture
+
+[Español](es/Plugin-PGXCamera) · [All plugins](Public-Plugin-Matrix).
+
+Camera mode and configuration state.
+
+PGXCamera: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+
+```mermaid
+flowchart LR
+  accTitle: Architecture of PGXCamera
+  accDescr: PGXCamera: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  P["PGXCamera"]
+  M0["PGXCameraRuntime"]
+  P -->|Runtime| M0
+  M1["PGXCameraEditor"]
+  P -->|Editor| M1
+  D0["PGXCore"]
+  P -. requires .-> D0
+```
+
+[Open full SVG](diagrams/en/pgxcamera.svg) · [Mermaid source](diagrams/en/pgxcamera.mmd).
+
+Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
+
+| Module | Type | Descriptor phase |
+|---|---|---|
+| `PGXCameraRuntime` | Runtime | Default |
+| `PGXCameraEditor` | Editor | PostEngineInit |
+
+Plugin dependencies: `PGXCore`.
+
+**Candidate scope.** No blending, modifiers or collision resolution.
+
+### Entry points
+
+- `UPGXCameraSubsystem` — `Plugins/PGXCamera/Source/PGXCameraRuntime/Public/PGXCameraSubsystem.h`
+- `UPGXCameraComponent` — `Plugins/PGXCamera/Source/PGXCameraRuntime/Public/PGXCameraComponent.h`
+
+Candidate documentation does not replace the published v0.1.1 download.
+<!-- /pgx-docs:guide-pgxcamera -->

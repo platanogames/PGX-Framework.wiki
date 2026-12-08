@@ -7,6 +7,10 @@
 [English](../Home) · [Primeros pasos](Getting-Started) ·
 [Matriz pública](Public-Plugin-Matrix)
 
+<!-- pgx-docs:find-guides -->
+**Documentación por plugin:** [guías y diagramas de los 26 plugins](Public-Plugin-Matrix). Para distinguir memoria y persistencia, abre [PGXSave](Save-System).
+<!-- /pgx-docs:find-guides -->
+
 ## Rutas de versión y motor
 
 - [`PGX v0.1.1 · Unreal Engine 5.7.4`](https://github.com/platanogames/PGX-Framework/tree/release) — `versions/pgx-v0.1.1/ue-5.7.4/`, precisión de parche y validación completa.

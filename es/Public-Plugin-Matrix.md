@@ -16,3 +16,38 @@ límites concretos.
 
 Online, Multiplayer, Materials, VFX, Animation y Cinematic quedan fuera de la
 API pública y del límite de soporte de esta instantánea.
+
+<!-- pgx-docs:directory -->
+## Guías por plugin
+
+Las 26 fichas tienen diagrama dentro del artículo y fuente editable. Elige el plugin por su responsabilidad.
+
+| Plugin | Qué aporta |
+|---|---|
+| [PGXAI](Plugin-PGXAI) | Registro de agentes de juego y ejecución y consulta de Behavior Trees. |
+| [PGXAbility](Plugin-PGXAbility) | Fachadas experimentales para habilidades, atributos y efectos del Gameplay Ability System. |
+| [PGXAudio](Audio-System) | Reproducción, canales, música, diálogo, mezcla y reutilización de reproductores. |
+| [PGXCamera](Plugin-PGXCamera) | Gestión del modo de cámara y su configuración. |
+| [PGXColony](Plugin-PGXColony) | Registro de supervivientes, identificadores, configuración y etiquetas. |
+| [PGXCore](Core-Foundation) | Contratos compartidos: configuración, registro, mensajes, manejadores de eventos y observabilidad. |
+| [PGXCrafting](Plugin-PGXCrafting) | Registro de recetas, validación, simulación y ciclo de trabajos. |
+| [PGXDocs](Documentation-Viewer) | Registro de documentación, Markdown, búsqueda, enlaces y visor del editor. |
+| [PGXEditorTools](Editor-Tools) | Centro de inspectores y herramientas de los sistemas seleccionados. |
+| [PGXEnvironment](Plugin-PGXEnvironment) | Zonas, semillas definidas por el proyecto, umbrales, severidad y modificadores. |
+| [PGXGameFlow](GameFlow-System) | Estados por canal y Gameplay Tag, reglas de transición e historial. |
+| [PGXInput](Plugin-PGXInput) | Contextos de Enhanced Input, prioridades, exclusividad y búfer de entradas. |
+| [PGXInteraction](Plugin-PGXInteraction) | Registro explícito y selección de objetivos, indicaciones y ciclo de acciones. |
+| [PGXInventory](Plugin-PGXInventory) | Añadir, retirar, apilar y transferir objetos con límites de peso y slots. |
+| [PGXLoading](Loading-System) | Presentación de carga, streaming y seguimiento de progreso. |
+| [PGXMGOS](MGOS-System) | Observación de la recolección de basura, instantáneas y líneas base por clase. |
+| [PGXPSO](PSO-System) | Precalentamiento de PSO por contexto, lotes y eliminación de duplicados. |
+| [PGXSave](Save-System) | Slots y dominios de guardado, serialización, copias de seguridad y proveedores de almacenamiento. |
+| [PGXScaffold](Project-Scaffold) | Plantillas y planes de creación con validación, ejecución y reversión. |
+| [PGXSimHarness](Simulation-Harness) | Población de demos y verificación desde el editor, incluida la cobertura parcial o ausente. |
+| [PGXSpawn](Plugin-PGXSpawn) | Creación y pooling de actores, solicitudes, presupuestos y contabilidad de oleadas. |
+| [PGXTrade](Plugin-PGXTrade) | Ofertas, reputación, promesas y registro de transacciones. |
+| [PGXTutorials](Plugin-PGXTutorials) | Centro de tutoriales, indicaciones y acciones guiadas dentro del editor. |
+| [PGXUI](Plugin-PGXUI) | Estado de la pila de pantallas, notificaciones y pool de widgets. |
+| [PGXVehicles](Plugin-PGXVehicles) | Registro y estado de vehículos: reclamar, aparcar, repostar y reparar. |
+| [PGXVersionControl](Version-Control) | Changelists, validaciones e inspección sobre el control de versiones de Unreal. |
+<!-- /pgx-docs:directory -->

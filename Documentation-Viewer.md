@@ -3,6 +3,48 @@
 PGXDocs provides a documentation registry, Markdown rendering, navigation,
 search, link validation, file watching and an editor viewer.
 
+<!-- pgx-docs:guide-pgxdocs -->
+## Plugin architecture
+
+[Español](es/Documentation-Viewer) · [All plugins](Public-Plugin-Matrix).
+
+Documentation roots, registry, Markdown rendering, tree/search/link validation, watching and editor viewer.
+
+PGXDocs: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+
+```mermaid
+flowchart LR
+  accTitle: Architecture of PGXDocs
+  accDescr: PGXDocs: 2 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  P["PGXDocs"]
+  M0["PGXDocs"]
+  P -->|Editor| M0
+  M1["PGXDocsEditor"]
+  P -->|Editor| M1
+  D0["PGXCore"]
+  P -. requires .-> D0
+```
+
+[Open full SVG](diagrams/en/pgxdocs.svg) · [Mermaid source](diagrams/en/pgxdocs.mmd).
+
+Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
+
+| Module | Type | Descriptor phase |
+|---|---|---|
+| `PGXDocs` | Editor | Default |
+| `PGXDocsEditor` | Editor | Default |
+
+Plugin dependencies: `PGXCore`.
+
+**Candidate scope.** Automatic provider discovery is not yet a documented guarantee.
+
+### Entry points
+
+- `UPGXDocsSettings` — `Plugins/PGXDocs/Source/PGXDocs/Public/PGXDocsSettings.h`
+
+Candidate documentation does not replace the published v0.1.1 download.
+<!-- /pgx-docs:guide-pgxdocs -->
+
 ## Modules
 
 - `PGXDocs`

@@ -2,6 +2,46 @@
 
 PGXVersionControl is an editor-only layer over Unreal Source Control.
 
+<!-- pgx-docs:guide-pgxversioncontrol -->
+## Plugin architecture
+
+[Español](es/Version-Control) · [All plugins](Public-Plugin-Matrix).
+
+Unreal Source Control overlay for changelists, tags/templates, validation and inspection.
+
+PGXVersionControl: 1 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+
+```mermaid
+flowchart LR
+  accTitle: Architecture of PGXVersionControl
+  accDescr: PGXVersionControl: 1 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  P["PGXVersionControl"]
+  M0["PGXVersionControlEditor"]
+  P -->|Editor| M0
+  D0["PGXCore"]
+  P -. requires .-> D0
+```
+
+[Open full SVG](diagrams/en/pgxversioncontrol.svg) · [Mermaid source](diagrams/en/pgxversioncontrol.mmd).
+
+Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
+
+| Module | Type | Descriptor phase |
+|---|---|---|
+| `PGXVersionControlEditor` | Editor | Default |
+
+Plugin dependencies: `PGXCore`.
+
+**Candidate scope.** Provider behavior depends on the active Unreal source-control integration.
+
+### Entry points
+
+- `UPGXSourceControlSubsystem` — `Plugins/PGXVersionControl/Source/PGXVersionControlEditor/Public/PGXSourceControlSubsystem.h`
+- `UPGXVersionControlSettings` — `Plugins/PGXVersionControl/Source/PGXVersionControlEditor/Public/PGXVersionControlSettings.h`
+
+Candidate documentation does not replace the published v0.1.1 download.
+<!-- /pgx-docs:guide-pgxversioncontrol -->
+
 ## Module
 
 - `PGXVersionControlEditor`

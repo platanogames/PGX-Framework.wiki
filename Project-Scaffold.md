@@ -2,6 +2,41 @@
 
 PGXScaffold is an editor-only project scaffolding workflow.
 
+<!-- pgx-docs:guide-pgxscaffold -->
+## Plugin architecture
+
+[Español](es/Project-Scaffold) · [All plugins](Public-Plugin-Matrix).
+
+Project analysis, templates, build plans, validation, transactional execution and rollback.
+
+PGXScaffold: 1 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+
+```mermaid
+flowchart LR
+  accTitle: Architecture of PGXScaffold
+  accDescr: PGXScaffold: 1 declared modules and 1 enabled plugin dependencies in its descriptor. This is not an execution order.
+  P["PGXScaffold"]
+  M0["PGXScaffoldEditor"]
+  P -->|Editor| M0
+  D0["PGXCore"]
+  P -. requires .-> D0
+```
+
+[Open full SVG](diagrams/en/pgxscaffold.svg) · [Mermaid source](diagrams/en/pgxscaffold.mmd).
+
+Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
+
+| Module | Type | Descriptor phase |
+|---|---|---|
+| `PGXScaffoldEditor` | Editor | Default |
+
+Plugin dependencies: `PGXCore`.
+
+**Candidate scope.** Generated output still requires project review.
+
+Candidate documentation does not replace the published v0.1.1 download.
+<!-- /pgx-docs:guide-pgxscaffold -->
+
 ## Module
 
 - `PGXScaffoldEditor`
