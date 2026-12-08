@@ -15,6 +15,12 @@ the engine's native models.
 **Plugin documentation:** [guides and diagrams for all 26 plugins](Public-Plugin-Matrix). For in-memory state versus persisted data, open [PGXSave](Save-System).
 <!-- /pgx-docs:find-guides -->
 
+## PGX v0.2.0 Development Preview: what was verified
+
+PGX provides the infrastructure inside Unreal; you build the gameplay. The candidate includes 26 plugins and 48 modules for saves, configuration, audio, state flow and other reusable systems. On Windows, Editor and Shipping built for UE **5.6.1, 5.7.4 and 5.8.4**, with **421/421 public tests passing on each engine**. All 95 release-tool tests passed as well. A headless sample launch does not certify rendering or player input.
+
+The candidate is not yet listed as a download: the source package is not a compiled demo. Use the [changelog](https://github.com/platanogames/PGX-Framework/blob/release/CHANGELOG.md) to distinguish the latest publication from development work. Follow the plugin-guide diagrams to trace a save, with or without an AI assistant. Verse remains exploratory, not confirmed support.
+
 ## Version and engine paths
 
 - [`PGX v0.1.1 · Unreal Engine 5.7.4`](https://github.com/platanogames/PGX-Framework/tree/release) — `versions/pgx-v0.1.1/ue-5.7.4/`, patch-precise and fully validated.
@@ -67,7 +73,7 @@ runtime hubs.
 5. Review [Early Preview Plugins](Early-Preview-Plugins).
 6. Read [Simulation Harness](Simulation-Harness) and [Known Issues](Known-Issues).
 
-## Verification status
+## Historical verification: v0.1.1
 
 The exported candidate passed 792/792 Editor build actions, 414/414 Game build
 actions, 242/242 Editor Automation tests, 115/115 Game Automation tests and 3/3
