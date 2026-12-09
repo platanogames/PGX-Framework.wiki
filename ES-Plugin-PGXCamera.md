@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXCamera.md source-sha256=3d2a22bc473767fe4dae25685fe59a2eb905edf6371c7575152df4e6c302c725 body-sha256=a2b6e6141c7c4ebadf9c1feacf1cef261c1f62655e800fdbfa4d4448493499de -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXCamera.md source-sha256=c89b3e4fb5e78369db7b09e20427ac1c46ef0c689482a857fcb0087f2704943d body-sha256=91ef5501f0c0565b54a390e03888d8ecf4bd128e9472010042325861f4fa35ba -->
 # PGXCamera
 
 Gestión del modo de cámara y su configuración.
@@ -43,5 +43,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXCameraSubsystem` — `Plugins/PGXCamera/Source/PGXCameraRuntime/Public/PGXCameraSubsystem.h`
 - `UPGXCameraComponent` — `Plugins/PGXCamera/Source/PGXCameraRuntime/Public/PGXCameraComponent.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxcamera -->

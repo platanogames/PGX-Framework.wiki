@@ -1,5 +1,11 @@
 # Primeros pasos
 
+## Empezar con v0.2.0
+
+Para crear un proyecto, usa el ZIP de fuentes y consulta sus dependencias. Las demos Win64 para probar el ejemplo sin Unreal Editor se publicarán aparte. [ZIP de fuentes](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · Las demos Win64 se publicarán aparte cuando terminen sus comprobaciones.
+
+## Referencia histórica: v0.1.1
+
 La instantánea `v0.1.1` contiene 26 plugins y 48 módulos. En Unreal Engine 5.7.4,
 con objetivos Windows Development, superó 792/792 acciones de Editor, 414/414
 acciones de Game, 242/242 pruebas de Automation de Editor, 115/115 pruebas de

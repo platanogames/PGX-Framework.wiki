@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXTutorials.md source-sha256=b53aa326512fc58e19f5f938e5e39c3f5d840f115b33637e5a21d5c7e2cd7a11 body-sha256=87c462939dd22283dabf5a0b4b8088ae3f69f6732f010d03d8cee6b91c63e538 -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXTutorials.md source-sha256=b7d6d6c32606f6527d93d6398ebd5eb04cc8fa80bac569d15a5517e8f10f6a8a body-sha256=d5b3cc8fe53b2db2acf253b80c4f5c204a994a3330797f34a845d769cfd51687 -->
 # PGXTutorials
 
 Centro de tutoriales, indicaciones y acciones guiadas dentro del editor.
@@ -37,5 +37,5 @@ Dependencias de plugin: `PGXCore`, `EditorScriptingUtilities`.
 
 **Alcance de la candidata.** No se promete una API pública de extensión estable en esta versión.
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxtutorials -->

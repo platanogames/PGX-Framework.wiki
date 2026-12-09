@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXColony.md source-sha256=58097a471cdbd83abc519ee05f85c41fc9c694b18570432c726273c837f9a497 body-sha256=5c3b4a26f9ba7dcc3a544933443cef80005eab5d42840879ca9b7d9702fade42 -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXColony.md source-sha256=0baff657f66cfc3947468cf3fc461ad2f08c4adadb37e5ea0056f36dda121c3d body-sha256=6083fe519910c7703f8d5499ac892c954a104544be090b0b9b74841aa426eceb -->
 # PGXColony
 
 Registro de supervivientes, identificadores, configuración y etiquetas.
@@ -41,5 +41,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXColonyTestUtility` — `Plugins/PGXColony/Source/PGXColonyRuntime/Public/PGXColonyTestUtility.h`
 - `UPGXColonySettings` — `Plugins/PGXColony/Source/PGXColonyRuntime/Public/PGXColonySettings.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxcolony -->

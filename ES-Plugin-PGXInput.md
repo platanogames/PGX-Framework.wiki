@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXInput.md source-sha256=007944fc5dcab5833642a9499298c649e245471276e4b21ca8a42da7b959f8d0 body-sha256=971948aafeb82b58dbd629eaaf101e2070e66465357f00b618f6158bce642f6a -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXInput.md source-sha256=51241a074bcea48cd65d16b8a30a646e0185301f8e958c9220f6a45360d884f2 body-sha256=1870faf9fa1d4404179fd168e5631f83b3b514c6e91cee7c5e7821e945f7dfee -->
 # PGXInput
 
 Contextos de Enhanced Input, prioridades, exclusividad y búfer de entradas.
@@ -46,5 +46,5 @@ Dependencias de plugin: `PGXCore`, `EnhancedInput`.
 - `UPGXInputSubsystem` — `Plugins/PGXInput/Source/PGXInputRuntime/Public/PGXInputSubsystem.h`
 - `UPGXInputBlueprintLibrary` — `Plugins/PGXInput/Source/PGXInputRuntime/Public/PGXInputBlueprintLibrary.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxinput -->

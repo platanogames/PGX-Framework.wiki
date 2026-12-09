@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Project-Scaffold.md source-sha256=85aa9d11906bf6c7c210c44b754ff810b884d9cdf727a4d78cb6363f5daf0e00 body-sha256=3ad6c5a6b481199e45a87da1958f9ac40dd1ab0cfcaa72ee46bb19d133c964bb -->
+<!-- PGX-WIKI-ES/1 source=es/Project-Scaffold.md source-sha256=c8f3349a2cc7ba3f0e7d166caef5572d1dc722c67dff3ad5892fac496079288d body-sha256=334fcab6aeb762ced9b7107cd0df0c73097fdfcda60f6d6b2ce90c13cdb19a7f -->
 # PGXScaffold
 
 Plantillas y planes de creación con validación, ejecución y reversión.
@@ -35,5 +35,5 @@ Dependencias de plugin: `PGXCore`.
 
 **Alcance de la candidata.** El proyecto debe revisar los resultados generados.
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxscaffold -->

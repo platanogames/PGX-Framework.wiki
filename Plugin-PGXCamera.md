@@ -42,5 +42,5 @@ Plugin dependencies: `PGXCore`.
 - `UPGXCameraSubsystem` — `Plugins/PGXCamera/Source/PGXCameraRuntime/Public/PGXCameraSubsystem.h`
 - `UPGXCameraComponent` — `Plugins/PGXCamera/Source/PGXCameraRuntime/Public/PGXCameraComponent.h`
 
-Candidate documentation does not replace the published v0.1.1 download.
+Source guide for **PGX v0.2.0 Development Preview**. Check the release files and validation boundary for your engine patch.
 <!-- /pgx-docs:guide-pgxcamera -->

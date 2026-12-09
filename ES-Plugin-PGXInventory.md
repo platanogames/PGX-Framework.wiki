@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXInventory.md source-sha256=3070aabac295e5c4bd5ed499f8c00de6c3288b238d5e4a60ff671ef82d64fa0f body-sha256=bd7818f78d0602a7e51352ebbfbbcb2f6963fad4c840264aac11f46c0adb1aaf -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXInventory.md source-sha256=a9c20066f2170a188e4f60786fd5df6268ff6f0a2dd7ea82a65f1da08e15ea83 body-sha256=0b218640683beac75fa1e77957eed8ae5b7a32d10228f946e163266d8a091425 -->
 # PGXInventory
 
 Añadir, retirar, apilar y transferir objetos con límites de peso y slots.
@@ -44,5 +44,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXInventoryComponent` — `Plugins/PGXInventory/Source/PGXInventoryRuntime/Public/PGXInventoryComponent.h`
 - `UPGXInventoryBlueprintLibrary` — `Plugins/PGXInventory/Source/PGXInventoryRuntime/Public/PGXInventoryBlueprintLibrary.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxinventory -->

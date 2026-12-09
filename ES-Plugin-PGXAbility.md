@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXAbility.md source-sha256=3173699040ce45e041bbf24ba925d9ed295aa3fb8491c3867b25a7ad7f10f974 body-sha256=85d27a800552e0c81a8b43a3d925f6fcdf59e2741b7d06a0d9f28ca1e85eeaaa -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXAbility.md source-sha256=372d1cdd6a712b54e7e26ebc710a94de738c77fa06490f622552095993038305 body-sha256=b7b7ace8ff50f7f14e1547bf74f83f6d71d4619dc1f8a2577cf245c81fca0753 -->
 # PGXAbility
 
 Fachadas experimentales para habilidades, atributos y efectos del Gameplay Ability System.
@@ -46,5 +46,5 @@ Dependencias de plugin: `PGXCore`, `GameplayAbilities`.
 - `UPGXAbilityComponent` — `Plugins/PGXAbility/Source/PGXAbilityRuntime/Public/PGXAbilityComponent.h`
 - `UPGXAbilityBlueprintLibrary` — `Plugins/PGXAbility/Source/PGXAbilityRuntime/Public/PGXAbilityBlueprintLibrary.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxability -->

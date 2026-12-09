@@ -6,10 +6,9 @@ No. Es una vista previa de desarrollo para evaluación y comentarios técnicos.
 
 ## ¿Qué se publica?
 
-La versión preliminar `v0.1.1` contiene **26 plugins y 48 módulos** bajo
-`versions/pgx-v0.1.1/ue-5.7.4/`. Su etiqueta, artefacto y notas definen el límite exacto.
+PGX v0.2.0 reúne 26 plugins y 48 módulos para evaluar en Windows con Unreal 5.6.1, 5.7.4 y 5.8.4. [ZIP de fuentes](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · Las demos Win64 se publicarán aparte cuando terminen sus comprobaciones.
 
-## ¿Ha superado ya la compilación limpia ampliada?
+## Referencia histórica: compilación limpia de v0.1.1
 
 Sí, dentro del límite documentado de Unreal Engine 5.7.4 y Windows Development.
 El candidato superó 792/792 acciones de Editor, 414/414 acciones de Game,
@@ -19,7 +18,7 @@ plataformas ni subconjuntos arbitrarios.
 
 ## ¿Por qué la demo Win64 pide Visual C++?
 
-No necesitas Unreal Editor para ejecutar la demo Win64. En Windows recién instalados y sin Unreal, los lanzadores de UE 5.6.1 y 5.7.4 pidieron el redistribuible Microsoft Visual C++ 2015–2022 (x64) antes de abrir el juego. Aún no se ha comprobado el arranque tras instalarlo. La demo de UE 5.8.4 arrancó sin ejecutar ningún instalador y abrió sus tres archivos de datos. Esa prueba se hizo sin gráficos ni controles de jugador. Para desarrollar tu propio juego, usa el paquete de fuentes.
+No es Unreal Editor. Algunos sistemas Windows necesitan el redistribuible de Microsoft Visual C++ x64 para ejecutar la demo. Consulta el README del paquete correspondiente a tu parche; extraer el ZIP no instala el requisito.
 
 ## ¿Qué demuestra el proyecto de ejemplo?
 

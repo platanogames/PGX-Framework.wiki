@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXInteraction.md source-sha256=5e60396488612426cf9cd9c3243d3f56163f42d889a4d8f7068ce3ad5978fdfa body-sha256=ac5fbd58c11bac4c5d0586da71373a61959a5b37445075369f912c756eba3ca2 -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXInteraction.md source-sha256=2816270eb45fd68415a021ae3b3458bed636d35807eb29061b83eb3395eeb15c body-sha256=38d110a7f2cd41256a5e4f3d1376c0da1d23ed81c4066510d7fe98a85a8cf378 -->
 # PGXInteraction
 
 Registro explícito y selección de objetivos, indicaciones y ciclo de acciones.
@@ -43,5 +43,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXInteractionComponent` — `Plugins/PGXInteraction/Source/PGXInteractionRuntime/Public/PGXInteractionComponent.h`
 - `UPGXInteractionBlueprintLibrary` — `Plugins/PGXInteraction/Source/PGXInteractionRuntime/Public/PGXInteractionBlueprintLibrary.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxinteraction -->

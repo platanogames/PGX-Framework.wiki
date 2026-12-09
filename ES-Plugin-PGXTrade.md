@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXTrade.md source-sha256=16bce9a5df6d2d291c6f764680e38ae3766d3e7d9ab1a8cd8cbefdb98d40203b body-sha256=ab10d049861d232795f8810ac6eb92dc8c1b7c3998b20b8e0ca42de58c5f57e1 -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXTrade.md source-sha256=6f60f3c9d4056ee0c173fe4eb73b159a0f05e2e3dfad140d56abb446b26d618d body-sha256=0d51430fd085fe74b8c6e43d3ccdd4f0bf373ca87639a70582b7228bbb7ab4fb -->
 # PGXTrade
 
 Ofertas, reputación, promesas y registro de transacciones.
@@ -44,5 +44,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXTradeBlueprintLibrary` — `Plugins/PGXTrade/Source/PGXTradeRuntime/Public/PGXTradeBlueprintLibrary.h`
 - `UPGXTradeTestUtility` — `Plugins/PGXTrade/Source/PGXTradeRuntime/Public/PGXTradeTestUtility.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxtrade -->

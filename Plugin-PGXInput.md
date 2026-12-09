@@ -45,5 +45,5 @@ Plugin dependencies: `PGXCore`, `EnhancedInput`.
 - `UPGXInputSubsystem` — `Plugins/PGXInput/Source/PGXInputRuntime/Public/PGXInputSubsystem.h`
 - `UPGXInputBlueprintLibrary` — `Plugins/PGXInput/Source/PGXInputRuntime/Public/PGXInputBlueprintLibrary.h`
 
-Candidate documentation does not replace the published v0.1.1 download.
+Source guide for **PGX v0.2.0 Development Preview**. Check the release files and validation boundary for your engine patch.
 <!-- /pgx-docs:guide-pgxinput -->

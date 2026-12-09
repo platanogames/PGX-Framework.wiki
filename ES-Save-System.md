@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Save-System.md source-sha256=be0778412176b35ce6e0902b27eeabe1e4814c752708d23e3bd3d321050d85e3 body-sha256=58820d97d277222e92d1d406ed7c29c377d290ce42ae69f57ac9f4a046ed8655 -->
+<!-- PGX-WIKI-ES/1 source=es/Save-System.md source-sha256=a44932c37540d2b174607e1ace103bb10e02896b2b00dc3439686c4033d9e71d body-sha256=c179dcdfbf60e057f39021b07c829d70f199b3a1fb62b53313806183a188e326 -->
 # PGXSave
 
 Slots y dominios de guardado, serialización, copias de seguridad y proveedores de almacenamiento.
@@ -92,5 +92,5 @@ flowchart TD
 
 [Abrir SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/es/demo-contador.svg) · [Fuente Mermaid](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/es/demo-contador.mmd).
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxsave -->

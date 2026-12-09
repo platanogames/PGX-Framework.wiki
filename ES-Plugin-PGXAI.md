@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXAI.md source-sha256=a959a05abede5117e5d1388086d83cac7ea816330c7023ec13be78325a7e039a body-sha256=2af85c67a7a390e23b0b570ca915f0245e3022cfb52ea2397db13ab7d5d0668a -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXAI.md source-sha256=dcd84921fa7399184c8657cac1fed2184810890634803d1f77227071ffe91a84 body-sha256=48ff9361aa3b002cb10304f852128180e5da26ddfb7e26cd62a173e718931fb1 -->
 # PGXAI
 
 Registro de agentes de juego y ejecución y consulta de Behavior Trees.
@@ -44,5 +44,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXPerceptionComponent` — `Plugins/PGXAI/Source/PGXAIRuntime/Public/PGXPerceptionComponent.h`
 - `UPGXAIBlueprintLibrary` — `Plugins/PGXAI/Source/PGXAIRuntime/Public/PGXAIBlueprintLibrary.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxai -->

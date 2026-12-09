@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/PSO-System.md source-sha256=1223ea9d040718ef2e63d705fc464a0ab827b5d05804ad08904635be1ddf784a body-sha256=fe100709f7d67fc8ba8156b7f16e828c73a72792c2e9c4b8eb8c0f046d655f3b -->
+<!-- PGX-WIKI-ES/1 source=es/PSO-System.md source-sha256=7847415d7369fc3c4eb4e2765a147c42d175c997cc8905bf8c9298294241ca29 body-sha256=7379a1c38e4dade4e66908d20ef2505be076939dda5cf348816c5af76316f1ea -->
 # PGXPSO
 
 Precalentamiento de PSO por contexto, lotes y eliminación de duplicados.
@@ -44,5 +44,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXPSOBlueprintLibrary` — `Plugins/PGXPSO/Source/PGXPSORuntime/Public/PGXPSOBlueprintLibrary.h`
 - `UPGXPSOTestUtility` — `Plugins/PGXPSO/Source/PGXPSORuntime/Public/PGXPSOTestUtility.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxpso -->

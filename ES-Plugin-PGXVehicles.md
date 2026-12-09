@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXVehicles.md source-sha256=894da40c8d8a75a7c6f93fa303ffe3e2d9fb5516e2349eff77ac63aacdd81bd6 body-sha256=79748a94956867c9f44bec0e5519e8b7a3f3c161ba167cebc39599f5b078b2cb -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXVehicles.md source-sha256=3201af07c50449250865223a9fe3d00096ef4aba476ced587d9801e1c141d11a body-sha256=c5e11287a3fe7b3e5ae95dac32c2d87843280ed36035ae9187ac5f22371089d2 -->
 # PGXVehicles
 
 Registro y estado de vehículos: reclamar, aparcar, repostar y reparar.
@@ -42,5 +42,5 @@ Dependencias de plugin: `PGXCore`.
 
 - `UPGXVehiclesSubsystem` — `Plugins/PGXVehicles/Source/PGXVehiclesRuntime/Public/PGXVehiclesSubsystem.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxvehicles -->

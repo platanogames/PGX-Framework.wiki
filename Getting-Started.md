@@ -24,7 +24,11 @@ flowchart TD
 [Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/demo-contador.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/demo-contador.mmd).
 <!-- /pgx-docs:demo-counter -->
 
-## Current boundary
+## Start with v0.2.0
+
+For development, use the source ZIP and review its dependencies. The Win64 demos for trying the sample without Unreal Editor will be published separately. [Source ZIP](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · The Win64 demos will be published separately once their checks are complete.
+
+## Historical v0.1.1 boundary
 
 The `v0.1.1` snapshot contains 26 plugins and 48 modules. On Unreal Engine 5.7.4
 with Windows Development targets, it passed 792/792 Editor build actions,
@@ -32,7 +36,7 @@ with Windows Development targets, it passed 792/792 Editor build actions,
 Automation tests and 3/3 `PGX.Demo` tests. See
 [Build and Validation](Build-and-Validation) for the limits of those results.
 
-## Install a tagged preview
+## Install the historical v0.1.1 preview
 
 1. Prefer the version-specific artifact attached to the `v0.1.1` GitHub Release.
    GitHub automatic source archives contain the cumulative catalog.

@@ -9,9 +9,7 @@ feedback. Breaking changes may occur between `0.x` releases.
 
 ## What is public today?
 
-The `v0.1.1` preview release contains **26 plugins and 48 modules** under
-`versions/pgx-v0.1.1/ue-5.7.4/`. Its tag, release artifact and notes define the exact public
-boundary.
+PGX v0.2.0 has 26 plugins and 48 modules for evaluation on Windows with Unreal 5.6.1, 5.7.4 and 5.8.4. [Source ZIP](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · The Win64 demos will be published separately once their checks are complete.
 
 ## Has v0.1.1 passed a clean build?
 
@@ -23,7 +21,7 @@ subsets.
 
 ## Why does the Win64 demo ask for Visual C++?
 
-You do not need Unreal Editor to run the Win64 demo. On fresh Windows systems without Unreal, the UE 5.6.1 and 5.7.4 launchers requested the Microsoft Visual C++ 2015–2022 Redistributable (x64) before starting the game. A launch after installing it has not yet been verified. The UE 5.8.4 demo started without running an installer and opened its three packaged data files. That test ran without graphics or player input. To develop your own game, use the separate source archive.
+This is not Unreal Editor. Some Windows systems require the Microsoft Visual C++ x64 runtime to run the sample. Read the README supplied for your engine patch; extracting the ZIP does not install the runtime.
 
 ## What does the example project demonstrate?
 

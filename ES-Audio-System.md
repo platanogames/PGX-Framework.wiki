@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Audio-System.md source-sha256=fc6e642f6dfe090d201d6cd6c7e811d8af7f0e16d11ad52a564592460476de45 body-sha256=2ae928498122d07e495aa2af841df16ef73617532dae8ff4311e594bfdb08b4c -->
+<!-- PGX-WIKI-ES/1 source=es/Audio-System.md source-sha256=336c32acc4e82dcad816bf5599ed51503d42503f990fca7ead48843def90ec7b body-sha256=9408fefb4b5fe6f6c9d3c398fc2afde4d74082eb4a992ae4316d206c7a4b14c1 -->
 # PGXAudio
 
 Reproducción, canales, música, diálogo, mezcla y reutilización de reproductores.
@@ -46,5 +46,5 @@ Dependencias de plugin: `PGXCore`, `AudioModulation`.
 - `UPGXAudioSubsystem` — `Plugins/PGXAudio/Source/PGXAudioRuntime/Public/PGXAudioSubsystem.h`
 - `UPGXAudioComponent` — `Plugins/PGXAudio/Source/PGXAudioRuntime/Public/Component/PGXAudioComponent.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxaudio -->

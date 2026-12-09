@@ -42,5 +42,5 @@ Plugin dependencies: `PGXCore`.
 - `UPGXCraftingSubsystem` — `Plugins/PGXCrafting/Source/PGXCraftingRuntime/Public/PGXCraftingSubsystem.h`
 - `UPGXCraftingBlueprintLibrary` — `Plugins/PGXCrafting/Source/PGXCraftingRuntime/Public/PGXCraftingBlueprintLibrary.h`
 
-Candidate documentation does not replace the published v0.1.1 download.
+Source guide for **PGX v0.2.0 Development Preview**. Check the release files and validation boundary for your engine patch.
 <!-- /pgx-docs:guide-pgxcrafting -->

@@ -34,5 +34,5 @@ Dependencias de plugin: `PGXCore`.
 
 **Alcance de la candidata.** El proyecto debe revisar los resultados generados.
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxscaffold -->

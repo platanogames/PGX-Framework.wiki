@@ -76,7 +76,7 @@ Plugin dependencies: `PGXCore`, `PGXGameFlow`, `PGXSave`, `PGXPSO`, `PGXLoading`
 
 **Candidate scope.** A diagnostic tool, not proof that every system is complete.
 
-Candidate documentation does not replace the published v0.1.1 download.
+Source guide for **PGX v0.2.0 Development Preview**. Check the release files and validation boundary for your engine patch.
 <!-- /pgx-docs:guide-pgxsimharness -->
 
 ## What it can show

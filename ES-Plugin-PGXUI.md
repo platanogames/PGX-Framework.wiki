@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXUI.md source-sha256=898d18b1510f4e1debe1e8539e005c4f45f3199c212ae1b13a0ec9e6003d21f3 body-sha256=1fcff921be37a60726092d29d545e5749743ed1da4628a1c97ff7e85de26f6d5 -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXUI.md source-sha256=bd1ba8e56350e21a1b2d137f15e1eb6c7b792e937d1529c4bc2f191618d3e8c9 body-sha256=65daec8349a83628c9675fd557a7e2d88a053394651b456bfeb67847ed8a2fb1 -->
 # PGXUI
 
 Estado de la pila de pantallas, notificaciones y pool de widgets.
@@ -44,5 +44,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXUIBlueprintLibrary` — `Plugins/PGXUI/Source/PGXUIRuntime/Public/PGXUIBlueprintLibrary.h`
 - `UPGXUITestUtility` — `Plugins/PGXUI/Source/PGXUIRuntime/Public/PGXUITestUtility.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxui -->

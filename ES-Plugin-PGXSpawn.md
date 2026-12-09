@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXSpawn.md source-sha256=a1cb891c41539109e4777da531c62fa70d852ec3b50500edf61983661340d7db body-sha256=8983a8eda5e2c3909346de510530fdf1f374537636db86dc2404ddc0b4d2270c -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXSpawn.md source-sha256=c4cfca8286427d4d1e4637467b31555614fbd2d2ca70d7ffeeaa1a080c543612 body-sha256=c11e0e041b9f817e86839946b7d6a7221e3b669175b7be5b9fa837958a361de4 -->
 # PGXSpawn
 
 Creación y pooling de actores, solicitudes, presupuestos y contabilidad de oleadas.
@@ -44,5 +44,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXSpawnBlueprintLibrary` — `Plugins/PGXSpawn/Source/PGXSpawnRuntime/Public/UPGXSpawnBlueprintLibrary.h`
 - `UPGXSpawnSettings` — `Plugins/PGXSpawn/Source/PGXSpawnRuntime/Public/PGXSpawnSettings.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxspawn -->

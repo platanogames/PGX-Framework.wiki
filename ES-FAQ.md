@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/FAQ.md source-sha256=8d740b199cb84a5a74ca9178c879cca4f06fc030e03c8d9815f081bcd50f3b5b body-sha256=8eba75eabc16b27ac400e7b98d9c43223d03a659fb88a848d3da93c09707eed7 -->
+<!-- PGX-WIKI-ES/1 source=es/FAQ.md source-sha256=97ac74e3f7f08cae5512665ca601653df8a643f6acfc6fb69056aec7a76bb72f body-sha256=7ae48ead6d1efcbe1b5b5f1e46d36ed8b2cc4408e4b14c35c751a750bb99a167 -->
 # Preguntas frecuentes
 
 [English](FAQ)
@@ -9,10 +9,9 @@ No. Es una vista previa de desarrollo para evaluación y comentarios técnicos.
 
 ## ¿Qué se publica?
 
-La versión preliminar `v0.1.1` contiene **26 plugins y 48 módulos** bajo
-`versions/pgx-v0.1.1/ue-5.7.4/`. Su etiqueta, artefacto y notas definen el límite exacto.
+PGX v0.2.0 reúne 26 plugins y 48 módulos para evaluar en Windows con Unreal 5.6.1, 5.7.4 y 5.8.4. [ZIP de fuentes](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · Las demos Win64 se publicarán aparte cuando terminen sus comprobaciones.
 
-## ¿Ha superado ya la compilación limpia ampliada?
+## Referencia histórica: compilación limpia de v0.1.1
 
 Sí, dentro del límite documentado de Unreal Engine 5.7.4 y Windows Development.
 El candidato superó 792/792 acciones de Editor, 414/414 acciones de Game,
@@ -22,7 +21,7 @@ plataformas ni subconjuntos arbitrarios.
 
 ## ¿Por qué la demo Win64 pide Visual C++?
 
-No necesitas Unreal Editor para ejecutar la demo Win64. En Windows recién instalados y sin Unreal, los lanzadores de UE 5.6.1 y 5.7.4 pidieron el redistribuible Microsoft Visual C++ 2015–2022 (x64) antes de abrir el juego. Aún no se ha comprobado el arranque tras instalarlo. La demo de UE 5.8.4 arrancó sin ejecutar ningún instalador y abrió sus tres archivos de datos. Esa prueba se hizo sin gráficos ni controles de jugador. Para desarrollar tu propio juego, usa el paquete de fuentes.
+No es Unreal Editor. Algunos sistemas Windows necesitan el redistribuible de Microsoft Visual C++ x64 para ejecutar la demo. Consulta el README del paquete correspondiente a tu parche; extraer el ZIP no instala el requisito.
 
 ## ¿Qué demuestra el proyecto de ejemplo?
 

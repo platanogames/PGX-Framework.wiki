@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Simulation-Harness.md source-sha256=6b86a238101cada51ffec6efb4ce87e4ff707f506860e3fa5e291f6a409d6a0b body-sha256=4dab7ca20bc231aa609d3cb2f9174e7eea0dba22c7960b088b6bc61bdb721f32 -->
+<!-- PGX-WIKI-ES/1 source=es/Simulation-Harness.md source-sha256=e3a15c515f8b2a8406866fd1ffac6be9df6360640875e9937c4c579acd934812 body-sha256=3327417ab9cfdf4c3a0a78805de4753b2e80fa4d0f7329423d7484dfd3e2df71 -->
 # Simulation Harness
 
 `PGXSimHarness` es un plugin exclusivo del editor para verificación y
@@ -86,5 +86,5 @@ Dependencias de plugin: `PGXCore`, `PGXGameFlow`, `PGXSave`, `PGXPSO`, `PGXLoadi
 
 **Alcance de la candidata.** Es diagnóstico; no certifica que todos los sistemas estén completos.
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxsimharness -->

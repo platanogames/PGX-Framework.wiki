@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXCrafting.md source-sha256=ff62d872e64a920327321f1b4e7fbc9a09b5671ac792341d09999d2963f3d4a2 body-sha256=7fb821d6312721a93b6c53729cef91c0bfeacd6f33516a2dd6ce81d563b7f673 -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXCrafting.md source-sha256=2a46886dd8a57cffa71a23f9c9e46fb0c9bb31817628370540b4cd1e299abdc7 body-sha256=0625ed9f41232016b22ae86338986e643881e95183b93602ab0327ef50595845 -->
 # PGXCrafting
 
 Registro de recetas, validación, simulación y ciclo de trabajos.
@@ -43,5 +43,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXCraftingSubsystem` — `Plugins/PGXCrafting/Source/PGXCraftingRuntime/Public/PGXCraftingSubsystem.h`
 - `UPGXCraftingBlueprintLibrary` — `Plugins/PGXCrafting/Source/PGXCraftingRuntime/Public/PGXCraftingBlueprintLibrary.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxcrafting -->

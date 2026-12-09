@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXEnvironment.md source-sha256=476b0483762153ff0ff9d4f9aab210a2941526eca34104898a301aa844d47750 body-sha256=8245379bd6cc861eca2e41effbf8d7c07af24057965b2d1ccf0548bb25ef2329 -->
+<!-- PGX-WIKI-ES/1 source=es/Plugin-PGXEnvironment.md source-sha256=bc707f82db619f2f3e6c6aa2757a651801966e82ac4ef636556f0323be8ed765 body-sha256=cec3ed2fae9164502cb2686754c33c348a59ebda8dbe35620049e5b3d3a9c45f -->
 # PGXEnvironment
 
 Zonas, semillas definidas por el proyecto, umbrales, severidad y modificadores.
@@ -41,5 +41,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXEnvironmentBlueprintLibrary` — `Plugins/PGXEnvironment/Source/PGXEnvironmentRuntime/Public/PGXEnvironmentBlueprintLibrary.h`
 - `UPGXEnvironmentTestUtility` — `Plugins/PGXEnvironment/Source/PGXEnvironmentRuntime/Public/PGXEnvironmentTestUtility.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxenvironment -->

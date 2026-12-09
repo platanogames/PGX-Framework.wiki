@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/MGOS-System.md source-sha256=369aafb5a10e53eb621a98360b6df4a524e47d63e4ad576483d593781ef38ae9 body-sha256=d3699b110b8d71eca9566320a804dada42a21f0d7e1ffc567db941c5b7f8d724 -->
+<!-- PGX-WIKI-ES/1 source=es/MGOS-System.md source-sha256=f10a2ede2476ee86dc6c9b8868e6452a60c90d10c36c881a76b6a9cb7d128d43 body-sha256=a293235fee9a65b94af7976f504f92a6fb8607dfbc897f9fd0cd5033e7e1aa33 -->
 # PGXMGOS
 
 Observación de la recolección de basura, instantáneas y líneas base por clase.
@@ -44,5 +44,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXMGOSBlueprintLibrary` — `Plugins/PGXMGOS/Source/PGXMGOSRuntime/Public/PGXMGOSBlueprintLibrary.h`
 - `UPGXMGOSTestUtility` — `Plugins/PGXMGOS/Source/PGXMGOSRuntime/Public/PGXMGOSTestUtility.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxmgos -->

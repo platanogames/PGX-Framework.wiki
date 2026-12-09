@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Documentation-Viewer.md source-sha256=e809c2cfc8e195241506d8c5111ff87a12af52201158973db5b4f04d283f7a97 body-sha256=c361782dd1b7183cb722586c2462c52fea57fd0b89893b2d3bcb239eb26f486a -->
+<!-- PGX-WIKI-ES/1 source=es/Documentation-Viewer.md source-sha256=d50f24c6c41df4ab7474cbd5a309b6f89ccc40bc120f3291d6070dade9a77ca8 body-sha256=e8e182fbb6b29e86ccb41370451de3c3a8b5ae55a7f1a32f3837f2bd8c5167df -->
 # PGXDocs
 
 Registro de documentación, Markdown, búsqueda, enlaces y visor del editor.
@@ -42,5 +42,5 @@ Dependencias de plugin: `PGXCore`.
 
 - `UPGXDocsSettings` — `Plugins/PGXDocs/Source/PGXDocs/Public/PGXDocsSettings.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxdocs -->

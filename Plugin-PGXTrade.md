@@ -43,5 +43,5 @@ Plugin dependencies: `PGXCore`.
 - `UPGXTradeBlueprintLibrary` — `Plugins/PGXTrade/Source/PGXTradeRuntime/Public/PGXTradeBlueprintLibrary.h`
 - `UPGXTradeTestUtility` — `Plugins/PGXTrade/Source/PGXTradeRuntime/Public/PGXTradeTestUtility.h`
 
-Candidate documentation does not replace the published v0.1.1 download.
+Source guide for **PGX v0.2.0 Development Preview**. Check the release files and validation boundary for your engine patch.
 <!-- /pgx-docs:guide-pgxtrade -->

@@ -1,7 +1,13 @@
-<!-- PGX-WIKI-ES/1 source=es/Getting-Started.md source-sha256=8a5e151ad277f999f28725c291306a7d1e9eb42838197f2bb262898da5a55f3a body-sha256=3498058ca8e69fa6819f9f5a25d52f5490849f048f1338ad3adc1c5acea69a52 -->
+<!-- PGX-WIKI-ES/1 source=es/Getting-Started.md source-sha256=57b8103465cacb6ebf211c38ee0d99f38f96cb8435cceceb4847a8132ff64b00 body-sha256=f3b30bef3b35c76ff28420636148c9bbf4376b9b6450142f6e644575f776212f -->
 # Primeros pasos
 
 [English](Getting-Started)
+
+## Empezar con v0.2.0
+
+Para crear un proyecto, usa el ZIP de fuentes y consulta sus dependencias. Las demos Win64 para probar el ejemplo sin Unreal Editor se publicarán aparte. [ZIP de fuentes](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · Las demos Win64 se publicarán aparte cuando terminen sus comprobaciones.
+
+## Referencia histórica: v0.1.1
 
 La instantánea `v0.1.1` contiene 26 plugins y 48 módulos. En Unreal Engine 5.7.4,
 con objetivos Windows Development, superó 792/792 acciones de Editor, 414/414

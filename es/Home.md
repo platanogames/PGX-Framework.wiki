@@ -13,9 +13,9 @@
 
 ## PGX v0.2.0 Development Preview: qué se ha comprobado
 
-PGX pone la infraestructura dentro de Unreal; tú haces el gameplay. La candidata integra 26 plugins y 48 módulos: guardado, configuración, audio y flujo de estados, entre otros. En Windows, Editor y Shipping compilaron con UE **5.6.1, 5.7.4 y 5.8.4**, y pasaron **421/421 pruebas públicas por motor**. Las 95 pruebas de las herramientas de distribución también pasaron. Arrancar la demo sin ventana no certifica el renderizado ni el control de un jugador.
+PGX pone la infraestructura dentro de Unreal; tú haces el gameplay. PGX v0.2.0 integra 26 plugins y 48 módulos: guardado, configuración, audio y flujo de estados, entre otros. En Windows, Editor y Shipping compilaron con UE **5.6.1, 5.7.4 y 5.8.4**, y pasaron **421/421 pruebas públicas por motor**. Las 95 pruebas de las herramientas de distribución también pasaron. Arrancar la demo sin ventana no certifica el renderizado ni el control de un jugador.
 
-La candidata aún no se anuncia como descarga: el paquete de fuentes no es una demo compilada. Consulta el [changelog](https://github.com/platanogames/PGX-Framework/blob/release/CHANGELOG.md) y distingue la última versión publicada de los avances. Para seguir el guardado con o sin IA, ve los diagramas de las guías de plugins. Verse sigue en exploración, no es una compatibilidad confirmada.
+Descarga el ZIP de fuentes para desarrollar. [ZIP de fuentes](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · Las demos Win64 se publicarán aparte cuando terminen sus comprobaciones.
 
 ## Rutas de versión y motor
 

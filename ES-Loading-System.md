@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Loading-System.md source-sha256=76822e97b25adf181fe4304ab4b33e9933eef1118d60f904b9efb30e3f0da294 body-sha256=c9149990a4d9b90ee792fad6095ab6a8250425a8eecaa13c5bae0942fad2f776 -->
+<!-- PGX-WIKI-ES/1 source=es/Loading-System.md source-sha256=1a4037fd0df6c128d218870c2570f6eee5a3f80bfbc8d0332dcedb29b8201c17 body-sha256=cc60ef9a060d0658af3644c0e4f375f3891cd1002ae2a231c89868f6bd8a1ea1 -->
 # PGXLoading
 
 Presentación de carga, streaming y seguimiento de progreso.
@@ -44,5 +44,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXLoadingSubsystem` — `Plugins/PGXLoading/Source/PGXLoadingRuntime/Public/PGXLoadingSubsystem.h`
 - `UPGXLevelFlowBlueprintLibrary` — `Plugins/PGXLoading/Source/PGXLoadingRuntime/Public/PGXLevelFlowBlueprintLibrary.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxloading -->

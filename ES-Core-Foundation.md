@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Core-Foundation.md source-sha256=2e0a6630cfb57fc448a31202cccf861bb86de6365dc5e76dca5fbeff4b6722da body-sha256=ad8c9e498e6edd74dcdf512b652454474d2083dca26df520c2a4f0761cd8ee14 -->
+<!-- PGX-WIKI-ES/1 source=es/Core-Foundation.md source-sha256=20b9e52b35485d1af7f67e64308d4fad24bfc00df561e66be02e7284ae180faa body-sha256=984b6b040a7ad625367fe61487145241423dc7e24fe7984a2d0d3758245156f7 -->
 # PGXCore
 
 Contratos compartidos: configuración, registro, mensajes, manejadores de eventos y observabilidad.
@@ -73,5 +73,5 @@ flowchart TD
 
 [Abrir SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/es/demo-contador.svg) · [Fuente Mermaid](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/es/demo-contador.mmd).
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxcore -->

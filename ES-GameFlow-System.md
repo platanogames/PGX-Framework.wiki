@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/GameFlow-System.md source-sha256=425ea43f237d7e7eaa5bb2ad4771f23453876e7c7768a29e3d6c60e5553fce26 body-sha256=29072ea7325dd0280f74d1069091aaac1a56b12cdb8441310097a27f102c9653 -->
+<!-- PGX-WIKI-ES/1 source=es/GameFlow-System.md source-sha256=80c3bf080fc3ff2a0cf4ce032818a9bd70a6c3ee4ca2bb2bf41fce651b327794 body-sha256=2abb3a385a4775f3166c1d795cb0de84ac45b5626b69f1b4d53e72a4e8783b20 -->
 # PGXGameFlow
 
 Estados por canal y Gameplay Tag, reglas de transición e historial.
@@ -85,5 +85,5 @@ flowchart TD
 
 [Abrir SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/es/demo-contador.svg) · [Fuente Mermaid](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/es/demo-contador.mmd).
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxgameflow -->

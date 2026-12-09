@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Editor-Tools.md source-sha256=79ec3bdb686ff101853186941bb51e74624411f04ba68ea8a8c85337b682156b body-sha256=6af8ae84928c30a588b84cf4574b8f2405c54afa4a0c87fb30861d9eb67d1a7a -->
+<!-- PGX-WIKI-ES/1 source=es/Editor-Tools.md source-sha256=25a229016694f379b0801585e6ecf86fc4830466bbda2753ea3432267e5a4c1d body-sha256=9674ac160e7d715fae7716578eec11aed04d195181f9b89bd476da7c0e5c75cf -->
 # PGXEditorTools
 
 Centro de inspectores y herramientas de los sistemas seleccionados.
@@ -49,5 +49,5 @@ Dependencias de plugin: `PGXCore`, `PGXVersionControl`, `PGXGameFlow`, `PGXSave`
 
 **Alcance de la candidata.** Es una capa del editor, no del runtime empaquetado.
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxeditortools -->

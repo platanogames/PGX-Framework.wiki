@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Version-Control.md source-sha256=e2822fd6e23b897b2ed32ff92226e765795ebdec425f5373a1bbb6ac3e59e4f2 body-sha256=bd2a479b43a7f64b989bdbc748a32101a0b9905fc8f90a8c91c76375d80ed7ad -->
+<!-- PGX-WIKI-ES/1 source=es/Version-Control.md source-sha256=0a242e2fe5039a439dc7a886c28ccfd8db1067da8818e87a53e1c1a827a526d1 body-sha256=52d2f273e9a4ee50c494928147565c4e0f550a88f7fa95e920d5d8d6644423a5 -->
 # PGXVersionControl
 
 Changelists, validaciones e inspección sobre el control de versiones de Unreal.
@@ -40,5 +40,5 @@ Dependencias de plugin: `PGXCore`.
 - `UPGXSourceControlSubsystem` — `Plugins/PGXVersionControl/Source/PGXVersionControlEditor/Public/PGXSourceControlSubsystem.h`
 - `UPGXVersionControlSettings` — `Plugins/PGXVersionControl/Source/PGXVersionControlEditor/Public/PGXVersionControlSettings.h`
 
-La documentación de la candidata no cambia la descarga publicada de v0.1.1.
+Guía de las fuentes de **PGX v0.2.0 Development Preview**. Consulta los archivos de la versión y los límites de validación de tu parche.
 <!-- /pgx-docs:guide-pgxversioncontrol -->
