@@ -19,6 +19,10 @@ Editor Automation tests, 115/115 Game Automation tests and 3/3 `PGX.Demo`
 tests. This does not establish packaged builds, other platforms or arbitrary
 subsets.
 
+## Why does the Win64 demo ask for Visual C++?
+
+On a clean Windows machine, the UE 5.6.1 candidate launcher asked for the Microsoft Visual C++ 2015–2022 Redistributable (x64) before the game started. That is a Windows runtime, not Unreal Editor. The test has not yet verified a launch after installing that prerequisite. The source archive is a separate download for development.
+
 ## What does the example project demonstrate?
 
 `Samples/PGXDemo` demonstrates Message, GameFlow, Save and InputBuffer. The

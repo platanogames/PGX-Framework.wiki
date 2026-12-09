@@ -17,6 +17,10 @@ El candidato superó 792/792 acciones de Editor, 414/414 acciones de Game,
 y 3/3 pruebas `PGX.Demo`. Esto no demuestra compilaciones empaquetadas, otras
 plataformas ni subconjuntos arbitrarios.
 
+## ¿Por qué la demo Win64 pide Visual C++?
+
+En un Windows limpio, el lanzador de la candidata para UE 5.6.1 pidió el redistribuible Microsoft Visual C++ 2015–2022 (x64) antes de abrir el juego. Es un componente de Windows, no Unreal Editor. Aún no se ha verificado el arranque después de instalar ese requisito. El paquete de fuentes es una descarga distinta, destinada a desarrollo.
+
 ## ¿Qué demuestra el proyecto de ejemplo?
 
 `Samples/PGXDemo` demuestra Message, GameFlow, Save e InputBuffer. Los otros 22
