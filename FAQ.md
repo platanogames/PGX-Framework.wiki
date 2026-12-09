@@ -23,7 +23,7 @@ subsets.
 
 ## Why does the Win64 demo ask for Visual C++?
 
-On a clean Windows machine, the UE 5.6.1 candidate launcher asked for the Microsoft Visual C++ 2015–2022 Redistributable (x64) before the game started. That is a Windows runtime, not Unreal Editor. The test has not yet verified a launch after installing that prerequisite. The source archive is a separate download for development.
+You do not need Unreal Editor to run the Win64 demo. On fresh Windows systems without Unreal, the UE 5.6.1 and 5.7.4 launchers requested the Microsoft Visual C++ 2015–2022 Redistributable (x64) before starting the game. A launch after installing it has not yet been verified. The UE 5.8.4 demo started without running an installer and opened its three packaged data files. That test ran without graphics or player input. To develop your own game, use the separate source archive.
 
 ## What does the example project demonstrate?
 

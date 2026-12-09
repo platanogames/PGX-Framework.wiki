@@ -19,7 +19,7 @@ plataformas ni subconjuntos arbitrarios.
 
 ## ¿Por qué la demo Win64 pide Visual C++?
 
-En un Windows limpio, el lanzador de la candidata para UE 5.6.1 pidió el redistribuible Microsoft Visual C++ 2015–2022 (x64) antes de abrir el juego. Es un componente de Windows, no Unreal Editor. Aún no se ha verificado el arranque después de instalar ese requisito. El paquete de fuentes es una descarga distinta, destinada a desarrollo.
+No necesitas Unreal Editor para ejecutar la demo Win64. En Windows recién instalados y sin Unreal, los lanzadores de UE 5.6.1 y 5.7.4 pidieron el redistribuible Microsoft Visual C++ 2015–2022 (x64) antes de abrir el juego. Aún no se ha comprobado el arranque tras instalarlo. La demo de UE 5.8.4 arrancó sin ejecutar ningún instalador y abrió sus tres archivos de datos. Esa prueba se hizo sin gráficos ni controles de jugador. Para desarrollar tu propio juego, usa el paquete de fuentes.
 
 ## ¿Qué demuestra el proyecto de ejemplo?
 
