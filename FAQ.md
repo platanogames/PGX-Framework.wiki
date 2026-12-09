@@ -9,7 +9,7 @@ feedback. Breaking changes may occur between `0.x` releases.
 
 ## What is public today?
 
-PGX v0.2.0 has 26 plugins and 48 modules for evaluation on Windows with Unreal 5.6.1, 5.7.4 and 5.8.4. [Source ZIP](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · The Win64 demos will be published separately once their checks are complete.
+PGX v0.2.0 has 26 plugins and 48 modules for evaluation on Windows with Unreal 5.6.1, 5.7.4 and 5.8.4. [Source ZIP](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · We are preparing a usable demo with everything new in v0.2.0, which we will publish together with the harness so you can try it out. The full [changelog](https://github.com/platanogames/PGX-Framework/blob/release/CHANGELOG.md), with all improvements and fixes, is already published.
 
 ## Has v0.1.1 passed a clean build?
 

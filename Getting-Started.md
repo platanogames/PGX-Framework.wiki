@@ -26,7 +26,7 @@ flowchart TD
 
 ## Start with v0.2.0
 
-For development, use the source ZIP and review its dependencies. The Win64 demos for trying the sample without Unreal Editor will be published separately. [Source ZIP](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · The Win64 demos will be published separately once their checks are complete.
+For development, use the source ZIP and review its dependencies. The Win64 demos for trying the sample without Unreal Editor will be published separately. [Source ZIP](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · We are preparing a usable demo with everything new in v0.2.0, which we will publish together with the harness so you can try it out. The full [changelog](https://github.com/platanogames/PGX-Framework/blob/release/CHANGELOG.md), with all improvements and fixes, is already published.
 
 ## Historical v0.1.1 boundary
 

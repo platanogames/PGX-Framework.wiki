@@ -19,7 +19,7 @@ the engine's native models.
 
 PGX provides the infrastructure inside Unreal; you build the gameplay. PGX v0.2.0 includes 26 plugins and 48 modules for saves, configuration, audio, state flow and other reusable systems. On Windows, Editor and Shipping built for UE **5.6.1, 5.7.4 and 5.8.4**, with **421/421 public tests passing on each engine**. All 95 release-tool tests passed as well. A headless sample launch does not certify rendering or player input.
 
-Download the source ZIP for development. [Source ZIP](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · The Win64 demos will be published separately once their checks are complete.
+Download the source ZIP for development. [Source ZIP](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · We are preparing a usable demo with everything new in v0.2.0, which we will publish together with the harness so you can try it out. The full [changelog](https://github.com/platanogames/PGX-Framework/blob/release/CHANGELOG.md), with all improvements and fixes, is already published.
 
 ## Version and engine paths
 

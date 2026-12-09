@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/FAQ.md source-sha256=97ac74e3f7f08cae5512665ca601653df8a643f6acfc6fb69056aec7a76bb72f body-sha256=7ae48ead6d1efcbe1b5b5f1e46d36ed8b2cc4408e4b14c35c751a750bb99a167 -->
+<!-- PGX-WIKI-ES/1 source=es/FAQ.md source-sha256=68346007d7bd4718780b4c75922a71376e80d80cb38528dc1f0e77073198629f body-sha256=6fb7399a04899664bdae3f412c1fd792cd7209c559468c66878b23dc85980ce6 -->
 # Preguntas frecuentes
 
 [English](FAQ)
@@ -9,7 +9,7 @@ No. Es una vista previa de desarrollo para evaluación y comentarios técnicos.
 
 ## ¿Qué se publica?
 
-PGX v0.2.0 reúne 26 plugins y 48 módulos para evaluar en Windows con Unreal 5.6.1, 5.7.4 y 5.8.4. [ZIP de fuentes](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · Las demos Win64 se publicarán aparte cuando terminen sus comprobaciones.
+PGX v0.2.0 reúne 26 plugins y 48 módulos para evaluar en Windows con Unreal 5.6.1, 5.7.4 y 5.8.4. [ZIP de fuentes](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · Estamos preparando una demo usable con todo lo nuevo de v0.2.0, que publicaremos junto con el harness para que puedas probarlo. El [changelog completo](https://github.com/platanogames/PGX-Framework/blob/release/CHANGELOG.md), con todas las mejoras y los arreglos, ya está publicado.
 
 ## Referencia histórica: compilación limpia de v0.1.1
 

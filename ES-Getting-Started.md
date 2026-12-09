@@ -1,11 +1,11 @@
-<!-- PGX-WIKI-ES/1 source=es/Getting-Started.md source-sha256=57b8103465cacb6ebf211c38ee0d99f38f96cb8435cceceb4847a8132ff64b00 body-sha256=f3b30bef3b35c76ff28420636148c9bbf4376b9b6450142f6e644575f776212f -->
+<!-- PGX-WIKI-ES/1 source=es/Getting-Started.md source-sha256=62f455de2765d3c4f04edc51f1766f616d82348fbd077945ffa0ca2b43c43842 body-sha256=4d937d05334749ed252a1147f768b32566e0785ec3b68dbd36685965351c9742 -->
 # Primeros pasos
 
 [English](Getting-Started)
 
 ## Empezar con v0.2.0
 
-Para crear un proyecto, usa el ZIP de fuentes y consulta sus dependencias. Las demos Win64 para probar el ejemplo sin Unreal Editor se publicarán aparte. [ZIP de fuentes](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · Las demos Win64 se publicarán aparte cuando terminen sus comprobaciones.
+Para crear un proyecto, usa el ZIP de fuentes y consulta sus dependencias. Las demos Win64 para probar el ejemplo sin Unreal Editor se publicarán aparte. [ZIP de fuentes](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · Estamos preparando una demo usable con todo lo nuevo de v0.2.0, que publicaremos junto con el harness para que puedas probarlo. El [changelog completo](https://github.com/platanogames/PGX-Framework/blob/release/CHANGELOG.md), con todas las mejoras y los arreglos, ya está publicado.
 
 ## Referencia histórica: v0.1.1
 

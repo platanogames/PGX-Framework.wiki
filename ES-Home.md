@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/Home.md source-sha256=e3aa76ea5ee962e8416196058cd2c7100b7b78ce43ae2559993a60d836528c8f body-sha256=ce0a7fde3dfccc1081dfd5e4eb1121cd94a583fbf69985e7405153091742d898 -->
+<!-- PGX-WIKI-ES/1 source=es/Home.md source-sha256=b889bd7c9e381dad0abc57b361a7519297f932c86a3645ef6fb7d184a3fb15ec body-sha256=9de057a52ec594f577bfbdebe49baa15f576f53e126c65efc9b0940f0ec3b5cb -->
 # Wiki de PGX Framework
 
 > **Vista previa de desarrollo (`0.x`):** PGX se publica para evaluar su
@@ -16,7 +16,7 @@
 
 PGX pone la infraestructura dentro de Unreal; tú haces el gameplay. PGX v0.2.0 integra 26 plugins y 48 módulos: guardado, configuración, audio y flujo de estados, entre otros. En Windows, Editor y Shipping compilaron con UE **5.6.1, 5.7.4 y 5.8.4**, y pasaron **421/421 pruebas públicas por motor**. Las 95 pruebas de las herramientas de distribución también pasaron. Arrancar la demo sin ventana no certifica el renderizado ni el control de un jugador.
 
-Descarga el ZIP de fuentes para desarrollar. [ZIP de fuentes](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · Las demos Win64 se publicarán aparte cuando terminen sus comprobaciones.
+Descarga el ZIP de fuentes para desarrollar. [ZIP de fuentes](https://github.com/platanogames/PGX-Framework/releases/download/v0.2.0/PGX-Framework-v0.2.0-Sources.zip) · Estamos preparando una demo usable con todo lo nuevo de v0.2.0, que publicaremos junto con el harness para que puedas probarlo. El [changelog completo](https://github.com/platanogames/PGX-Framework/blob/release/CHANGELOG.md), con todas las mejoras y los arreglos, ya está publicado.
 
 ## Rutas de versión y motor
 
