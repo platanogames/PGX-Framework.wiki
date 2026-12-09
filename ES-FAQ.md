@@ -1,4 +1,4 @@
-<!-- PGX-WIKI-ES/1 source=es/FAQ.md source-sha256=42be473f615bf53ddd0d734344c87a51ddf0db3fe8d55385eeac2ac3ffe62ddd body-sha256=50832b4ff9f231eeecfe6602bd6a0331da7ed1e74af5232efc9a0c102a07a2ed -->
+<!-- PGX-WIKI-ES/1 source=es/FAQ.md source-sha256=8d740b199cb84a5a74ca9178c879cca4f06fc030e03c8d9815f081bcd50f3b5b body-sha256=8eba75eabc16b27ac400e7b98d9c43223d03a659fb88a848d3da93c09707eed7 -->
 # Preguntas frecuentes
 
 [English](FAQ)
@@ -22,7 +22,7 @@ plataformas ni subconjuntos arbitrarios.
 
 ## ¿Por qué la demo Win64 pide Visual C++?
 
-En un Windows limpio, el lanzador de la candidata para UE 5.6.1 pidió el redistribuible Microsoft Visual C++ 2015–2022 (x64) antes de abrir el juego. Es un componente de Windows, no Unreal Editor. Aún no se ha verificado el arranque después de instalar ese requisito. El paquete de fuentes es una descarga distinta, destinada a desarrollo.
+No necesitas Unreal Editor para ejecutar la demo Win64. En Windows recién instalados y sin Unreal, los lanzadores de UE 5.6.1 y 5.7.4 pidieron el redistribuible Microsoft Visual C++ 2015–2022 (x64) antes de abrir el juego. Aún no se ha comprobado el arranque tras instalarlo. La demo de UE 5.8.4 arrancó sin ejecutar ningún instalador y abrió sus tres archivos de datos. Esa prueba se hizo sin gráficos ni controles de jugador. Para desarrollar tu propio juego, usa el paquete de fuentes.
 
 ## ¿Qué demuestra el proyecto de ejemplo?
 
