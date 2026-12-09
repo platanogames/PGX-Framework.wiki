@@ -6,7 +6,7 @@ search, link validation, file watching and an editor viewer.
 <!-- pgx-docs:guide-pgxdocs -->
 ## Plugin architecture
 
-[Español](es/Documentation-Viewer) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Documentation-Viewer) · [All plugins](Public-Plugin-Matrix).
 
 Documentation roots, registry, Markdown rendering, tree/search/link validation, watching and editor viewer.
 
@@ -25,7 +25,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxdocs.svg) · [Mermaid source](diagrams/en/pgxdocs.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxdocs.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxdocs.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

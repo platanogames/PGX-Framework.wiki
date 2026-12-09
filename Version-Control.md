@@ -5,7 +5,7 @@ PGXVersionControl is an editor-only layer over Unreal Source Control.
 <!-- pgx-docs:guide-pgxversioncontrol -->
 ## Plugin architecture
 
-[Español](es/Version-Control) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Version-Control) · [All plugins](Public-Plugin-Matrix).
 
 Unreal Source Control overlay for changelists, tags/templates, validation and inspection.
 
@@ -22,7 +22,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxversioncontrol.svg) · [Mermaid source](diagrams/en/pgxversioncontrol.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxversioncontrol.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxversioncontrol.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

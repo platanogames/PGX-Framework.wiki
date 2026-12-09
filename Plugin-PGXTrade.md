@@ -5,7 +5,7 @@ Offers, reputation, information, promises and transaction records.
 <!-- pgx-docs:guide-pgxtrade -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXTrade) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXTrade) · [All plugins](Public-Plugin-Matrix).
 
 Offers, reputation, information, promises and transaction records.
 
@@ -24,7 +24,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxtrade.svg) · [Mermaid source](diagrams/en/pgxtrade.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxtrade.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxtrade.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

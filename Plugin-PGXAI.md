@@ -5,7 +5,7 @@ Agent registry and Behavior Tree dispatch/status.
 <!-- pgx-docs:guide-pgxai -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXAI) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXAI) · [All plugins](Public-Plugin-Matrix).
 
 Agent registry and Behavior Tree dispatch/status.
 
@@ -24,7 +24,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxai.svg) · [Mermaid source](diagrams/en/pgxai.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxai.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxai.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

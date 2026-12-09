@@ -7,7 +7,7 @@ surface as implemented, partial or missing.
 <!-- pgx-docs:guide-pgxsimharness -->
 ## Plugin architecture
 
-[Español](es/Simulation-Harness) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Simulation-Harness) · [All plugins](Public-Plugin-Matrix).
 
 Editor verification, demo population and partial/missing coverage reporting.
 
@@ -64,7 +64,7 @@ flowchart LR
   P -. requires .-> D20
 ```
 
-[Open full SVG](diagrams/en/pgxsimharness.svg) · [Mermaid source](diagrams/en/pgxsimharness.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxsimharness.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxsimharness.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

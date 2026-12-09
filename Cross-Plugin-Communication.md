@@ -1,5 +1,7 @@
 # Cross-Plugin Communication
 
+[Español](ES-Cross-Plugin-Communication)
+
 PGX separates compile-time dependency from runtime coordination.
 
 ## Compile-time rule

@@ -5,7 +5,7 @@ Recipe registry, validation, simulation and job lifecycle.
 <!-- pgx-docs:guide-pgxcrafting -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXCrafting) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXCrafting) · [All plugins](Public-Plugin-Matrix).
 
 Recipe registry, validation, simulation and job lifecycle.
 
@@ -24,7 +24,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxcrafting.svg) · [Mermaid source](diagrams/en/pgxcrafting.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxcrafting.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxcrafting.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

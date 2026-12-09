@@ -5,7 +5,7 @@ Component-based add/remove/stack/transfer with slot and weight limits.
 <!-- pgx-docs:guide-pgxinventory -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXInventory) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXInventory) · [All plugins](Public-Plugin-Matrix).
 
 Component-based add/remove/stack/transfer with slot and weight limits.
 
@@ -24,7 +24,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxinventory.svg) · [Mermaid source](diagrams/en/pgxinventory.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxinventory.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxinventory.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

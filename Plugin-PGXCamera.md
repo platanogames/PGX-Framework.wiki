@@ -5,7 +5,7 @@ Camera mode and configuration state.
 <!-- pgx-docs:guide-pgxcamera -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXCamera) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXCamera) · [All plugins](Public-Plugin-Matrix).
 
 Camera mode and configuration state.
 
@@ -24,7 +24,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxcamera.svg) · [Mermaid source](diagrams/en/pgxcamera.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxcamera.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxcamera.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

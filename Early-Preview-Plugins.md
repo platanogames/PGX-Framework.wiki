@@ -1,5 +1,7 @@
 # Early Preview Plugins
 
+[Español](ES-Early-Preview-Plugins)
+
 The expanded snapshot includes useful but incomplete domain plugins. Their
 boundaries are public, so developers can inspect the APIs without mistaking
 presence for completion.

@@ -1,5 +1,7 @@
 # Licensing and Distribution
 
+[Español](ES-Licensing-and-Distribution)
+
 PGX Framework is distributed under the Apache License 2.0. Read the repository's
 `LICENSE.md` and `NOTICE` files for the exact terms and attribution boundary of a
 release.

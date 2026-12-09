@@ -5,7 +5,7 @@ PGXPSO manages data-driven Pipeline State Object warm-up.
 <!-- pgx-docs:guide-pgxpso -->
 ## Plugin architecture
 
-[Español](es/PSO-System) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-PSO-System) · [All plugins](Public-Plugin-Matrix).
 
 Data-driven PSO warm-up, batching, deduplication, recording/export and contextual activation.
 
@@ -24,7 +24,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxpso.svg) · [Mermaid source](diagrams/en/pgxpso.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxpso.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxpso.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

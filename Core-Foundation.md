@@ -12,7 +12,7 @@ modules with distinct target roles:
 <!-- pgx-docs:guide-pgxcore -->
 ## Plugin architecture
 
-[Español](es/Core-Foundation) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Core-Foundation) · [All plugins](Public-Plugin-Matrix).
 
 Shared types, subsystems, configuration, registry, messages, event handlers, logging, trace, observability, validation and editor primitives.
 
@@ -37,7 +37,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxcore.svg) · [Mermaid source](diagrams/en/pgxcore.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxcore.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxcore.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 
@@ -77,7 +77,7 @@ flowchart TD
   H --> I["Request the previous state if applicable"]
 ```
 
-[Open full SVG](diagrams/en/demo-contador.svg) · [Mermaid source](diagrams/en/demo-contador.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/demo-contador.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/demo-contador.mmd).
 
 Candidate documentation does not replace the published v0.1.1 download.
 <!-- /pgx-docs:guide-pgxcore -->

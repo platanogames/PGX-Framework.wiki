@@ -5,7 +5,7 @@ PGXSave implements persistence over Core saveable contracts.
 <!-- pgx-docs:guide-pgxsave -->
 ## Plugin architecture
 
-[Español](es/Save-System) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Save-System) · [All plugins](Public-Plugin-Matrix).
 
 Slots, domains, async save/load, serialization, backup, versioning, migrations and storage providers.
 
@@ -24,7 +24,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxsave.svg) · [Mermaid source](diagrams/en/pgxsave.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxsave.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxsave.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 
@@ -69,7 +69,7 @@ sequenceDiagram
   end
 ```
 
-[Open full SVG](diagrams/en/save-memoria-persistencia.svg) · [Mermaid source](diagrams/en/save-memoria-persistencia.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/save-memoria-persistencia.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/save-memoria-persistencia.mmd).
 
 ### Demo: when does an interaction count?
 
@@ -89,7 +89,7 @@ flowchart TD
   H --> I["Request the previous state if applicable"]
 ```
 
-[Open full SVG](diagrams/en/demo-contador.svg) · [Mermaid source](diagrams/en/demo-contador.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/demo-contador.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/demo-contador.mmd).
 
 Candidate documentation does not replace the published v0.1.1 download.
 <!-- /pgx-docs:guide-pgxsave -->

@@ -5,7 +5,7 @@ Screen-stack, notification and widget-pool state services.
 <!-- pgx-docs:guide-pgxui -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXUI) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXUI) · [All plugins](Public-Plugin-Matrix).
 
 Screen-stack, notification and widget-pool state services.
 
@@ -24,7 +24,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxui.svg) · [Mermaid source](diagrams/en/pgxui.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxui.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxui.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

@@ -5,7 +5,7 @@ Explicit target registry, selection, prompt snapshots and action lifecycle.
 <!-- pgx-docs:guide-pgxinteraction -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXInteraction) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXInteraction) · [All plugins](Public-Plugin-Matrix).
 
 Explicit target registry, selection, prompt snapshots and action lifecycle.
 
@@ -24,7 +24,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxinteraction.svg) · [Mermaid source](diagrams/en/pgxinteraction.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxinteraction.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxinteraction.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

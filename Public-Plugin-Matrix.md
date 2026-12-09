@@ -1,5 +1,7 @@
 # Public Plugin Matrix
 
+[Español](ES-Public-Plugin-Matrix)
+
 | Maturity | Plugin | Modules | Implemented boundary |
 |---|---|---:|---|
 | Foundation | `PGXCore` | 5 | Shared contracts, configuration, registries, messages, handlers, diagnostics and editor primitives |

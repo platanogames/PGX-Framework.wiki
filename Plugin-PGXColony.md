@@ -5,7 +5,7 @@ Survivor registry, handles, configuration and tags.
 <!-- pgx-docs:guide-pgxcolony -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXColony) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXColony) · [All plugins](Public-Plugin-Matrix).
 
 Survivor registry, handles, configuration and tags.
 
@@ -22,7 +22,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxcolony.svg) · [Mermaid source](diagrams/en/pgxcolony.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxcolony.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxcolony.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

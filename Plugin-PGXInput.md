@@ -5,7 +5,7 @@ Enhanced Input context application, priority/exclusivity, buffering and manual d
 <!-- pgx-docs:guide-pgxinput -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXInput) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXInput) · [All plugins](Public-Plugin-Matrix).
 
 Enhanced Input context application, priority/exclusivity, buffering and manual device override.
 
@@ -26,7 +26,7 @@ flowchart LR
   P -. requires .-> D1
 ```
 
-[Open full SVG](diagrams/en/pgxinput.svg) · [Mermaid source](diagrams/en/pgxinput.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxinput.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxinput.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

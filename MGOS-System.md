@@ -6,7 +6,7 @@ evidence about snapshots, baselines, class health and incidents.
 <!-- pgx-docs:guide-pgxmgos -->
 ## Plugin architecture
 
-[Español](es/MGOS-System) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-MGOS-System) · [All plugins](Public-Plugin-Matrix).
 
 Garbage-collection observation, snapshots, baselines, class health and incidents.
 
@@ -25,7 +25,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxmgos.svg) · [Mermaid source](diagrams/en/pgxmgos.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxmgos.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxmgos.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

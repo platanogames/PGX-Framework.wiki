@@ -6,7 +6,7 @@ dialogue, pooling and mixing.
 <!-- pgx-docs:guide-pgxaudio -->
 ## Plugin architecture
 
-[Español](es/Audio-System) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Audio-System) · [All plugins](Public-Plugin-Matrix).
 
 Data-driven playback, channels, music/dialogue, pooling, mixing and legacy/Audio Modulation backends.
 
@@ -27,7 +27,7 @@ flowchart LR
   P -. requires .-> D1
 ```
 
-[Open full SVG](diagrams/en/pgxaudio.svg) · [Mermaid source](diagrams/en/pgxaudio.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxaudio.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxaudio.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

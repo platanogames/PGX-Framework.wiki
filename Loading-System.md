@@ -6,7 +6,7 @@ level-flow coordination.
 <!-- pgx-docs:guide-pgxloading -->
 ## Plugin architecture
 
-[Español](es/Loading-System) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Loading-System) · [All plugins](Public-Plugin-Matrix).
 
 Loading presentation, visual strategies, level flow, streaming and progress.
 
@@ -25,7 +25,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxloading.svg) · [Mermaid source](diagrams/en/pgxloading.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxloading.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxloading.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

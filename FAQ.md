@@ -1,5 +1,7 @@
 # Frequently Asked Questions
 
+[Español](ES-FAQ)
+
 ## Is PGX ready for production?
 
 No. It is a Development Preview for evaluation, learning, testing and technical

@@ -5,7 +5,7 @@ PGXScaffold is an editor-only project scaffolding workflow.
 <!-- pgx-docs:guide-pgxscaffold -->
 ## Plugin architecture
 
-[Español](es/Project-Scaffold) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Project-Scaffold) · [All plugins](Public-Plugin-Matrix).
 
 Project analysis, templates, build plans, validation, transactional execution and rollback.
 
@@ -22,7 +22,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxscaffold.svg) · [Mermaid source](diagrams/en/pgxscaffold.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxscaffold.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxscaffold.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

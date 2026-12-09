@@ -6,7 +6,7 @@ Gameplay Tags.
 <!-- pgx-docs:guide-pgxgameflow -->
 ## Plugin architecture
 
-[Español](es/GameFlow-System) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-GameFlow-System) · [All plugins](Public-Plugin-Matrix).
 
 Multi-channel Gameplay Tag state machine, rules, history and session state.
 
@@ -25,7 +25,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxgameflow.svg) · [Mermaid source](diagrams/en/pgxgameflow.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxgameflow.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxgameflow.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 
@@ -63,7 +63,7 @@ flowchart TD
   D -->|No| OK
 ```
 
-[Open full SVG](diagrams/en/gameflow-reglas.svg) · [Mermaid source](diagrams/en/gameflow-reglas.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/gameflow-reglas.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/gameflow-reglas.mmd).
 
 ### Demo: when does an interaction count?
 
@@ -83,7 +83,7 @@ flowchart TD
   H --> I["Request the previous state if applicable"]
 ```
 
-[Open full SVG](diagrams/en/demo-contador.svg) · [Mermaid source](diagrams/en/demo-contador.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/demo-contador.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/demo-contador.mmd).
 
 Candidate documentation does not replace the published v0.1.1 download.
 <!-- /pgx-docs:guide-pgxgameflow -->

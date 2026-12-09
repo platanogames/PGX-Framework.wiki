@@ -1,5 +1,7 @@
 # Getting Started
 
+[Español](ES-Getting-Started)
+
 <!-- pgx-docs:demo-counter -->
 ## Demo: when does an interaction count?
 
@@ -19,7 +21,7 @@ flowchart TD
   H --> I["Request the previous state if applicable"]
 ```
 
-[Open full SVG](diagrams/en/demo-contador.svg) · [Mermaid source](diagrams/en/demo-contador.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/demo-contador.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/demo-contador.mmd).
 <!-- /pgx-docs:demo-counter -->
 
 ## Current boundary

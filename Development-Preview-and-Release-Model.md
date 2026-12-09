@@ -1,5 +1,7 @@
 # Development Preview and Release Model
 
+[Español](ES-Development-Preview-and-Release-Model)
+
 PGX is being published before `1.0` so developers can inspect the architecture,
 try the included systems and provide feedback before the public APIs are frozen.
 

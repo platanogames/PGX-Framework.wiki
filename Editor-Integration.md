@@ -1,5 +1,7 @@
 # Editor Integration
 
+[Español](ES-Editor-Integration)
+
 Each PGX editor module owns the authoring and inspection tools for its system.
 
 ## Layers

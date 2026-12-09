@@ -1,5 +1,7 @@
 # Build and Validation
 
+[Español](ES-Build-and-Validation)
+
 ## Verified preview evidence
 
 - 26 plugins and 48 modules in one compatible constellation.

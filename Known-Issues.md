@@ -1,5 +1,7 @@
 # Known Issues
 
+[Español](ES-Known-Issues)
+
 ## Release verification
 
 - The expanded 26-plugin exported tree passed its documented clean Editor and

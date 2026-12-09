@@ -5,7 +5,7 @@ Editor tutorial hub, overlays and guided actions.
 <!-- pgx-docs:guide-pgxtutorials -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXTutorials) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXTutorials) · [All plugins](Public-Plugin-Matrix).
 
 Editor tutorial hub, overlays and guided actions.
 
@@ -24,7 +24,7 @@ flowchart LR
   P -. requires .-> D1
 ```
 
-[Open full SVG](diagrams/en/pgxtutorials.svg) · [Mermaid source](diagrams/en/pgxtutorials.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxtutorials.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxtutorials.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

@@ -4,13 +4,13 @@
 ### Plugin guides / Guías de plugins
 
 - [English · 26 plugins](Public-Plugin-Matrix)
-- [Español · 26 plugins](es/Public-Plugin-Matrix)
+- [Español · 26 plugins](ES-Public-Plugin-Matrix)
 <!-- /pgx-docs:guides-navigation -->
 
 ## PGX Framework
 
 - [Home](Home)
-- [Español](es/Home)
+- [Español](ES-Home)
 
 ### Start here
 

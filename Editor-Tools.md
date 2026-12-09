@@ -5,7 +5,7 @@ PGXEditorTools collects the inspectors for the plugins in this release.
 <!-- pgx-docs:guide-pgxeditortools -->
 ## Plugin architecture
 
-[Español](es/Editor-Tools) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Editor-Tools) · [All plugins](Public-Plugin-Matrix).
 
 Integrated editor hub and inspectors for selected systems and registries.
 
@@ -36,7 +36,7 @@ flowchart LR
   P -. requires .-> D7
 ```
 
-[Open full SVG](diagrams/en/pgxeditortools.svg) · [Mermaid source](diagrams/en/pgxeditortools.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxeditortools.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxeditortools.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

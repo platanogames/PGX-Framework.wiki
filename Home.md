@@ -8,7 +8,7 @@ PGX is a set of C++ plugins for Unreal Engine 5. It extends Unreal subsystems,
 Data Assets, Gameplay Tags, Blueprint APIs and editor tooling without replacing
 the engine's native models.
 
-[Español](es/Home) · [Repository](https://github.com/platanogames/PGX-Framework)
+[Español](ES-Home) · [Repository](https://github.com/platanogames/PGX-Framework)
 · [Getting Started](Getting-Started) · [Plugin Matrix](Public-Plugin-Matrix)
 
 <!-- pgx-docs:find-guides -->

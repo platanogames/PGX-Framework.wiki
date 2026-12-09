@@ -1,5 +1,7 @@
 # Plugin Topology
 
+[Español](ES-Plugin-Topology)
+
 ## Expanded graph
 
 ```mermaid

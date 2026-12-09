@@ -5,7 +5,7 @@ Actor spawning, pooling, request lifecycle, budgets and spawn-wave bookkeeping.
 <!-- pgx-docs:guide-pgxspawn -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXSpawn) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXSpawn) · [All plugins](Public-Plugin-Matrix).
 
 Actor spawning, pooling, request lifecycle, budgets and spawn-wave bookkeeping.
 
@@ -24,7 +24,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxspawn.svg) · [Mermaid source](diagrams/en/pgxspawn.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxspawn.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxspawn.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

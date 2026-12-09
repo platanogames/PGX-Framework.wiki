@@ -1,5 +1,7 @@
 # Architecture Overview
 
+[Español](ES-Architecture-Overview)
+
 PGX uses Unreal Engine's native extension model: plugins contain modules;
 modules expose subsystems, Data Assets, settings, interfaces, Blueprint APIs and
 editor integrations. PGX does not replace Unreal's object, reflection, asset or

@@ -5,7 +5,7 @@ Zones, authored seeds, thresholds, severity and modifiers.
 <!-- pgx-docs:guide-pgxenvironment -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXEnvironment) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXEnvironment) · [All plugins](Public-Plugin-Matrix).
 
 Zones, authored seeds, thresholds, severity and modifiers.
 
@@ -22,7 +22,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxenvironment.svg) · [Mermaid source](diagrams/en/pgxenvironment.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxenvironment.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxenvironment.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

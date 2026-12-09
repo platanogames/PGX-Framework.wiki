@@ -5,7 +5,7 @@ Experimental Gameplay Ability System facades for abilities, attributes and effec
 <!-- pgx-docs:guide-pgxability -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXAbility) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXAbility) · [All plugins](Public-Plugin-Matrix).
 
 Experimental Gameplay Ability System facades for abilities, attributes and effects.
 
@@ -26,7 +26,7 @@ flowchart LR
   P -. requires .-> D1
 ```
 
-[Open full SVG](diagrams/en/pgxability.svg) · [Mermaid source](diagrams/en/pgxability.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxability.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxability.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 

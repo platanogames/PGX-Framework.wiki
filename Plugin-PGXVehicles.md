@@ -5,7 +5,7 @@ Vehicle registry and claim, park, refuel and repair state operations.
 <!-- pgx-docs:guide-pgxvehicles -->
 ## Plugin architecture
 
-[Español](es/Plugin-PGXVehicles) · [All plugins](Public-Plugin-Matrix).
+[Español](ES-Plugin-PGXVehicles) · [All plugins](Public-Plugin-Matrix).
 
 Vehicle registry and claim, park, refuel and repair state operations.
 
@@ -24,7 +24,7 @@ flowchart LR
   P -. requires .-> D0
 ```
 
-[Open full SVG](diagrams/en/pgxvehicles.svg) · [Mermaid source](diagrams/en/pgxvehicles.mmd).
+[Open full SVG](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxvehicles.svg) · [Mermaid source](https://raw.githubusercontent.com/wiki/platanogames/PGX-Framework/diagrams/en/pgxvehicles.mmd).
 
 Solid lines: declared modules and their Unreal types. Dotted lines: plugin dependencies. Not an execution order.
 
